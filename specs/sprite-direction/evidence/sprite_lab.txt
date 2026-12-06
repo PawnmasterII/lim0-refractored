@@ -1,11 +1,11 @@
 == L0 scene                                      transition=None
 == L1 dn entrance +0.15                          transition=None
-      frames=148 transitions seen=[]
-   dn  dn angry                 slot=char_right    xoffset=960.1    alpha=0.497 zorder=0
+      frames=206 transitions seen=[]
+   dn  dn angry                 slot=char_right    xoffset=961.9    alpha=0.495 zorder=0
         chain  ATLTransform:char_right > ImageReference<('dn', 'angry')> > Transform > TransitionAnimation
-        bounds (absolute(1541.0), absolute(64.8), 750.0, 750.0)
+        bounds (absolute(1544.9), absolute(64.8), 750.0, 750.0)
 == L2 dn settled                                 transition=None
-      frames=710 transitions seen=[]
+      frames=873 transitions seen=[]
    dn  dn angry                 slot=char_right    xoffset=576.0    alpha=1.0   zorder=0
         chain  ATLTransform:char_right > ImageReference<('dn', 'angry')> > Transform > TransitionAnimation
         bounds (absolute(1161.0), absolute(64.8), 750.0, 750.0)
@@ -14,25 +14,25 @@
         chain  ATLTransform:char_right > ImageReference<('dn', 'smile')> > Transform > TransitionAnimation
         bounds (1161.0, 64.8, 750.0, 750.0)
 == L4 glide +0.1                                 transition=None
-      frames=110 transitions seen=[]
-   dn  dn smile                 slot=char_left     xoffset=294.8    alpha=1.0   zorder=0
+      frames=140 transitions seen=[]
+   dn  dn smile                 slot=char_left     xoffset=291.3    alpha=1.0   zorder=0
         chain  ATLTransform:char_left > ATLTransform:nod > ImageReference<('dn', 'smile')> > Transform > TransitionAnimation
-        bounds (absolute(874.6), absolute(79.8), 750.0, 750.0)
+        bounds (absolute(871.1), absolute(79.6), 750.0, 750.0)
 == L4b glide settled                             transition=None
-      frames=681 transitions seen=[]
+      frames=881 transitions seen=[]
    dn  dn smile                 slot=char_left     xoffset=-576.0   alpha=1.0   zorder=0
         chain  ATLTransform:char_left > ATLTransform:nod > ImageReference<('dn', 'smile')> > Transform > TransitionAnimation
-        bounds (absolute(9.0), absolute(78.9), 750.0, 750.0)
+        bounds (absolute(9.0), absolute(79.2), 750.0, 750.0)
 == L5 pl no slot +0.15                           transition=None
-      frames=81 transitions seen=[]
-   pl  pl sad                   slot=char_right    xoffset=1184.2   alpha=0.204 zorder=0
+      frames=114 transitions seen=[]
+   pl  pl sad                   slot=char_right    xoffset=1156.6   alpha=0.24  zorder=0
         chain  ATLTransform:char_right > ImageReference<('pl', 'sad')> > Transform > TransitionAnimation
-        bounds (absolute(1762.7), absolute(64.8), 750.0, 750.0)
+        bounds (absolute(1738.1), absolute(64.8), 750.0, 750.0)
    dn  dn smile                 slot=char_left     xoffset=-576.0   alpha=1.0   zorder=0
         chain  ATLTransform:char_left > ATLTransform:nod > ImageReference<('dn', 'smile')> > Transform > TransitionAnimation
-        bounds (absolute(9.0), absolute(66.9), 750.0, 750.0)
+        bounds (absolute(9.0), absolute(66.4), 750.0, 750.0)
 == L5b pl settled                                transition=None
-      frames=713 transitions seen=[]
+      frames=885 transitions seen=[]
    pl  pl sad                   slot=char_right    xoffset=576.0    alpha=1.0   zorder=0
         chain  ATLTransform:char_right > ImageReference<('pl', 'sad')> > Transform > TransitionAnimation
         bounds (absolute(1161.0), absolute(64.8), 750.0, 750.0)
@@ -44,11 +44,11 @@
         chain  ATLTransform:char_right > ImageReference<('pl', 'sadTalk')> > Transform > TransitionAnimation
         bounds (1161.0, 64.8, 750.0, 750.0)
    dn  dn smileNTalk            slot=char_left     xoffset=-576.0   alpha=1.0   zorder=0
-        chain  ATLTransform:char_left > ATLTransform:nod > ImageReference<<renpy.display.transform.Transform object (<renpy.display.image.ImageReference object ('dn', 'smileNTalk') at 0x00000000438bf4a0>) at 0x00000000438bf620>> > Transform[dim] > ImageReference<('dn', 'smileNTalk')> > Transform > TransitionAnimation
+        chain  ATLTransform:char_left > ATLTransform:nod > ImageReference<<renpy.display.transform.Transform object (<renpy.display.image.ImageReference object ('dn', 'smileNTalk') at 0x0000000043ca3a70>) at 0x0000000043ca1820>> > Transform[dim] > ImageReference<('dn', 'smileNTalk')> > Transform > TransitionAnimation
         bounds (9.0, absolute(49.8), 750.0, 750.0)
 == L7 dn speaks                                  transition=None
    pl  pl sadNTalk              slot=char_right    xoffset=576.0    alpha=1.0   zorder=0
-        chain  ATLTransform:char_right > ImageReference<<renpy.display.transform.Transform object (<renpy.display.image.ImageReference object ('pl', 'sadNTalk') at 0x00000000438bfe00>) at 0x00000000438bf9e0>> > Transform[dim] > ImageReference<('pl', 'sadNTalk')> > Transform > TransitionAnimation
+        chain  ATLTransform:char_right > ImageReference<<renpy.display.transform.Transform object (<renpy.display.image.ImageReference object ('pl', 'sadNTalk') at 0x0000000043ca0890>) at 0x0000000043ca3f80>> > Transform[dim] > ImageReference<('pl', 'sadNTalk')> > Transform > TransitionAnimation
         bounds (1161.0, 64.8, 750.0, 750.0)
    dn  dn smileTalk             slot=char_left     xoffset=-576.0   alpha=1.0   zorder=0
         chain  ATLTransform:char_left > ATLTransform:nod > ImageReference<('dn', 'smileTalk')> > Transform > TransitionAnimation
@@ -65,10 +65,10 @@
         chain  ATLTransform:char_right > ImageReference<('pl', 'sadTalk')> > Transform > TransitionAnimation
         bounds (1161.0, 64.8, 750.0, 750.0)
    dn  dn smileNTalk            slot=char_left     xoffset=-576.0   alpha=1.0   zorder=0
-        chain  ATLTransform:char_left > ATLTransform:nod > ImageReference<<renpy.display.transform.Transform object (<renpy.display.image.ImageReference object ('dn', 'smileNTalk') at 0x00000000095dd520>) at 0x00000000095dc710>> > Transform[dim] > ImageReference<('dn', 'smileNTalk')> > Transform > TransitionAnimation
+        chain  ATLTransform:char_left > ATLTransform:nod > ImageReference<<renpy.display.transform.Transform object (<renpy.display.image.ImageReference object ('dn', 'smileNTalk') at 0x0000000043e71d30>) at 0x0000000043e727e0>> > Transform[dim] > ImageReference<('dn', 'smileNTalk')> > Transform > TransitionAnimation
         bounds (9.0, absolute(49.8), 750.0, 750.0)
 == L9a dn angry shown by script                  transition=None
-      frames=17 transitions seen=[]
+      frames=28 transitions seen=[]
    pl  pl sadTalk               slot=char_right    xoffset=576.0    alpha=1.0   zorder=0
         chain  ATLTransform:char_right > ImageReference<('pl', 'sadTalk')> > Transform > TransitionAnimation
         bounds (1161.0, 64.8, 750.0, 750.0)
@@ -80,37 +80,37 @@
         chain  ATLTransform:char_right > ImageReference<('pl', 'sadTalk')> > Transform > TransitionAnimation
         bounds (1161.0, 64.8, 750.0, 750.0)
    dn  dn angryNTalk            slot=char_left     xoffset=-576.0   alpha=1.0   zorder=0
-        chain  ATLTransform:char_left > ImageReference<<renpy.display.transform.Transform object (<renpy.display.transform.Transform object (<renpy.display.image.ImageReference object ('dn', 'angryNTalk') at 0x00000000438bd8b0>) at 0x00000000438bf080>) at 0x00000000438bcaa0>> > Transform[dim] > Transform[fn=_sprite_pop_fn] > ImageReference<('dn', 'angryNTalk')> > Transform > TransitionAnimation
+        chain  ATLTransform:char_left > ImageReference<<renpy.display.transform.Transform object (<renpy.display.transform.Transform object (<renpy.display.image.ImageReference object ('dn', 'angryNTalk') at 0x0000000043ca3980>) at 0x0000000043ca3050>) at 0x0000000043ca2cf0>> > Transform[dim] > Transform[fn=_sprite_pop_fn] > ImageReference<('dn', 'angryNTalk')> > Transform > TransitionAnimation
         bounds (9.0, 64.8, 750.0, 750.0)
 == L9c pop settled                               transition=None
-      frames=544 transitions seen=[]
+      frames=695 transitions seen=[]
    pl  pl sadTalk               slot=char_right    xoffset=576.0    alpha=1.0   zorder=0
         chain  ATLTransform:char_right > ImageReference<('pl', 'sadTalk')> > Transform > TransitionAnimation
         bounds (1161.0, 64.8, 750.0, 750.0)
    dn  dn angryNTalk            slot=char_left     xoffset=-576.0   alpha=1.0   zorder=0
-        chain  ATLTransform:char_left > ImageReference<<renpy.display.transform.Transform object (<renpy.display.transform.Transform object (<renpy.display.image.ImageReference object ('dn', 'angryNTalk') at 0x00000000438bd8b0>) at 0x00000000438bf080>) at 0x00000000438bcaa0>> > Transform[dim] > Transform[fn=_sprite_pop_fn,popw=750.0] > ImageReference<('dn', 'angryNTalk')> > Transform > TransitionAnimation
+        chain  ATLTransform:char_left > ImageReference<<renpy.display.transform.Transform object (<renpy.display.transform.Transform object (<renpy.display.image.ImageReference object ('dn', 'angryNTalk') at 0x0000000043ca3980>) at 0x0000000043ca3050>) at 0x0000000043ca2cf0>> > Transform[dim] > Transform[fn=_sprite_pop_fn,popw=750.0] > ImageReference<('dn', 'angryNTalk')> > Transform > TransitionAnimation
         bounds (9.0, 64.8, 750.0, 750.0)
 == L10 hide dn +0.15                             transition=None
-      frames=133 transitions seen=['sprite_exit_left']
+      frames=167 transitions seen=['sprite_exit_left']
       prefs_trans=2 suppress=False skipping=None less_updates=False pending=None ongoing=[]
       queued Partial suppress_before=False pending=Partial old_scene=["'bottom'", "'master'", "'overlay'", "'screens'", "'top'", "'transient'", 'None']
    pl  pl sadTalk               slot=char_right    xoffset=576.0    alpha=1.0   zorder=0
         chain  ATLTransform:char_right > ImageReference<('pl', 'sadTalk')> > Transform > TransitionAnimation
         bounds (1161.0, 64.8, 750.0, 750.0)
 == L10b exit finished                            transition=None
-      frames=607 transitions seen=[]
+      frames=719 transitions seen=[]
    pl  pl sadTalk               slot=char_right    xoffset=576.0    alpha=1.0   zorder=0
         chain  ATLTransform:char_right > ImageReference<('pl', 'sadTalk')> > Transform > TransitionAnimation
         bounds (1161.0, 64.8, 750.0, 750.0)
 == L11 animations off: hide pl                   transition=None
-      frames=122 transitions seen=[]
+      frames=156 transitions seen=[]
 == L11b animations off: show gk, no slot         transition=None
-      frames=99 transitions seen=[]
+      frames=131 transitions seen=[]
    gk  gk neutral               slot=char_center   xoffset=0.0      alpha=1.0   zorder=0
         chain  ATLTransform:char_center > ImageReference<('gk', 'neutral')> > Transform > TransitionAnimation
         bounds (absolute(585.0), absolute(64.8), 750.0, 750.0)
 == L12 cd teacher + gk                           transition=None
-      frames=704 transitions seen=[]
+      frames=872 transitions seen=[]
    gk  gk neutral               slot=char_center   xoffset=0.0      alpha=1.0   zorder=0
         chain  ATLTransform:char_center > ImageReference<('gk', 'neutral')> > Transform > TransitionAnimation
         bounds (absolute(585.0), absolute(64.8), 750.0, 750.0)
@@ -118,16 +118,16 @@
         chain  ATLTransform:char_teacher > ImageReference<('cd', 'neutral')> > Transform > TransitionAnimation
         bounds (absolute(547.5), absolute(10.8), 825.0, 825.0)
 == L13 scene with sprites on stage +0.3          transition=None
-      frames=186 transitions seen=['sprite_scene_fade']
+      frames=224 transitions seen=['sprite_scene_fade']
       prefs_trans=2 suppress=False skipping=None less_updates=False pending=None ongoing=[]
       queued Partial suppress_before=False pending=Partial old_scene=["'bottom'", "'master'", "'overlay'", "'screens'", "'top'", "'transient'", 'None']
       queued Partial suppress_before=False pending=Partial old_scene=["'bottom'", "'master'", "'overlay'", "'screens'", "'top'", "'transient'", 'None']
       queued Partial suppress_before=False pending=Partial old_scene=["'bottom'", "'master'", "'overlay'", "'screens'", "'top'", "'transient'", 'None']
 == L14 settled                                   transition=None
 == L15 legacy enter(left) +0.15                  transition=None
-   gk  gk neu                   slot=char_left     xoffset=-944.6   alpha=0.518 zorder=0
+   gk  gk neu                   slot=char_left     xoffset=-955.8   alpha=0.503 zorder=0
         chain  ATLTransform:char_left > ImageReference<('gk', 'neu')> > Transform > TransitionAnimation
-        bounds (absolute(-354.5), absolute(64.8), 750.0, 750.0)
+        bounds (absolute(-366.8), absolute(64.8), 750.0, 750.0)
 == L16 legacy dn_default slide_in_right char_focus transition=None
    dn  dn eat                   slot=char_right    xoffset=576.0    alpha=1.0   zorder=0
         chain  ATLTransform:char_right > ImageReference<('dn', 'eat')> > Transform > TransitionAnimation
@@ -138,7 +138,7 @@
 == L17 legacy pl_default + nod                   transition=None
    pl  pl eating                slot=char_left     xoffset=-576.0   alpha=1.0   zorder=0
         chain  ATLTransform:char_left > ATLTransform:nod > ImageReference<('pl', 'eating')> > Transform > TransitionAnimation
-        bounds (absolute(9.0), absolute(67.1), 750.0, 750.0)
+        bounds (absolute(9.0), absolute(64.7), 750.0, 750.0)
    dn  dn eat                   slot=char_right    xoffset=576.0    alpha=1.0   zorder=0
         chain  ATLTransform:char_right > ImageReference<('dn', 'eat')> > Transform > TransitionAnimation
         bounds (absolute(1161.0), absolute(64.8), 750.0, 750.0)

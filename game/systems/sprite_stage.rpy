@@ -418,6 +418,15 @@ init 10 python:
             s["trace"].append(row)
             if len(s["trace"]) > 5000:
                 del s["trace"][0]
+            # The store (and so s["trace"]) is restored on every new game start; the smoke
+            # suite's teardown needs the whole run, so keep a copy off the store.
+            import renpy.exports as _sx
+            _all = getattr(_sx, "_sprite_trace_all", None)
+            if _all is None:
+                _all = _sx._sprite_trace_all = []
+            _all.append(row)
+            if len(_all) > 20000:
+                del _all[0]
 
 
     def _sprite_say_hook(who, *args, **kwargs):

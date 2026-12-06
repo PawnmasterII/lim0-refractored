@@ -25,6 +25,7 @@ testsuite global:
         assert screen "main_menu"
 
     teardown:
+        $ renpy.store._test_write_trace()
         $ renpy.store._test_write_log()
         exit
 
@@ -236,6 +237,18 @@ init 999 python:
             path = os.path.join(renpy.config.gamedir, "tests", "choices.log")
             with io.open(path, "w", encoding="utf-8") as f:
                 f.write(u"\n".join(_exports._lim0_test["choices"]))
+
+        def _test_write_trace():
+            """Say-hook trace of the whole run (specs/sprite-direction: tools/check_trace.py reads it)."""
+            import json
+            ev = os.path.join(renpy.config.basedir, "specs", "sprite-direction", "evidence")
+            if not os.path.isdir(ev):
+                os.makedirs(ev)
+            stage = getattr(renpy.store, "_sprite_stage", {})
+            trace = list(getattr(_exports, "_sprite_trace_all", None) or stage.get("trace", []))
+            with io.open(os.path.join(ev, "smoke_trace.json"), "w", encoding="utf-8") as f:
+                f.write(json.dumps({"trace": trace, "log": list(stage.get("log", []))}, default=str))
+            _exports._sprite_trace_all = []   # one file per suite run, not per process
 
         def _test_auto_input(prompt, default="", length=None, **kwargs):
             _test_log(u"input> " + prompt)

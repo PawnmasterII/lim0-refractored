@@ -107,11 +107,15 @@ def normalize_at(tag, expr):
     return ", ".join(parts)
 
 
+HIDE_RE = re.compile(r'^(\s*)hide\s+(pl|dn|gk|cd)((?:\s+(?!at\b|with\b)[A-Za-z0-9_]+)+)(\s*#.*)?\s*$')
+
+
 def rewrite_file(path, bare):
     text = path.read_bytes().decode("utf-8-sig")
     crlf = "\r\n" in text
+    lines = text.replace("\r\n", "\n").split("\n")
     out, n = [], 0
-    for line in text.replace("\r\n", "\n").split("\n"):
+    for i, line in enumerate(lines):
         new = line
         m = SAY_RE.match(line)
         if m:
@@ -125,9 +129,26 @@ def rewrite_file(path, bare):
                 if at and not normalize_at(tag, at):
                     at2 = ""
                 new = f"{indent}show {tag} {attrs2}{at2}{withc or ''}{comment or ''}"
+            else:
+                m = HIDE_RE.match(line)
+                if m:
+                    # renpy.hide ignores attributes. `hide pl x talk` directly followed by
+                    # `show pl ...` is the hand-written mouth flap: drop it (the stage owns the
+                    # mouth, the show replaces the expression). Otherwise it is a real exit:
+                    # keep it, without the meaningless attributes.
+                    indent, tag, attrs, comment = m.groups()
+                    j = i + 1
+                    while j < len(lines) and not lines[j].strip():
+                        j += 1
+                    nxt = SHOW_RE.match(lines[j]) if j < len(lines) else None
+                    if nxt and nxt.group(2) == tag:
+                        new = None
+                    else:
+                        new = f"{indent}hide {tag}{comment or ''}"
         if new != line:
             n += 1
-        out.append(new)
+        if new is not None:
+            out.append(new)
     joined = "\n".join(out)
     return (joined.replace("\n", "\r\n") if crlf else joined), n
 

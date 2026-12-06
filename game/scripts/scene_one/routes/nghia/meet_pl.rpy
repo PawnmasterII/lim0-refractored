@@ -7,10 +7,9 @@ label route_nghia_meet_pl:
     show pl eating at char_left
     pl "Chào bạn mới dễ thương nha. Mình là Phong Lê, cứ gọi cả cụm như thế chứ đừng gọi Phong nha hì hì."
 
-    hide pl eating talk
     show pl eating at char_left, pop_expression
 
-    hide pl eating ntalk
+    hide pl
     menu:
         "Gọi Phong":
 
@@ -18,16 +17,14 @@ label route_nghia_meet_pl:
             pl "[player_name] đừng gọi mình như thế được không"
             pl "Mình bị nổi da gà ấy"
 
-            hide pl angry talk
             show pl angry at char_center
 
             "Bạn xin lỗi Phong Lê vè hỏi tại sao cậu ấy không thích được gọi là Phong?"
 
-            hide pl angry ntalk
             show pl angry at char_center, pop_expression
             pl "Tại nghe nó trống mà nó kì kì sao á, còn gọi Hồng Phong thì nghe nó bị sến lắm"
 
-            hide pl angry talk
+            hide pl
 
             menu:
                 "Tiếp tục gọi là Phong":
@@ -39,7 +36,6 @@ label route_nghia_meet_pl:
                     show pl angry at char_left, pop_expression
                     pl "Nghe như kiểu bị gọi kiểm tra miệng ấy"
 
-                    hide pl angry talk
                     show pl fakecry at char_left, pop_expression
                 "Gọi Phong Lê":
                     $ phong_name = "Phong Lê"
@@ -58,6 +54,7 @@ label route_nghia_meet_pl:
 
             show pl confused at fade_out
     # DN enters from right side - use char_right for 2-character scene
+    show dn neutral at char_right
     dn "Mày lại bắt người khác gọi mày là Phong Lê hả"
 
     hide pl

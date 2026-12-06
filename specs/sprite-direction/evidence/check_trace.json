@@ -1,0 +1,15 @@
+{
+ "rules": [
+  "R1 speaker visible",
+  "R2 speaker mouth Talk",
+  "R3 listeners closed",
+  "R4 listeners dimmed"
+ ],
+ "violations": {
+  "R1 speaker visible": [],
+  "R2 speaker mouth Talk": [],
+  "R3 listeners closed": [],
+  "R4 listeners dimmed": []
+ },
+ "lines": 1318
+}
