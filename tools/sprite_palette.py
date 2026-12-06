@@ -50,8 +50,8 @@ def palette(reg):
         if tag not in TAGS:
             continue
         emo, kind = None, None
-        if key.endswith("ntalk") and len(key) > 6:
-            emo, kind = key[:-6], "ntalk"
+        if key.endswith("ntalk") and len(key) > 5:
+            emo, kind = key[:-5], "ntalk"
         elif key.endswith("talk") and len(key) > 4:
             emo, kind = key[:-4], "talk"
         elif key.endswith("static") and len(key) > 6:
