@@ -16,7 +16,7 @@ label game_over_health:
 
     "Bạn bắt đầu gọi món và ăn lấy ăn để. Trong cơn no, bạn lờ mờ cảm thấy mình đã quên gì đó nhưng không nào nhớ được ra."
 
-    scene bg gameover with fade
+    scene bg gameover health with fade
     $ renpy.pause(0.5)
     "Vài tháng sau..."
     
@@ -24,8 +24,12 @@ label game_over_health:
     
     "Bạn gục ngã, không những bạn chẳng làm được gì mà lại còn bị bệnh."
     
-    centered "{color=#FFD700}(Bạn nhận được thành tựu){/color}"
-    centered "{size=+10}{color=#FFD700}VSOUL KHÓC SAU (KHI ĂN) CÁNH GÀ{/color}{/size}"
+    ## Game-over card: achievement "VSOUL KHÓC SAU (KHI ĂN) CÁNH GÀ" — rewind returns to the choice point
+    call screen game_over_card(
+        "images/GAMEOVER/HEALTH/text_1_vsoul.png",
+        "images/GAMEOVER/HEALTH/vsoul.png",
+        "images/GAMEOVER/HEALTH/text_2_vsoul.png",
+        text1_y=140, title_y=400, text2_y=650)
     
     ## Return to the choice point so the player can try again
     jump choice_initial_hub

@@ -1312,7 +1312,7 @@ style help_label_text:
 ## Additional screens
 ################################################################################
 
-screen gk:
+screen gk():
     tag menu
     # Hide all character sprites when this screen appears
     on "show" action [Hide("mc"), Hide("gk"), Hide("dn"), Hide("pl"), Hide("cd"), Hide("uk")]
@@ -1323,7 +1323,7 @@ screen gk:
 
     textbutton _("Return") action Return() style "return_button"
 
-screen dn:
+screen dn():
     tag menu
     # Hide all character sprites when this screen appears
     on "show" action [Hide("mc"), Hide("gk"), Hide("dn"), Hide("pl"), Hide("cd"), Hide("uk")]
@@ -1334,7 +1334,7 @@ screen dn:
 
     textbutton _("Return") action Return() style "return_button"
 
-screen pl:
+screen pl():
     tag menu
     # Hide all character sprites when this screen appears
     on "show" action [Hide("mc"), Hide("gk"), Hide("dn"), Hide("pl"), Hide("cd"), Hide("uk")]

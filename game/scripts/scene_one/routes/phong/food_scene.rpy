@@ -2,7 +2,6 @@
 # First scene in Phong route — player meets Phong Le and Dai Nghia during class
 
 label route_phong_food_scene:
-    $ fp_pl += 1
 
 
     "Bạn từ từ đi vòng ra đằng sau Gia Khiếu đang ngủ, cẩn thận từng bước đi để không lỡ làm cậu ta tỉnh giấc"

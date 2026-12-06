@@ -48,7 +48,7 @@ init python:
     # Locked slot thumbnail: lock.png centred on a transparent 700x333 canvas.
     _gallery_locked_thumb = Composite(
         (700, 333),
-        (292, 111), im.Scale("gui/gallery/gk/lock.png", 115, 110)
+        (292, 111), Transform("gui/gallery/gk/lock.png", size=(115, 110))
     )
 
     def _register_gallery(char, cat, cg_list):
@@ -96,7 +96,7 @@ screen gk_gallery(category="friendship", page=0):
     $ _total_pages = max(1, (len(_cgs) + 3) // 4)
     $ _cur         = max(0, min(page, _total_pages - 1))
     $ _start       = _cur * 4
-    $ _page_btns   = [g.make_button("gk_{}_{}".format(category, _start+_i), im.Scale(_cgs[_start+_i], 700, 333), locked=_gallery_locked_thumb, xsize=700, ysize=333) if _start+_i < len(_cgs) else None for _i in range(4)]
+    $ _page_btns   = [g.make_button("gk_{}_{}".format(category, _start+_i), Transform(_cgs[_start+_i], size=(700, 333)), locked=_gallery_locked_thumb, xsize=700, ysize=333) if _start+_i < len(_cgs) else None for _i in range(4)]
 
     add "gui/gallery/gk/layout_unlocked.png"
 

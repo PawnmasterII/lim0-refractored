@@ -1,44 +1,23 @@
-# Directories that Ren'Py changes files in.
-/game/saves
-/game/cache
+# Ren'Py build artifacts
+*.rpyc
+*.rpymc
+game/cache/
+game/saves/
+game/backups/
+game/lint.txt
+errors.txt
+traceback.txt
+log.txt
 
-# Compiled script files. These are important for saving, and so should
-# be preserved by developer and build systems after the game has been released.
-/game/**/*.rpyc
-/game/**/*.rpymc
+# Ren'Py `test` runner artifacts
+tests/screenshots/
+game/tests/choices.log
+game/tests/trace.log
 
-# Files Ren'Py can generate.
-/game/**/*.bak
-/game/**/*.new
-/game/**/*.old
-
-# Error, log, and output files.
-/errors.txt
-/files.txt
-/image_cache.txt
-/log.txt
-/save_dump.txt
-/traceback.txt
-
-# Launcher-generated files.
-/dialogue.tab
-/dialogue.txt
-/strings.json
-
-# System files to ignore
+# OS / editors
 .DS_Store
+Thumbs.db
 .vscode/
+*.bak
+*.orig
 
-# Keep only: game/, .kilocode/
-# Everything else at root level is ignored
-/*
-!/game/
-!/.kilocode/
-
-# But keep .gitignore itself
-!/.gitignore
-
-# Ignore documentation
-/docs/
-/agent_system/
-/knowledge/

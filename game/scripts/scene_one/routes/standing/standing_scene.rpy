@@ -1,5 +1,11 @@
 # scripts/scene_one/routes/standing/standing_scene.rpy
-# Player chooses to stand instead of sitting
+# Player chooses to stand instead of sitting (design script pp. 12-24).
+#
+# Flow: route_standing_scene → standing_help_choice
+#         ├─ standing_accept_help → menu (p19) → standing_accept_pl_sit → greet/silent GK
+#         │                                  → standing_after_gk_intro → menu (p22) → standing_menu_after
+#         └─ standing_refuse_help → MISS OUT game over → choice_initial_hub
+#       standing_gk_concern (p23) → standing_menu_after → return (scene_end plays the dismissal)
 
 label route_standing_scene:
     
@@ -80,9 +86,6 @@ label route_standing_scene:
 
     unknown "Chắc thế…"
 
-    $ fp_pl -= 1
-    $ fp_dn -= 2
-
     hide dn awkward talk
     hide pl surprised ntalk
     show pl annoyed talk at char_left
@@ -129,9 +132,6 @@ label route_standing_scene:
     
     gk "Để yên tao ngủ.."
     
-
-    $ fp_gk -= 1
-    
     show gk wakingup yawn at fade_out
     
     "Bạn muốn thanh minh nhưng lại thấy ngại, nên đành thôi"
@@ -173,6 +173,8 @@ label route_standing_scene:
 
     hide dn neutral ntalk
     
+    jump standing_help_choice
+
 label standing_help_choice:
     menu:
         "Đồng ý và cảm ơn":
@@ -288,160 +290,155 @@ label standing_accept_help:
     
     dn "Đúng rồi, câu nào khó thì hỏi Phong ok hơn"
     
-    $ fp_pl += 2
-    
     hide dn smile talk
     hide pl smile ntalk
 
     menu:
         "Nói lần sau sẽ ngồi với Phong":
+            $ fp_pl += 2
             jump standing_accept_pl_sit
         
         "Tỏ ra lo ngại về cậu bạn Gia Khiếu sẽ ngồi cạnh bạn nếu bạn ngồi với Phong":
             jump standing_gk_concern
             
-    label standing_accept_pl_sit:
-        pl "[player_name] nói rồi đó nha, lần sau mình sẽ giữ chỗ cho cậu"
+label standing_accept_pl_sit:
+    pl "[player_name] nói rồi đó nha, lần sau mình sẽ giữ chỗ cho cậu"
 
-        show pl ponderTalk at char_center, fade_in
+    show pl ponderTalk at char_center, fade_in
 
-        pl "Cả để nói Gia Khiếu bớt chắn đường vào nữa"
+    pl "Cả để nói Gia Khiếu bớt chắn đường vào nữa"
 
-        show pl annoyed talk
+    show pl annoyed talk
 
-        pl "Khiếu!"
-        pl "Bữa sau bạn mới ngồi với mình, mày phải đàng hoàng lên đấy"
-        
-        show pl neutral ntalk at exit_to_right
-        hide dn smile ntalk
-        show gk wakingup ntalk at enter("center")
-        
-        "Gia Khiếu dần ngồi dậy, trên mặt vẫn còn bịt mắt."
-        
-        hide gk wakingup ntalk
-        hide pl
+    pl "Khiếu!"
+    pl "Bữa sau bạn mới ngồi với mình, mày phải đàng hoàng lên đấy"
+    
+    show pl neutral ntalk at exit_to_right
+    hide dn smile ntalk
+    show gk wakingup ntalk at enter("center")
+    
+    "Gia Khiếu dần ngồi dậy, trên mặt vẫn còn bịt mắt."
+    
+    hide gk wakingup ntalk
+    hide pl
 
-        menu:
-            "Chào Khiếu":
-                jump standing_greet_gk
-                
-            "Không nói gì":
-                jump standing_silent_gk
-        jump standing_menu_after
+    menu:
+        "Chào Khiếu":
+            jump standing_greet_gk
+            
+        "Không nói gì":
+            jump standing_silent_gk
+    jump standing_menu_after
 
-    label standing_greet_gk:
-        "Bạn chào Gia Khiếu và giới thiệu bản thân"
-        
-        show gk wakingup talk at enter("center")
-        
-        gk "...Gia Khiếu"
-        
-        show gk wakingupNTalk at fade_out
+label standing_greet_gk:
+    "Bạn chào Gia Khiếu và giới thiệu bản thân"
+    
+    show gk wakingup talk at enter("center")
+    
+    gk "...Gia Khiếu"
+    
+    show gk wakingupNTalk at fade_out
 
-        "Gia Khiếu gật đầu một cái, xong lại nằm xuống ngủ tiếp"
-        
+    "Gia Khiếu gật đầu một cái, xong lại nằm xuống ngủ tiếp"
+    
+    $ fp_gk += 1
+    
+    jump standing_after_gk_intro
 
-        $ fp_gk += 1
-        
-        jump standing_after_gk_intro
+label standing_silent_gk:
 
-    label standing_silent_gk:
+    show gk wakingup ntalk at fade_in, char_center
 
-        show gk wakingup ntalk at fade_in, char_center
+    "Bạn không nói gì và nhìn chằm chằm vào Gia Khiếu"
+    
+    hide gk wakingup ntalk
+    show gk wakingup ntalk at char_center
+    
+    gk "..."
+    
+    show gk wakingup ntalk at sad_droop, fade_out
 
-        "Bạn không nói gì và nhìn chằm chằm vào Gia Khiếu"
-        
-        hide gk wakingup ntalk
-        show gk wakingup ntalk at char_center
-        
-        gk "..."
-        
-        show gk wakingup ntalk at sad_droop, fade_out
+    "Gia Khiếu không nói gì, quay đầu sang bên còn lại và ngủ tiếp"
+    
+    $ fp_gk -= 1
+    
+    hide gk wakingup ntalk
+    show pl confused talk at enter("left")
+    
+    "Phong Lê nhìn thấy sự gượng gạo giữa bạn và Gia Khiếu"
+    
+    pl "[player_name] có vẻ ít nói phết nhỉ…"
+    
+    $ fp_pl -= 2
+    
+    jump standing_after_gk_intro
 
-        "Gia Khiếu không nói gì, quay đầu sang bên còn lại và ngủ tiếp"
-        
-        $ fp_gk -= 1
-        
-        hide gk wakingup ntalk
-        show pl confused talk at enter("left")
-        
-        "Phong Lê nhìn thấy sự gượng gạo giữa bạn và Gia Khiếu"
-        
-        pl "[player_name] có vẻ ít nói phết nhỉ…"
-        
-        $ fp_pl -= 2
-        
-        jump standing_after_gk_intro
+label standing_after_gk_intro:
+    hide gk wakingup ntalk
+    hide gk wakingup talk
+    # 2-character scene - PL left, DN right
+    show pl neutral talk at enter("left")
+    
+    pl "Thằng bạn mình hay ngủ lắm, trong lớp không làm phiền đến [player_name] đâu"
+    
+    show pl neutral ntalk at char_left
+    show dn neutral talk at enter, char_right
+    
+    dn "Ừm, Gia Khiếu lành tính lắm"
+    
+    show dn neutral ntalk at char_right
+    
+    "Bạn gật đầu"
+    
+    hide dn neutral ntalk
+    show dn neutral talk at char_right, pop_expression
+    
+    dn "Tui làm bài tiếp đây, có gì khó [player_gender] cứ nói tui nhé."
+    dn "Tui không giải được thì tui đưa Phong giải"
+    
+    hide dn neutral talk
+    hide pl neutral ntalk
+    show pl smile talk at pop_expression, char_left
+    show dn neutral ntalk at char_right
+    
+    pl "Ừm ừm đúng rồi"
+    
+    hide pl smile talk
+    hide dn neutral ntalk
+    
+    menu:
+        "Nói rằng bạn cũng nên tự làm và sẽ chỉ hỏi những câu quan trọng":
+            jump standing_self_rely
 
-    label standing_after_gk_intro:
-        hide gk wakingup ntalk
-        hide gk wakingup talk
-        # 2-character scene - PL left, DN right
-        show pl neutral talk at enter("left")
-        
-        pl "Thằng bạn mình hay ngủ lắm, trong lớp không làm phiền đến [player_name] đâu"
-        
-        show pl neutral ntalk at char_left
-        show dn neutral talk at enter, char_right
-        
-        dn "Ừm, Gia Khiếu lành tính lắm"
-        
-        show dn neutral ntalk at char_right
-        
-        "Bạn gật đầu"
-        
-        hide dn neutral ntalk
-        show dn neutral talk at char_right, pop_expression
-        
-        dn "Tui làm bài tiếp đây, có gì khó [player_gender] cứ nói tui nhé."
-        dn "Tui không giải được thì tui đưa Phong giải"
-        
-        hide dn neutral talk
-        hide pl neutral ntalk
-        show pl smile talk at pop_expression, char_left
-        show dn neutral ntalk at char_right
-        
-        pl "Ừm ừm đúng rồi"
-        
-        hide pl smile talk
-        hide dn neutral ntalk
-        
-        menu:
-            "Nói rằng bạn cũng nên tự làm và sẽ chỉ hỏi những câu quan trọng":
-                jump standing_self_rely
+        "Đồng ý và cảm ơn hai người đã giúp đỡ":
+            jump standing_thank_both
 
-            "Đồng ý và cảm ơn hai người đã giúp đỡ":
-                jump standing_thank_both
+label standing_self_rely:
+    "Bạn nói mình cũng nên tự làm và sẽ chỉ hỏi những câu quan trọng"
 
-    label standing_self_rely:
-        "Bạn nói mình cũng nên tự làm và sẽ chỉ hỏi những câu quan trọng"
+    show dn neutral talk at fade_in, char_right
 
-        show dn neutral talk at fade_in, char_right
+    dn "Oke tự làm cũng giúp dễ hiểu bài hơn á"
 
-        dn "Oke tự làm cũng giúp dễ hiểu bài hơn á"
+    show dn neutralNTalk at fade_out
 
-        show dn neutralNTalk at fade_out
+    jump standing_menu_after
 
-        jump standing_menu_after
+label standing_thank_both:
+    "Bạn cảm ơn hai người đã giúp đỡ"
 
-    label standing_thank_both:
-        "Bạn cảm ơn hai người đã giúp đỡ"
+    show pl laugh talk at enter("left"), char_center
 
-        show pl laugh talk at enter("left"), char_center
+    pl "Cứ tin mình! Mình giải toán nhanh hơn Max Verstappen đua nữa"
 
-        pl "Cứ tin mình! Mình giải toán nhanh hơn Max Verstappen đua nữa"
+    show pl laughNTalk at fade_out
 
-        show pl laughNTalk at fade_out
+    $ fp_pl += 1
 
-        $ fp_pl += 1
-        $ seating_choice = "seat1"
+    hide dn
+    hide pl
 
-        hide dn
-        hide pl
-
-        "Bạn tập trung học bài, thời gian trôi nhanh bất ngờ khi bạn đã quen với lớp và nhịp giảng của cô."
-
-        return
+    jump standing_menu_after
 
 label standing_gk_concern:
     "Tỏ ra lo ngại về cậu bạn Gia Khiếu sẽ ngồi cạnh mình nếu mình ngồi với Phong"
@@ -525,14 +522,16 @@ label standing_refuse_help:
 
     scene black with fade
 
-    centered "{color=#FF0000}GAME OVER{/color}"
-
     "Bạn trôi qua đời học sinh tẻ nhạt bình thường."
     "Tốt nghiệp với tấm bằng bình thường."
     "Đi làm một công việc bình thường."
     "Cuộc sống của bạn xoay quanh hai chữ bình thường."
 
-    centered "{color=#FFD700}Bạn nhận được thành tựu{/color}"
-    centered "{size=+10}{color=#FFD700}MISS OUT{/color}{/size}"
+    ## Game-over card: achievement "MISS OUT" — rewind returns to the choice point
+    call screen game_over_card(
+        "images/GAMEOVER/MISSOUT/text_1_missout.png",
+        "images/GAMEOVER/MISSOUT/missout.png",
+        None,
+        text1_y=140, title_y=547)
 
     jump choice_initial_hub

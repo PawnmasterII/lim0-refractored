@@ -1,5 +1,5 @@
 # scripts/scene_one/shared/nghia_pl_common.rpy
-# Shared ending scene used by both Nghia route (meet_pl) and Khieu route (meet_nghia_pl).
+# Shared ending scene for the Nghia route (meet_pl.rpy).
 # Called after the player has been introduced to Phong Lê and Đại Nghĩa and the context
 # of how Nghĩa got into the class has just been set up.
 #

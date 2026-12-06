@@ -181,7 +181,7 @@ label gia_khieu_sleeping_scene_1:
 
             hide gk sleepingNTalk
 
-            show pl seriousMonkey   
+            show pl ponderTalk   
 
             pl "???"
 

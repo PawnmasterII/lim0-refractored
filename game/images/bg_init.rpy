@@ -1,36 +1,18 @@
 # images/bg_init.rpy
 ## ============================================
-## BACKGROUND IMAGES
+## BACKGROUND IMAGES  (all sources are 1920x1080, used natively)
 ## ============================================
-##
-## Background images for all scenes.
-## Naming convention: bg_{location}
-##
-## ============================================
+## Naming convention: bg_<location>
 
-## ============================================
-## CHAPTER 1 BACKGROUNDS
-## ============================================
+## --- Outdoor ---
+image bg alley   = "images/Background/Alley.png"
+image bg streets = "images/Background/Streets.png"
+image bg gate    = "images/Background/Gate.png"
 
-## --- Outdoor Locations ---
-image bg alley = im.Scale("images/bg/ngo.jpg", 1920, 1080)
-image bg alley2 = im.Scale("images/Background/Alley.png", 1920, 1080)
-image bg streets = im.Scale("images/Background/Streets.png", 1920, 1080)
-image bg gate = im.Scale("images/Background/Gate.png", 1920, 1080)
+## --- Indoor ---
+image bg class  = "images/Background/Class.png"
+image bg eatery = "images/Background/Eatery.png"
 
-## --- Indoor Locations ---
-image bg classroom = im.Scale("images/bg/lop co duyen.jpg", 1920, 1080)
-image bg class = im.Scale("images/Background/Class.png", 1920, 1080)
-image bg eatery = im.Scale("images/Background/Eatery.png", 1920, 1080)
-image bg food stall = im.Scale("images/bg/street vendor.jpg", 1920, 1080)
-
-## ============================================
-## GAME OVER BACKGROUNDS
-## ============================================
-
-image bg gameover = im.Scale("images/gameover/health/gallery (23).png", 1920, 1080)
-image bg gameover1 = im.Scale("images/gameover/health/gallery (22).png", 1920, 1080)
-
-## --- Named Game Over Backgrounds ---
-image bg game over health = im.Scale("images/gameover/health/gallery (23).png", 1920, 1080)
-image bg game over truant = im.Scale("images/gameover/health/gallery (22).png", 1920, 1080)
+## --- Game Over (scene art; the card layers are composed by screen game_over_card) ---
+image bg gameover health = "images/GAMEOVER/HEALTH/background_vsoul.png"
+image bg gameover truant = "images/GAMEOVER/TRUANT/background_ksdt.png"

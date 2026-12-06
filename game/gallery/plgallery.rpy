@@ -28,7 +28,7 @@ init 1 python:
 
     _pl_gallery_locked_thumb = Composite(
         (700, 333),
-        (292, 111), im.Scale("gui/gallery/pl/lock.png", 115, 110)
+        (292, 111), Transform("gui/gallery/pl/lock.png", size=(115, 110))
     )
 
     _register_gallery("pl", "friendship", pl_friendship_cgs)
@@ -44,7 +44,7 @@ screen pl_gallery(category="friendship", page=0):
     $ _total_pages = max(1, (len(_cgs) + 3) // 4)
     $ _cur         = max(0, min(page, _total_pages - 1))
     $ _start       = _cur * 4
-    $ _page_btns   = [g.make_button("pl_{}_{}".format(category, _start+_i), im.Scale(_cgs[_start+_i], 700, 333), locked=_pl_gallery_locked_thumb, xsize=700, ysize=333) if _start+_i < len(_cgs) else None for _i in range(4)]
+    $ _page_btns   = [g.make_button("pl_{}_{}".format(category, _start+_i), Transform(_cgs[_start+_i], size=(700, 333)), locked=_pl_gallery_locked_thumb, xsize=700, ysize=333) if _start+_i < len(_cgs) else None for _i in range(4)]
 
     add "gui/gallery/pl/layout_unlocked.png"
 
