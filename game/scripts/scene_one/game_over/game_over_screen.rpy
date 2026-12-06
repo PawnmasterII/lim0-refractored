@@ -10,6 +10,11 @@
 
 screen game_over_card(text1, title, text2, text1_y=140, title_y=400, text2_y=650):
     modal True
+
+    ## The card is modal, so the quick-menu bar would be visible but dead:
+    ## hide it while the card is up, restore it when the card closes.
+    on "show" action SetVariable("quick_menu", False)
+    on "hide" action SetVariable("quick_menu", True)
     add "images/GAMEOVER/HEALTH/game_over.png" pos (87, 100)
     add "images/GAMEOVER/HEALTH/paper.png" pos (997, 80)
     add text1 xcenter 1405 ypos text1_y
