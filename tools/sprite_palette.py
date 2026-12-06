@@ -28,6 +28,8 @@ TAGS = ("pl", "dn", "gk", "cd")
 OWNED = {"sprite_palette.rpy", "sprite_alias_images.rpy"}
 # frame-name spelling variants that belong to the same emotion (Talk and NTalk spelled differently)
 MERGE = {("gk", "sadde"): "sadden"}
+# names whose suffix is ambiguous ("saddenTalk" also ends in "ntalk"): force the classification
+OVERRIDE = {("gk", "saddentalk"): ("sadden", "talk")}
 IMAGE_RE = re.compile(r'^\s*image\s+([A-Za-z0-9_]+)((?:\s+[A-Za-z0-9_]+)*)\s*[:=]', re.M)
 
 
@@ -52,7 +54,9 @@ def palette(reg):
         if tag not in TAGS:
             continue
         emo, kind = None, None
-        if key.endswith("ntalk") and len(key) > 5:
+        if (tag, key) in OVERRIDE:
+            emo, kind = OVERRIDE[(tag, key)]
+        elif key.endswith("ntalk") and len(key) > 5:
             emo, kind = key[:-5], "ntalk"
         elif key.endswith("talk") and len(key) > 5:
             emo, kind = key[:-4], "talk"

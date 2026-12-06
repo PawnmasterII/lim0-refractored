@@ -73,7 +73,7 @@ init -5 python:
                 "flustered": {"talk": 'gk flusteredTalk', "ntalk": 'gk flusteredNTalk', "static": None, "alias": 'gk flusteredNTalk'},
                 "neu": {"talk": 'gk neuTalk', "ntalk": 'gk neuNTalk', "static": None, "alias": 'gk neuNTalk'},
                 "neutral": {"talk": 'gk neutral talk', "ntalk": 'gk neutral ntalk', "static": None, "alias": 'gk neutral ntalk'},
-                "sadden": {"talk": None, "ntalk": 'gk saddenTalk', "static": None, "alias": 'gk saddenTalk'},
+                "sadden": {"talk": 'gk saddenTalk', "ntalk": 'gk saddenNTalk', "static": None, "alias": 'gk saddenNTalk'},
                 "sleeping": {"talk": 'gk sleepingTalk', "ntalk": 'gk sleepingNTalk', "static": None, "alias": 'gk sleeping'},
                 "smile": {"talk": 'gk smileTalk', "ntalk": 'gk smileNTalk', "static": 'gk smile static', "alias": 'gk smileNTalk'},
                 "surprised": {"talk": 'gk surprisedTalk', "ntalk": 'gk surprisedNTalk', "static": None, "alias": 'gk surprisedNTalk'},
