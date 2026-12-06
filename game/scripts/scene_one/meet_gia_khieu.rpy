@@ -8,7 +8,7 @@ label meet_gia_khieu:
     
     "Bỗng bạn nghe thấy một âm thanh bên cạnh, hình như là một tiếng ngáp. Khi bạn nhìn sang thì thấy một cậu bạn trạc tuổi đi ngang qua."
     
-    show gk back at enter("center")
+    show gk back at char_center
 
     "Cậu ta mặc một cái áo để mà nói đúng thì trông một chín một mười với đồng phục công nhân nhà máy sữa."
     
@@ -55,14 +55,14 @@ label meet_gia_khieu:
             $ thanked_khieu = True
 
             "Bạn cảm ơn cậu ta"
-            show gk neutral ntalk at fade_in, nod_bounce
+            show gk neutral at fade_in, nod_bounce
 
             unknown "*gật đầu* ..."
             hide gk
 
         "Không nói gì":
             "..."
-            show gk neutral ntalk at enter("center")
+            show gk neutral at char_center
             unknown "..."
             hide gk
 

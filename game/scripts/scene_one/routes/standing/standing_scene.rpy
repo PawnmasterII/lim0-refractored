@@ -11,32 +11,32 @@ label route_standing_scene:
     
     "..."
     
-    show cd talk at char_teacher, enter
+    show cd neutral at char_teacher
 
     duyen "Sao chưa ngồi vậy con?"
 
     hide cd talk
-    show cd ntalk at char_teacher, pop_expression
+    show cd neutral at char_teacher, pop_expression
     
     "Bạn hỏi có đứng học được không"
     
     hide cd ntalk
-    show cd talk at char_teacher
+    show cd neutral at char_teacher
 
     duyen "...Con ngồi xuống học cho tập trung."
 
     hide cd talk
-    show cd ntalk at char_teacher, pop_expression
+    show cd neutral at char_teacher, pop_expression
 
     "Bạn nói rằng đứng học thấy tập trung hơn"
     
     hide cd ntalk
-    show cd talk at char_teacher
+    show cd neutral at char_teacher
 
     duyen "Vậy… con cứ làm sao cho thoải mái nhé"
 
     hide cd talk
-    show cd ntalk at char_teacher, pop_expression
+    show cd neutral at char_teacher, pop_expression
     
     "Bạn gật đầu"
     
@@ -47,63 +47,63 @@ label route_standing_scene:
     "Một vài tiếng xì xào đằng sau khiến bạn chú ý."
     
     # 2-character scene - PL left, DN right
-    show pl confused talk at enter("left")
-    show dn awkward ntalk at enter("right")
+    show pl confused at char_left
+    show dn awkward at char_right
 
     unknown "Có phải tao dọa sợ bạn mới rồi không, sao thấy người ta không chịu ngồi bàn mình vậy"
 
     hide pl confused talk
-    show pl confused ntalk at char_left
-    show dn angry talk at char_right, pop_expression
+    show pl confused at char_left
+    show dn angry at char_right, pop_expression
     
     unknown "Do mày chứ ai, ai kêu trông mày ăn vụng nhồm nhoàm kinh dị quá. Chắc bạn tưởng mày bị vấn đề đầu óc"
     
     hide pl confused ntalk
     hide dn angry talk
-    show dn angry ntalk at char_right
-    show pl smile talk at char_left, pop_expression
+    show dn angry at char_right
+    show pl smile at char_left, pop_expression
 
     unknown "Không. Tao nghĩ bạn chê mày thối đấy."
 
     hide dn angry ntalk
     hide pl smile talk
-    show dn angry talk at char_right, pop_expression
-    show pl smile ntalk at char_left
+    show dn angry at char_right, pop_expression
+    show pl smile at char_left
 
     unknown "Tao thối hồi nào??? Tao tắm trước khi đi học mà"
 
     hide dn angry talk
     hide pl smile ntalk
-    show dn angry ntalk at char_right
-    show pl surprised talk at char_left
+    show dn angry at char_right
+    show pl surprised at char_left
 
     unknown "Hay bạn nghĩ mày với tao là người xấu vậy"
 
     hide dn angry ntalk
     hide pl surprised talk
-    show dn awkward talk at char_right
-    show pl surprised ntalk at char_left
+    show dn awkward at char_right
+    show pl surprised at char_left
 
     unknown "Chắc thế…"
 
     hide dn awkward talk
     hide pl surprised ntalk
-    show pl annoyed talk at char_left
-    show dn awkward ntalk at char_right
+    show pl annoyed at char_left
+    show dn awkward at char_right
 
     unknown "Từ từ, hay do thằng Gia Khiếu vậy, nãy tao thấy bạn đi vào sau nó"
 
     hide pl annoyed talk
     hide dn awkward ntalk
-    show dn annoyed2 talk at char_right
-    show pl ponder ntalk at char_left, surprised
+    show dn annoyed2 at char_right
+    show pl ponder at char_left, surprised
 
     unknown "Ừ chắc do nó rồi, tao mà gặp nó chắc tao cũng xách dép chạy"
 
     hide dn annoyed2 talk
     hide pl ponder ntalk
-    show pl ragebaited talk at char_left, pop_expression
-    show dn annoyed2 ntalk at char_right
+    show pl ragebaited at char_left, pop_expression
+    show dn annoyed2 at char_right
 
     unknown "Tại mày đó Khiếu"
 
@@ -112,12 +112,12 @@ label route_standing_scene:
     
     "Cậu bạn ngồi giữa đánh một phát bộp vào lưng Gia Khiếu"
     
-    show gk sleeping drooling at enter("center"), shiver
+    show gk sleeping drooling at char_center, shiver
 
     "Cậu ta ngẩng đầu dậy, mặt nhăn lại trông có vẻ khó chịu"
 
     hide gk sleeping drooling
-    show gk wakingup talk at char_center, pop_expression
+    show gk wakingup at char_center, pop_expression
     
     if thanked_khieu:
         gk "...Nãy còn giữ cửa cho mà"
@@ -144,7 +144,7 @@ label route_standing_scene:
     
     "Dường như nhìn thấy bạn loay hoay với bài, cậu bạn \"Không Thối\" liền quay sang."
     
-    show dn neutral talk at enter("right"), char_center
+    show dn neutral at char_right
 
     unknown "[player_gender] không làm được bài này à?"
     
@@ -157,17 +157,17 @@ label route_standing_scene:
         "Ừm, mình chưa gặp dạng này bao giờ":
             $ trait_ss += 1
 
-            show dn smile ntalk at char_center, fade_in
+            show dn smile at char_center, fade_in
 
         "Ừa, dạng này lạ quá, mình chưa bao giờ làm, mình nghĩ nãy giờ không ra":
             $ trait_cm += 1
     
     hide dn neutral ntalk
-    show dn smile talk at char_center, fade_in
+    show dn smile at char_center, fade_in
     
     unknown "Nếu [player_gender] muốn tui có thể chỉ cách làm cho"
     
-    show dn neutral ntalk at enter("right")
+    show dn neutral at char_right
     
     "Bạn nghĩ đây là một lựa chọn quan trọng"
 
@@ -185,7 +185,7 @@ label standing_help_choice:
 
 label standing_accept_help:
 
-    show dn neutral talk at enter("right"), char_center
+    show dn neutral at char_right
     
     unknown "Câu này thì phải đổi sang chế đọ radian trên máy tính trước"
     
@@ -194,99 +194,99 @@ label standing_accept_help:
     unknown "...Rồi giờ ra đáp án rồi nè."
     
     hide dn neutral talk
-    show dn neutral ntalk at char_center
+    show dn neutral at char_center
     
     "Bạn cảm ơn cậu ấy"
     
     $ fp_dn += 3
     
-    show dn smile talk at nod_bounce
+    show dn smile at nod_bounce
     
     unknown "Không có gì đâu ha, lần sau có gì cứ hỏi tui"
     
     hide dn smile talk
-    show dn sorry talk at char_center, pop_expression
+    show dn sorry at char_center, pop_expression
     
     unknown "Quên mất, tên tui là Đại Nghĩa. Tên [player_gender] là gì nhỉ"
     
-    show dn neutral ntalk at char_center
+    show dn neutral at char_center
     
     "Bạn giới thiệu tên mình là [player_name]"
     
-    show dn neutral talk
+    show dn neutral
 
     dn "Mà sao [player_gender] lại đứng học vậy, do bọn tui nhìn dị quá à?"
     
     hide dn neutral talk
-    show dn neutral ntalk at char_center
+    show dn neutral at char_center
     
     "Bạn nói đại một lý do nào đó, chính bạn cũng không biết tại sao mình lại đứng nữa"
     
     hide dn neutral ntalk
-    show dn smile talk at char_center, nod_slow
+    show dn smile at char_center, nod_slow
     
     dn "Thôi lần sau học [player_gender] cứ ngồi xuống đi, tại đứng thấy cũng mỏi chân…"
     
     hide dn smile talk
-    show dn awkward talk at char_center
+    show dn awkward at char_center
     
     dn "Cả bọn tui tò mò không tập trung được."
     
-    show dn awkward ntalk
+    show dn awkward
 
     "Đại Nghĩa vừa dứt lời, cậu bạn bên cạnh đã ló mặt ra"
     
     hide dn awkward talk
     # Single character - PL centered
-    show pl enthusiast talk at enter("left"), char_center
+    show pl enthusiast at char_left
     
     unknown "Hellu bạn [player_name] nha! Mình là Phong Lê, và mình cũng có cùng thắc mắc với thằng này á!"
     
     hide pl enthusiast talk
-    show pl enthusiast ntalk at char_center
+    show pl enthusiast at char_center
     
     "Bạn hỏi tại sao hai người lại tò mò về việc bạn đứng, nhưng bạn cũng lờ mờ đoán được lý do"
     
-    show pl confused talk at char_center
+    show pl confused at char_center
     
     pl "Tại mình chưa thấy ai học đứng bao giờ á"
     
-    show pl smile talk at char_center
+    show pl smile at char_center
 
     pl "Cả làm bài xong cứ thấy cậu đứng cặm cụi nhìn hài hài nên mình bị mất tập trung hì hì"
     
     # 2-character scene - PL left, DN right
-    show pl smile ntalk at enter("left")
-    show dn smile talk at enter("right")
+    show pl smile at char_left
+    show dn smile at char_right
     
     dn "Tui nghĩ là không chỉ có bọn tui mất tập trung đâu.."
     
     hide pl smile ntalk
     hide dn smile talk
-    show cd ntalk at char_teacher
+    show cd neutral at char_teacher
     
     "Bạn thấy cô Duyên lâu lâu cũng nhìn sang bạn một cách hơi lo ngại, chắc lần đầu cô thấy ai đó đứng học."
     
-    show cd ntalk at fade_out
+    show cd neutral at fade_out
     # 2-character scene
-    show pl smile ntalk at fade_in, char_left
-    show dn neutral ntalk at char_right
+    show pl smile at char_left, fade_in
+    show dn neutral at char_right
     
     "Bạn cười trừ và nói bữa học sau bạn sẽ ngồi"
     
     hide cd
-    show pl smile talk at char_left
+    show pl smile at char_left
     
     pl "Ngồi với mình nè, nãy mình thấy cậu hỏi bài Nghĩa."
     
     hide pl smile talk
-    show pl enthusiast talk at char_left
+    show pl enthusiast at char_left
     
     pl "Mình cũng giỏi toán lắm á hehe, hỏi mình cũng được này"
     
     hide pl enthusiast talk
-    show pl smile ntalk at char_left
-    show dn smile talk at char_right
+    show pl smile at char_left
+    show dn smile at char_right
     
     dn "Đúng rồi, câu nào khó thì hỏi Phong ok hơn"
     
@@ -304,18 +304,18 @@ label standing_accept_help:
 label standing_accept_pl_sit:
     pl "[player_name] nói rồi đó nha, lần sau mình sẽ giữ chỗ cho cậu"
 
-    show pl ponderTalk at char_center, fade_in
+    show pl ponder at char_center, fade_in
 
     pl "Cả để nói Gia Khiếu bớt chắn đường vào nữa"
 
-    show pl annoyed talk
+    show pl annoyed
 
     pl "Khiếu!"
     pl "Bữa sau bạn mới ngồi với mình, mày phải đàng hoàng lên đấy"
     
-    show pl neutral ntalk at exit_to_right
+    show pl neutral at exit_to_right
     hide dn smile ntalk
-    show gk wakingup ntalk at enter("center")
+    show gk wakingup at char_center
     
     "Gia Khiếu dần ngồi dậy, trên mặt vẫn còn bịt mắt."
     
@@ -333,11 +333,11 @@ label standing_accept_pl_sit:
 label standing_greet_gk:
     "Bạn chào Gia Khiếu và giới thiệu bản thân"
     
-    show gk wakingup talk at enter("center")
+    show gk wakingup at char_center
     
     gk "...Gia Khiếu"
     
-    show gk wakingupNTalk at fade_out
+    show gk wakingup at fade_out
 
     "Gia Khiếu gật đầu một cái, xong lại nằm xuống ngủ tiếp"
     
@@ -347,23 +347,23 @@ label standing_greet_gk:
 
 label standing_silent_gk:
 
-    show gk wakingup ntalk at fade_in, char_center
+    show gk wakingup at char_center, fade_in
 
     "Bạn không nói gì và nhìn chằm chằm vào Gia Khiếu"
     
     hide gk wakingup ntalk
-    show gk wakingup ntalk at char_center
+    show gk wakingup at char_center
     
     gk "..."
     
-    show gk wakingup ntalk at sad_droop, fade_out
+    show gk wakingup at sad_droop, fade_out
 
     "Gia Khiếu không nói gì, quay đầu sang bên còn lại và ngủ tiếp"
     
     $ fp_gk -= 1
     
     hide gk wakingup ntalk
-    show pl confused talk at enter("left")
+    show pl confused at char_left
     
     "Phong Lê nhìn thấy sự gượng gạo giữa bạn và Gia Khiếu"
     
@@ -377,29 +377,29 @@ label standing_after_gk_intro:
     hide gk wakingup ntalk
     hide gk wakingup talk
     # 2-character scene - PL left, DN right
-    show pl neutral talk at enter("left")
+    show pl neutral at char_left
     
     pl "Thằng bạn mình hay ngủ lắm, trong lớp không làm phiền đến [player_name] đâu"
     
-    show pl neutral ntalk at char_left
-    show dn neutral talk at enter, char_right
+    show pl neutral at char_left
+    show dn neutral at char_right
     
     dn "Ừm, Gia Khiếu lành tính lắm"
     
-    show dn neutral ntalk at char_right
+    show dn neutral at char_right
     
     "Bạn gật đầu"
     
     hide dn neutral ntalk
-    show dn neutral talk at char_right, pop_expression
+    show dn neutral at char_right, pop_expression
     
     dn "Tui làm bài tiếp đây, có gì khó [player_gender] cứ nói tui nhé."
     dn "Tui không giải được thì tui đưa Phong giải"
     
     hide dn neutral talk
     hide pl neutral ntalk
-    show pl smile talk at pop_expression, char_left
-    show dn neutral ntalk at char_right
+    show pl smile at char_left, pop_expression
+    show dn neutral at char_right
     
     pl "Ừm ừm đúng rồi"
     
@@ -416,22 +416,22 @@ label standing_after_gk_intro:
 label standing_self_rely:
     "Bạn nói mình cũng nên tự làm và sẽ chỉ hỏi những câu quan trọng"
 
-    show dn neutral talk at fade_in, char_right
+    show dn neutral at char_right, fade_in
 
     dn "Oke tự làm cũng giúp dễ hiểu bài hơn á"
 
-    show dn neutralNTalk at fade_out
+    show dn neutral at fade_out
 
     jump standing_menu_after
 
 label standing_thank_both:
     "Bạn cảm ơn hai người đã giúp đỡ"
 
-    show pl laugh talk at enter("left"), char_center
+    show pl laugh at char_left
 
     pl "Cứ tin mình! Mình giải toán nhanh hơn Max Verstappen đua nữa"
 
-    show pl laughNTalk at fade_out
+    show pl laugh at fade_out
 
     $ fp_pl += 1
 
@@ -443,7 +443,7 @@ label standing_thank_both:
 label standing_gk_concern:
     "Tỏ ra lo ngại về cậu bạn Gia Khiếu sẽ ngồi cạnh mình nếu mình ngồi với Phong"
 
-    show pl neutral talk at enter("left")
+    show pl neutral at char_left
 
     pl "Khiếu á?"
 
@@ -455,44 +455,44 @@ label standing_gk_concern:
 
     $ fp_gk -= 1
 
-    show pl neutral talk at enter("left")
-    show dn neutral talk at enter("right")
+    show pl neutral at char_left
+    show dn neutral at char_right
 
     pl "...À do cậu ấy mệt thôi chứ cậu ấy làm xong bài rồi á"
 
     hide pl neutral talk
-    show pl neutral ntalk at char_left
+    show pl neutral at char_left
 
     dn "Ừ nhìn vậy chứ cậu ấy cũng giỏi lắm đấy"
     dn "Cả cậu ấy cũng không kiểm soát được việc ngủ lắm…"
 
     hide dn neutral talk
     hide pl neutral ntalk
-    show pl neutral talk at char_left
-    show dn neutral ntalk at char_right
+    show pl neutral at char_left
+    show dn neutral at char_right
 
     pl "Lúc nói chuyện rồi [player_name] sẽ thấy Gia Khiếu không phải người như thế đâu"
 
     hide pl neutral talk
     hide dn neutral ntalk
-    show dn neutral talk at char_right
-    show pl neutral ntalk at char_left
+    show dn neutral at char_right
+    show pl neutral at char_left
 
     dn "Nếu không thích [player_gender] có thể ngồi cạnh tui hoặc giữa tui với Phong cũng được."
 
     hide dn neutral talk
     hide pl neutral ntalk
-    show pl smile talk at char_left, pop_expression
-    show dn neutral ntalk at char_right
+    show pl smile at char_left, pop_expression
+    show dn neutral at char_right
 
     pl "Yeah"
 
-    show dn neutral talk at enter("right")
+    show dn neutral at char_right
 
     dn "Thôi tui phải làm bài tiếp đây"
 
-    show pl neutralNTalk
-    show dn neutralNTalk
+    show pl neutral
+    show dn neutral
 
     jump standing_menu_after
 
@@ -511,7 +511,7 @@ label standing_refuse_help:
     # DOCX: refusing DN's help -> immediate MISS OUT Game Over.
     # Speaker attribution in DOCX is DN-like (apologetic), not MC.
 
-    show dn sorry talk at enter("right"), char_center
+    show dn sorry at char_right
     dn "À vậy thôi… xin lỗi vì đã làm phiền ông/bà."
     hide dn sorry talk
 

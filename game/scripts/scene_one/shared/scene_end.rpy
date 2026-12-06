@@ -11,7 +11,7 @@ label scene_end:
 
     "Cô Duyên đi từng bàn kiểm tra bài làm của học sinh."
 
-    show cd neutral talk at char_teacher, fade_in
+    show cd neutral at char_teacher, fade_in
     cd "...Các con làm hết bài này nhé, tuần sau mình sẽ sửa."
 
     hide cd neutral talk
@@ -20,27 +20,27 @@ label scene_end:
 
     "Bỗng Phong Lê đứng trước mặt bạn."
 
-    show pl enthusiast talk at enter("left"), char_center
+    show pl enthusiast at char_left
 
     pl "[player_name] ơi!"
     pl "Nãy mình quên xin facebook của [player_name] á"
     pl "Có gì [player_name] kết bạn với mình nha!"
     pl "Kết bạn cả Nghĩa với Khiếu luôn để tiện trao đổi bài tập nè"
 
-    show pl smileNTalk at fade_out
+    show pl smile at fade_out
 
     "Bạn kết bạn với cả 3 người trên FB sau đó chào tạm biệt họ và đi về nhà."
 
     hide pl
 
     if seating_choice != "standing":
-        show dn smileTalk at enter("left")
+        show dn smile at char_left
 
         dn "Hẹn gặp lại [player_name] nha!"
 
-        show dn neutralNTalk at fade_out
+        show dn neutral at fade_out
         hide pl neutral ntalk
-        show pl neutral talk at char_center, enter
+        show pl neutral at char_center
 
         pl "Có gì tuần sau hỏi bọn mình nhé!"
 
@@ -50,11 +50,11 @@ label scene_end:
         # NOTE: seating_choice is normalized to: "seat1" | "seat2" | "seat3" | "standing"
         # In this project: seat1 = PL route, seat2 = GK route, seat3 = DN route.
         if seating_choice == "seat2":
-            show gk neutral talk at enter("center")
+            show gk neutral at char_center
             gk "...hẹn gặp lại"
 
             hide gk neutral talk
-            show gk neutral ntalk at char_center, pop_expression
+            show gk neutral at char_center, pop_expression
 
             hide gk neutral ntalk
 
