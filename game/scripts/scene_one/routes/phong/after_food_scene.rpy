@@ -15,6 +15,7 @@ label route_phong_after_food_scene:
 
     show pl neutralTalk at char_center
 
+    show pl confusedNTalk    # context-pass: " sao nữa"
     pl "À mình cũng không biết tại sao nữa"
     pl "Cảm giác nghe không bắt tai lắm"
 
@@ -113,6 +114,7 @@ label phong_stop_tease:
     show pl fakecryNTalk at char_center, fade_in
 
     dn "Công nhận chọc thằng này vui nhỉ [player_name]"
+    show dn smugNTalk    # context-pass: "ragebait"
     dn "Tui thấy nó dễ bị ragebait ghê luôn"
 
     $ fp_dn += 1

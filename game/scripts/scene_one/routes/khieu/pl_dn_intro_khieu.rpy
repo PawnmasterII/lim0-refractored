@@ -220,6 +220,7 @@ label khieu_name_preference:
     "Bạn hỏi tại sao Phong không thích bị gọi là Phong"
 
     show pl eatingTalk
+    show pl confusedNTalk    # context-pass: " sao nữa"
     pl "À mình cũng không biết tại sao nữa"
     pl "Cảm giác nghe không bắt tai lắm"
 
@@ -310,6 +311,7 @@ label khieu_stop_tease:
     show pl eatingNTalk at pl_default, slide_in_left, char_focus("pl")
     show dn eatTalk
     dn "Công nhận chọc thằng này vui nhỉ [player_name]"
+    show dn smugNTalk    # context-pass: "ragebait"
     dn "Tui thấy nó dễ bị ragebait ghê luôn"
 
     $ fp_dn += 1

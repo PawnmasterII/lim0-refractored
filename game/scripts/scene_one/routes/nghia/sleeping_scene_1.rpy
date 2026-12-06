@@ -11,6 +11,7 @@ label gia_khieu_sleeping_scene_1:
 
     show pl annoyedNTalk
 
+    show pl surprisedNTalk    # context-pass: "trời ơi"
     pl "Trời ơi, nó ngủ chảy ke lên tập tao nữa kìa."
 
     show dn neutralTalk

@@ -17,6 +17,7 @@ label gia_khieu_sleeping_scene_2:
 
     show pl fakecryTalk at enter, char_center
 
+    show pl surprisedNTalk    # context-pass: "trời ơi"
     pl "Trời ơi, nó ngủ chảy ke lên tập tao bạn mới kìa."
 
     show pl annoyedTalk
