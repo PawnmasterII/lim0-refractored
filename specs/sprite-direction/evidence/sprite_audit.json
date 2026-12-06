@@ -1,0 +1,401 @@
+{
+ "files": {
+  "game/scripts/scene_one/enter_classroom.rpy": {
+   "A1": [
+    [
+     53,
+     "show cd neutral"
+    ],
+    [
+     96,
+     "show pl eating"
+    ]
+   ],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 1,
+   "shows": 19,
+   "reactions": 7,
+   "density": 700.0
+  },
+  "game/scripts/scene_one/game_over/game_over_screen.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/game_over/health.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/game_over/truant.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/meet_gia_khieu.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 5,
+   "reactions": 4,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/prologue.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/routes/khieu/class_end_khieu.rpy": {
+   "A1": [
+    [
+     12,
+     "show pl eating"
+    ],
+    [
+     17,
+     "show dn eat"
+    ]
+   ],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 28,
+   "shows": 47,
+   "reactions": 4,
+   "density": 14.3
+  },
+  "game/scripts/scene_one/routes/khieu/khieu_arrival.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 21,
+   "shows": 40,
+   "reactions": 7,
+   "density": 33.3
+  },
+  "game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy": {
+   "A1": [
+    [
+     35,
+     "show pl eating"
+    ],
+    [
+     36,
+     "show dn eat"
+    ]
+   ],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 61,
+   "shows": 91,
+   "reactions": 12,
+   "density": 19.7
+  },
+  "game/scripts/scene_one/routes/khieu/route_init.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/routes/nghia/meet_nghia.rpy": {
+   "A1": [
+    [
+     9,
+     "show dn smile"
+    ]
+   ],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 23,
+   "shows": 32,
+   "reactions": 15,
+   "density": 65.2
+  },
+  "game/scripts/scene_one/routes/nghia/meet_pl.rpy": {
+   "A1": [
+    [
+     70,
+     "show pl annoyed"
+    ],
+    [
+     91,
+     "show dn neutral"
+    ]
+   ],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 21,
+   "shows": 27,
+   "reactions": 10,
+   "density": 47.6
+  },
+  "game/scripts/scene_one/routes/nghia/route_init.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy": {
+   "A1": [
+    [
+     12,
+     "show pl annoyed"
+    ],
+    [
+     17,
+     "show dn neutral"
+    ],
+    [
+     38,
+     "show gk sleeping"
+    ]
+   ],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 41,
+   "shows": 27,
+   "reactions": 2,
+   "density": 4.9
+  },
+  "game/scripts/scene_one/routes/phong/after_food_scene.rpy": {
+   "A1": [
+    [
+     12,
+     "show pl neutral"
+    ],
+    [
+     107,
+     "show dn neutral"
+    ]
+   ],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 54,
+   "shows": 86,
+   "reactions": 24,
+   "density": 44.4
+  },
+  "game/scripts/scene_one/routes/phong/food_scene.rpy": {
+   "A1": [
+    [
+     13,
+     "show pl eating"
+    ],
+    [
+     133,
+     "show cd neutral"
+    ],
+    [
+     202,
+     "show dn neutral"
+    ]
+   ],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 43,
+   "shows": 79,
+   "reactions": 12,
+   "density": 27.9
+  },
+  "game/scripts/scene_one/routes/phong/route_init.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/routes/standing/route_init.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/routes/standing/standing_scene.rpy": {
+   "A1": [
+    [
+     202,
+     "show dn neutral"
+    ],
+    [
+     290,
+     "show pl annoyed"
+    ]
+   ],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 38,
+   "shows": 91,
+   "reactions": 30,
+   "density": 78.9
+  },
+  "game/scripts/scene_one/scene_eatery.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/scene_one_init.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/seat_screen.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/setup_player.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/shared/nghia_pl_common.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 19,
+   "shows": 35,
+   "reactions": 13,
+   "density": 68.4
+  },
+  "game/scripts/scene_one/shared/scene_end.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 8,
+   "shows": 8,
+   "reactions": 4,
+   "density": 50.0
+  },
+  "game/scripts/scene_one/shared/sleeping_scene_2.rpy": {
+   "A1": [
+    [
+     23,
+     "show pl annoyed"
+    ],
+    [
+     37,
+     "show dn neutral"
+    ],
+    [
+     52,
+     "show gk sleepingDrooling"
+    ]
+   ],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 48,
+   "shows": 73,
+   "reactions": 12,
+   "density": 25.0
+  }
+ },
+ "totals": {
+  "A1": 22,
+  "A2": 0,
+  "A3": 0,
+  "A4": 0,
+  "dialogue": 406,
+  "shows": 660,
+  "reactions": 156
+ },
+ "unused": {
+  "pl": [
+   "glassannoyed",
+   "glassfocused",
+   "glasslaugh",
+   "glassneutral",
+   "glassragebaited",
+   "glasssmile",
+   "glasthinking",
+   "normal",
+   "wowed"
+  ],
+  "dn": [
+   "caughtredhanded",
+   "normal",
+   "postcry",
+   "sweaty",
+   "sweatysmile"
+  ],
+  "gk": [
+   "angry",
+   "cringe",
+   "cringeandconcerned",
+   "flustered"
+  ],
+  "cd": [
+   "ntalk",
+   "talk"
+  ]
+ }
+}

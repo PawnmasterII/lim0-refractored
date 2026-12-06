@@ -1,0 +1,922 @@
+# sprite_audit — static audit of game/scripts
+
+`tools/sprite_audit.py`. 26 files, 636 shows, 406 dialogue lines.
+
+| Check | Total | Status |
+|---|---|---|
+| A1 unplaced first appearance (auto-slotted by the stage) | 22 | info |
+| A2 non-canonical position idiom | 247 | FAIL |
+| A3 mouth suffix written in a script | 614 | FAIL |
+| A4 speaker missing (label-local) | 2 | FAIL |
+| A5 reaction density (per 100 dialogue lines) | 27.1 | info |
+
+## Per file
+
+| File | shows | dialogue | A1 | A2 | A3 | A4 | density |
+|---|---|---|---|---|---|---|---|
+| `game/scripts/scene_one/enter_classroom.rpy` | 18 | 1 | 2 | 5 | 15 | 0 | 600.0 |
+| `game/scripts/scene_one/game_over/game_over_screen.rpy` | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 |
+| `game/scripts/scene_one/game_over/health.rpy` | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 |
+| `game/scripts/scene_one/game_over/truant.rpy` | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 |
+| `game/scripts/scene_one/meet_gia_khieu.rpy` | 5 | 0 | 0 | 2 | 2 | 0 | 0.0 |
+| `game/scripts/scene_one/prologue.rpy` | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 |
+| `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy` | 46 | 28 | 2 | 33 | 46 | 0 | 0.0 |
+| `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy` | 38 | 21 | 0 | 42 | 36 | 0 | 0.0 |
+| `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy` | 85 | 61 | 2 | 81 | 85 | 0 | 0.0 |
+| `game/scripts/scene_one/routes/khieu/route_init.rpy` | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 |
+| `game/scripts/scene_one/routes/nghia/meet_nghia.rpy` | 32 | 23 | 1 | 1 | 32 | 0 | 60.9 |
+| `game/scripts/scene_one/routes/nghia/meet_pl.rpy` | 26 | 21 | 2 | 2 | 26 | 1 | 47.6 |
+| `game/scripts/scene_one/routes/nghia/route_init.rpy` | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 |
+| `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy` | 26 | 41 | 3 | 0 | 26 | 0 | 0.0 |
+| `game/scripts/scene_one/routes/phong/after_food_scene.rpy` | 77 | 54 | 2 | 16 | 75 | 0 | 22.2 |
+| `game/scripts/scene_one/routes/phong/food_scene.rpy` | 79 | 43 | 3 | 16 | 78 | 0 | 25.6 |
+| `game/scripts/scene_one/routes/phong/route_init.rpy` | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 |
+| `game/scripts/scene_one/routes/standing/route_init.rpy` | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 |
+| `game/scripts/scene_one/routes/standing/standing_scene.rpy` | 91 | 38 | 2 | 21 | 85 | 1 | 78.9 |
+| `game/scripts/scene_one/scene_eatery.rpy` | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 |
+| `game/scripts/scene_one/scene_one_init.rpy` | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 |
+| `game/scripts/scene_one/seat_screen.rpy` | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 |
+| `game/scripts/scene_one/setup_player.rpy` | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 |
+| `game/scripts/scene_one/shared/nghia_pl_common.rpy` | 35 | 19 | 0 | 12 | 34 | 0 | 63.2 |
+| `game/scripts/scene_one/shared/scene_end.rpy` | 8 | 8 | 0 | 4 | 8 | 0 | 50.0 |
+| `game/scripts/scene_one/shared/sleeping_scene_2.rpy` | 70 | 48 | 3 | 12 | 66 | 0 | 14.6 |
+
+## A2 non-canonical idioms
+
+- `game/scripts/scene_one/enter_classroom.rpy:20` enter("left")
+- `game/scripts/scene_one/enter_classroom.rpy:71` enter("center")
+- `game/scripts/scene_one/enter_classroom.rpy:79` enter
+- `game/scripts/scene_one/enter_classroom.rpy:85` enter("right")
+- `game/scripts/scene_one/enter_classroom.rpy:96` enter
+- `game/scripts/scene_one/meet_gia_khieu.rpy:11` enter("center")
+- `game/scripts/scene_one/meet_gia_khieu.rpy:65` enter("center")
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:10` pl_default
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:10` slide_in_left
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:10` char_focus("pl")
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:11` dn_default
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:11` slide_in_right
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:11` char_focus("dn")
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:58` dn_default
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:58` slide_in_right
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:58` char_focus("dn")
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:59` pl_default
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:59` slide_in_left
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:59` char_focus("pl")
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:78` dn_default
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:78` slide_in_right
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:78` char_focus("dn")
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:93` dn_default
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:93` slide_in_right
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:93` char_focus("dn")
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:94` pl_default
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:94` slide_in_left
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:94` char_focus("pl")
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:137` pl_default
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:137` slide_in_left
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:137` char_focus("pl")
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:138` dn_default
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:138` slide_in_right
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:138` char_focus("dn")
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:163` pl_default
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:163` slide_in_left
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:163` char_focus("pl")
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:164` dn_default
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:164` slide_in_right
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:164` char_focus("dn")
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:14` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:19` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:22` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:44` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:47` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:51` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:52` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:55` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:58` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:66` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:76` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:80` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:84` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:85` pl_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:85` slide_in_left
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:85` char_focus("pl")
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:86` dn_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:86` slide_in_right
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:86` char_focus("dn")
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:91` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:95` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:99` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:103` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:116` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:123` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:126` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:132` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:135` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:140` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:150` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:161` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:167` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:171` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:174` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:178` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:181` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:184` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:195` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:198` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:205` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:208` gk_default
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:212` gk_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:13` pl_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:13` slide_in_left
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:13` char_focus("pl")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:14` dn_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:14` slide_in_right
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:14` char_focus("dn")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:26` pl_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:26` slide_in_left
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:26` char_focus("pl")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:27` dn_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:27` slide_in_right
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:27` char_focus("dn")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:39` gk_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:39` slide_in_left
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:39` char_focus("gk")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:46` dn_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:46` slide_in_right
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:46` char_focus("dn")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:54` pl_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:54` slide_in_left
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:54` char_focus("pl")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:55` dn_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:55` slide_in_right
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:55` char_focus("dn")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:137` dn_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:137` slide_in_right
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:137` char_focus("dn")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:138` pl_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:138` slide_in_left
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:138` char_focus("pl")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:162` pl_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:162` slide_in_left
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:162` char_focus("pl")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:163` dn_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:163` slide_in_right
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:163` char_focus("dn")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:176` pl_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:176` slide_in_left
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:176` char_focus("pl")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:177` dn_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:177` slide_in_right
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:177` char_focus("dn")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:192` pl_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:192` slide_in_left
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:192` char_focus("pl")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:193` dn_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:193` slide_in_right
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:193` char_focus("dn")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:212` pl_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:212` slide_in_left
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:212` char_focus("pl")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:213` dn_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:213` slide_in_right
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:213` char_focus("dn")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:243` pl_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:243` slide_in_left
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:243` char_focus("pl")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:244` dn_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:244` slide_in_right
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:244` char_focus("dn")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:276` pl_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:276` slide_in_left
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:276` char_focus("pl")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:277` dn_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:277` slide_in_right
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:277` char_focus("dn")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:309` dn_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:309` slide_in_right
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:309` char_focus("dn")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:310` pl_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:310` slide_in_left
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:310` char_focus("pl")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:322` pl_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:322` slide_in_left
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:322` char_focus("pl")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:334` pl_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:334` slide_in_left
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:334` char_focus("pl")
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:335` dn_default
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:335` slide_in_right
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:335` char_focus("dn")
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:5` enter("right")
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:7` enter("left")
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:17` enter("left")
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:6` enter("left")
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:22` enter("right")
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:45` enter
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:76` enter
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:97` enter("right")
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:102` enter
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:112` enter("right")
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:194` enter
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:202` enter
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:234` enter
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:280` enter("right")
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:287` enter
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:322` enter("left")
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:323` enter("right")
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:345` enter("left")
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:351` enter("right")
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:9` enter
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:146` enter("left")
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:170` enter("left")
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:193` enter
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:206` enter("right")
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:249` enter
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:275` enter
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:285` enter
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:301` enter("right")
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:302` enter("left")
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:329` enter
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:332` enter("right")
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:340` enter("left")
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:344` enter("right")
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:351` enter("right")
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:353` enter("left")
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:14` enter
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:50` enter("left")
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:51` enter("right")
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:115` enter("center")
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:147` enter("right")
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:170` enter("right")
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:188` enter("right")
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:241` enter("left")
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:259` enter("left")
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:260` enter("right")
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:318` enter("center")
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:336` enter("center")
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:366` enter("left")
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:380` enter("left")
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:385` enter
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:430` enter("left")
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:446` enter("left")
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:458` enter("left")
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:459` enter("right")
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:490` enter("right")
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:514` enter("right")
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:12` enter("right")
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:27` enter("left")
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:36` enter("right")
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:64` enter("center")
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:65` enter("left")
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:76` enter("right")
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:81` enter("left")
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:89` enter("right")
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:119` enter("right")
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:120` enter("left")
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:140` enter("left")
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:141` enter("right")
+- `game/scripts/scene_one/shared/scene_end.rpy:23` enter("left")
+- `game/scripts/scene_one/shared/scene_end.rpy:37` enter("left")
+- `game/scripts/scene_one/shared/scene_end.rpy:43` enter
+- `game/scripts/scene_one/shared/scene_end.rpy:53` enter("center")
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:18` enter
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:31` enter
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:69` enter
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:90` enter
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:96` enter
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:120` enter
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:174` enter
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:191` enter
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:211` enter
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:215` enter
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:235` enter
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:259` enter
+
+## A3 mouth suffixes
+
+- `game/scripts/scene_one/enter_classroom.rpy:20` neutral ntalk
+- `game/scripts/scene_one/enter_classroom.rpy:24` neuTalk
+- `game/scripts/scene_one/enter_classroom.rpy:29` neutral ntalk
+- `game/scripts/scene_one/enter_classroom.rpy:34` ntalk
+- `game/scripts/scene_one/enter_classroom.rpy:39` neutral talk
+- `game/scripts/scene_one/enter_classroom.rpy:43` neuNTalk
+- `game/scripts/scene_one/enter_classroom.rpy:58` Ntalk
+- `game/scripts/scene_one/enter_classroom.rpy:62` Ntalk
+- `game/scripts/scene_one/enter_classroom.rpy:71` sleeping ntalk
+- `game/scripts/scene_one/enter_classroom.rpy:79` eating ntalk
+- `game/scripts/scene_one/enter_classroom.rpy:85` eating ntalk
+- `game/scripts/scene_one/enter_classroom.rpy:90` eatNTalk
+- `game/scripts/scene_one/enter_classroom.rpy:91` eatingNTalk
+- `game/scripts/scene_one/enter_classroom.rpy:96` smileTalk -talk -eating
+- `game/scripts/scene_one/enter_classroom.rpy:100` eatingTalk
+- `game/scripts/scene_one/meet_gia_khieu.rpy:58` neutral ntalk
+- `game/scripts/scene_one/meet_gia_khieu.rpy:65` neutral ntalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:10` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:11` eatNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:12` eatingTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:16` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:17` eatTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:20` eatNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:21` eatingTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:24` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:27` eatingTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:30` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:33` eatTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:36` eatNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:37` eatingTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:58` eatNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:59` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:60` eatTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:65` eatNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:66` eatingTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:78` eatNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:79` eatTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:93` eatNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:94` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:95` eatTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:100` eatNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:105` eatTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:108` eatNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:109` eatingTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:113` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:114` eatTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:117` eatNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:118` eatingTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:121` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:122` eatTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:137` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:138` eatNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:139` eatingTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:140` eatTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:148` eatNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:149` eatingTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:152` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:153` eatTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:163` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:164` eatNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:165` eatingTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:168` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:169` eatTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:19` wakingupNTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:22` wakingupTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:44` neuTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:47` sleepingNTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:52` wakingupTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:55` wakingupNTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:58` neuTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:66` neuNTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:76` sleepingNTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:80` neuTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:84` neuNTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:85` eatingTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:86` eatTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:91` neuTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:95` neuNTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:99` sleepingTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:103` sleepingNTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:116` wakingupTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:123` sleepingTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:126` sleepingNTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:132` sleepingNTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:135` sleepingTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:140` sleepingNTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:150` sleepingNTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:161` smileTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:167` wakingupTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:171` neuNTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:174` neuTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:178` neuNTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:181` neuTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:184` neuNTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:195` annoyedTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:198` sleepingNTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:205` wakingupTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:208` neuNTalk
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:212` neuTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:13` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:14` eatTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:26` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:27` eatNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:34` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:35` eatTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:39` wakingupTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:46` eatTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:54` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:55` eatNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:60` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:61` eatTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:64` eatNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:67` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:71` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:74` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:77` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:78` eatTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:81` eatNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:84` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:87` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:90` eatTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:93` eatNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:94` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:97` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:100` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:103` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:106` eatTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:109` eatNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:110` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:115` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:116` eatTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:137` eatTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:138` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:142` eatNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:143` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:146` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:147` eatTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:162` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:163` eatNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:167` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:168` eatTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:176` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:177` eatTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:192` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:193` eatNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:197` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:198` eatTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:212` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:213` eatNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:219` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:222` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:226` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:227` eatTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:243` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:244` eatNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:245` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:249` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:250` eatTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:255` eatNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:256` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:259` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:276` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:277` eatNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:278` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:281` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:282` eatTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:285` eatNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:290` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:293` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:296` eatTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:299` eatNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:300` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:309` eatNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:310` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:311` eatTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:317` eatNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:322` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:334` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:335` eatNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:336` eatingTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:341` eatingNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:342` eatTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:345` eatNTalk
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:348` eatingTalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:5` neutralNTalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:9` smileNTalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:13` smileTalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:25` smile talk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:29` smile ntalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:33` smile talk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:38` smile ntalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:42` smile talk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:47` smile ntalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:54` eatTalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:58` eatNTalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:62` surprisedNTalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:66` neutralTalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:73` neutralNTalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:77` smileTalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:82` flusterTalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:86` sorryNTalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:90` awkward talk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:94` sadTalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:98` sorryTalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:105` surprisedNTalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:109` smileNTalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:113` smileTalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:117` smileTalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:126` awkward talk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:131` awkward ntalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:138` smile talk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:148` neutral talk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:155` neutralNTalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:159` smile talk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:164` smile ntalk
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:168` neutralNTalk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:7` eating talk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:11` eating ntalk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:17` angry talk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:22` angry ntalk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:27` angry talk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:35` fakecryTalk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:39` angry talk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:43` fakecryNTalk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:51` smile talk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:55` confusedTalk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:59` confusedNTalk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:64` neutralNTalk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:65` neutral ntalk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:70` annoyed talk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:73` annoyedNTalk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:77` fakecryTalk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:81` neutralTalk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:85` neutralNTalk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:90` neutral talk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:94` neutralNTalk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:95` annoyedTalk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:99` neutralTalk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:103` neutralNTalk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:104` annoyed2Talk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:110` neutralNTalk
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:111` neutralTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:12` annoyedNTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:16` neutralTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:21` neutralNTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:25` neutralTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:34` annoyedTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:38` sleepingNTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:42` neutralTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:51` annoyedTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:64` neutralTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:70` sleepingNTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:80` annoyedTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:84` sleepingTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:112` neutralTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:124` neutralTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:128` sleepingNTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:138` neutralTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:150` neutralTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:154` sleepingNTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:164` sleepingNTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:174` neutralTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:178` sleepingNTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:184` ponderTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:188` sleepingTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:199` neutralTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:204` neutralNTalk
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:208` sleepingTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:6` neutralTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:12` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:16` neutralTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:22` neutral talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:23` smile ntalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:39` fakecryTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:45` smile talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:46` beggingNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:53` fakecryTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:71` annoyedTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:76` smile talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:77` fakecryNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:81` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:87` fakecryTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:91` smileNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:96` smileNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:97` smile talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:102` ragebaitedTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:103` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:112` smile talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:113` fakecryNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:120` smileNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:124` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:125` fakecryTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:129` smileNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:138` smile talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:145` smileTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:146` smile ntalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:150` laughNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:154` scaredTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:159` neutralTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:163` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:170` smile talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:176` neutral talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:177` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:181` neutralTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:182` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:186` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:187` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:188` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:194` smile talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:202` neutral talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:203` smile ntalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:207` smile talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:208` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:212` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:228` neutral talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:234` neutralTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:235` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:239` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:247` annoyed2 talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:257` neutral talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:266` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:267` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:269` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:274` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:280` smile talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:286` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:287` smile talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:294` awkwardTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:295` smile ntalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:299` awkwardNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:300` smile talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:305` awkward talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:306` smile ntalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:322` smile talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:323` smile talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:330` smile talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:334` neutralNTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:335` smile talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:339` ragebaitedTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:340` fireyTalk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:345` smile talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:351` neutral talk
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:352` smile ntalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:9` eatingNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:13` eatingTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:17` eatingNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:21` eatingTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:25` eatingNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:29` eatingTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:33` eatingTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:37` eatingNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:41` eating ntalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:55` eating talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:59` eating ntalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:63` eating talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:67` eating ntalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:71` eating talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:84` smileTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:94` eating talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:97` eating ntalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:102` eatingTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:107` eating ntalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:111` eating talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:115` eating ntalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:120` eatingNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:126` eating talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:129` eating ntalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:134` neutral talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:138` ntalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:146` neutral talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:149` neutral talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:150` neutralNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:155` neutral talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:156` Ntalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:160` Ntalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:161` neutralNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:170` eating talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:173` eatingNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:180` annoyedTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:184` ragebaitedTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:188` ragebaitedNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:197` neutralTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:201` neutralNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:206` neutral talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:209` neutralNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:210` annoyed talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:213` annoyedNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:214` neutral talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:218` annoyed talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:219` neutralNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:224` neutral talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:225` annoyedNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:229` neutralNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:230` neutralNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:236` smile talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:249` annoyed talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:250` neutralNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:254` neutralNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:255` neutral talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:261` neutralNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:267` smileTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:275` smileTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:284` smileNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:285` neutral talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:290` neutral ntalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:301` neutralTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:302` neutral ntalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:306` smile ntalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:307` annoyed talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:311` neutralNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:312` smile talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:317` smile ntalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:329` surprisedNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:332` awkward talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:340` smile talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:343` smileNTalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:344` smile talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:351` awkward ntalk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:353` smile talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:355` smile talk
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:356` smileNTalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:19` ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:29` ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:39` ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:50` confused talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:51` awkward ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:56` confused ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:57` angry talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:63` angry ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:64` smile talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:70` angry talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:71` smile ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:77` angry ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:78` surprised talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:84` awkward talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:85` surprised ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:91` annoyed talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:92` awkward ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:98` annoyed2 talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:99` ponder ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:105` ragebaited talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:106` annoyed2 ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:120` wakingup talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:147` neutral talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:160` smile ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:166` smile talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:170` neutral ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:188` neutral talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:197` neutral ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:203` smile talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:208` sorry talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:212` neutral ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:216` neutral talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:221` neutral ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:226` smile talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:231` awkward talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:235` awkward ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:241` enthusiast talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:246` enthusiast ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:250` confused talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:254` smile talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:259` smile ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:260` smile talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:266` ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:270` ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:272` smile ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:273` neutral ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:278` smile talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:283` enthusiast talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:288` smile ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:289` smile talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:307` ponderTalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:311` annoyed talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:316` neutral ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:318` wakingup ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:336` wakingup talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:340` wakingupNTalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:350` wakingup ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:355` wakingup ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:359` wakingup ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:366` confused talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:380` neutral talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:384` neutral ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:385` neutral talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:389` neutral ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:394` neutral talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:401` smile talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:402` neutral ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:419` neutral talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:423` neutralNTalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:430` laugh talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:434` laughNTalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:446` neutral talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:458` neutral talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:459` neutral talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:464` neutral ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:471` neutral talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:472` neutral ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:478` neutral talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:479` neutral ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:485` smile talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:486` neutral ntalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:490` neutral talk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:494` neutralNTalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:495` neutralNTalk
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:514` sorry talk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:12` neutral talk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:16` neutral ntalk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:21` neutral talk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:27` neutral talk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:28` neutral ntalk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:31` neutral ntalk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:36` neutral talk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:40` neutral ntalk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:47` neutral talk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:53` neutral talk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:54` neutralNTalk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:61` neutralNTalk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:65` neutral ntalk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:66` neutral ntalk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:76` smile talk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:80` smile ntalk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:81` neutral talk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:87` neutral ntalk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:89` awkward talk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:94` awkward ntalk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:96` smile talk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:101` smile ntalk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:103` awkward talk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:108` awkward ntalk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:119` neutral talk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:120` neutral ntalk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:124` neutral ntalk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:125` annoyed talk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:130` annoyed ntalk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:132` annoyed2 talk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:140` annoyed talk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:141` neutral ntalk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:146` annoyed ntalk
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:147` annoyed2 talk
+- `game/scripts/scene_one/shared/scene_end.rpy:14` neutral talk
+- `game/scripts/scene_one/shared/scene_end.rpy:23` enthusiast talk
+- `game/scripts/scene_one/shared/scene_end.rpy:30` smileNTalk
+- `game/scripts/scene_one/shared/scene_end.rpy:37` smileTalk
+- `game/scripts/scene_one/shared/scene_end.rpy:41` neutralNTalk
+- `game/scripts/scene_one/shared/scene_end.rpy:43` neutral talk
+- `game/scripts/scene_one/shared/scene_end.rpy:53` neutral talk
+- `game/scripts/scene_one/shared/scene_end.rpy:57` neutral ntalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:18` fakecryTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:22` annoyedTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:26` fakecryTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:31` neutralTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:36` neutralNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:40` neutralTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:45` awkwardNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:51` neutralTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:64` ragebaitedTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:68` neutralNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:69` sleepingTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:73` sleepingNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:77` wakingupNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:90` neutralTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:94` neutralNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:96` wakingupNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:100` surprisedNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:104` neuTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:110` neuNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:114` annoyedTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:119` neutralNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:120` sleepingTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:124` neutralTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:125` sleepingNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:129` neutralNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:130` sleepingTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:134` sleepingNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:135` neutralTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:139` sleepingTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:140` neutralNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:144` neutralTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:145` sleepingNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:149` sleepingTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:150` neutralNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:154` sleepingNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:155` surprisedTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:159` sleepingTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:160` surprisedNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:164` sleepingNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:174` neutralTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:180` neutralNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:186` neutralTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:190` neutralNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:191` sleepingTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:199` neutralTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:205` neutralNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:211` neutralTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:215` sleepingTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:223` sleepingNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:227` sleepingTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:233` sleepingNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:235` neutralTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:239` sleepingNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:240` neutralNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:245` surprisedNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:249` sleepingTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:250` surprisedNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:254` sleepingNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:259` neutralTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:266` sleepingTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:270` sleepingNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:271` neutralNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:275` neutralNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:276` sleepingNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:280` sleepingNTalk
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:281` neutralNTalk
+
+## A4 speaker missing
+
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:61` dn
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:305` pl
+
+## A6 unused emotions (drawn, never shown)
+
+- **pl**: 9 — glassannoyed, glassfocused, glasslaugh, glassneutral, glassragebaited, glasssmile, glasthinking, normal, wowed
+- **dn**: 5 — caughtredhanded, normal, postcry, sweaty, sweatysmile
+- **gk**: 4 — angry, cringe, cringeandconcerned, flustered
+- **cd**: 2 — ntalk, talk
+

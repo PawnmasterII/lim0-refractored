@@ -4,43 +4,39 @@
 label route_nghia_meet_pl:
     hide dn
 
-    show pl eating talk at enter("left"), char_center
+    show pl eating at char_left
     pl "Chào bạn mới dễ thương nha. Mình là Phong Lê, cứ gọi cả cụm như thế chứ đừng gọi Phong nha hì hì."
 
-    hide pl eating talk
-    show pl eating ntalk at char_left, pop_expression
+    show pl eating at char_left, pop_expression
 
-    hide pl eating ntalk
+    hide pl
     menu:
         "Gọi Phong":
 
-            show pl angry talk at enter("left"), char_center
+            show pl angry at char_left
             pl "[player_name] đừng gọi mình như thế được không"
             pl "Mình bị nổi da gà ấy"
 
-            hide pl angry talk
-            show pl angry ntalk at char_center
+            show pl angry at char_center
 
             "Bạn xin lỗi Phong Lê vè hỏi tại sao cậu ấy không thích được gọi là Phong?"
 
-            hide pl angry ntalk
-            show pl angry talk at pop_expression, char_center
+            show pl angry at char_center, pop_expression
             pl "Tại nghe nó trống mà nó kì kì sao á, còn gọi Hồng Phong thì nghe nó bị sến lắm"
 
-            hide pl angry talk
+            hide pl
 
             menu:
                 "Tiếp tục gọi là Phong":
                     $ fp_pl -= 2
-                    show pl fakecryTalk at shake_effect, char_left
+                    show pl fakecry at char_left, shake_effect
                     $ phong_name = "Phong"
                     pl "Đã kêu đừng gọi vậy rồi mà"
 
-                    show pl angry talk at char_left, pop_expression
+                    show pl angry at char_left, pop_expression
                     pl "Nghe như kiểu bị gọi kiểm tra miệng ấy"
 
-                    hide pl angry talk
-                    show pl fakecryNTalk at char_left, pop_expression
+                    show pl fakecry at char_left, pop_expression
                 "Gọi Phong Lê":
                     $ phong_name = "Phong Lê"
                     pl "Đó, gọi Phong Lê nghe hay hơn quá trời luôn."
@@ -48,67 +44,68 @@ label route_nghia_meet_pl:
             $ fp_pl += 2
             $ phong_name = "Phong Lê"
 
-            show pl smile talk at pop_expression, char_center
+            show pl smile at char_center, pop_expression
 
             pl "Cảm ơn [player_name] nha, đúng là người tốt có khác."
 
-            show pl confusedTalk at bounce_small
+            show pl confused at bounce_small
 
             pl "Đâu như ai kia"
 
-            show pl confusedNTalk at fade_out
+            show pl confused at fade_out
     # DN enters from right side - use char_right for 2-character scene
+    show dn neutral at char_right
     dn "Mày lại bắt người khác gọi mày là Phong Lê hả"
 
     hide pl
-    show pl neutralNTalk at char_left
-    show dn neutral ntalk at char_right, pop_expression
+    show pl neutral at char_left
+    show dn neutral at char_right, pop_expression
 
     dn "Đúng là cái loại làm màu"
 
 
-    show pl annoyed talk at char_left
+    show pl annoyed at char_left
     pl "Những người chê tôi không biết gì về toán"
 
-    show pl annoyedNTalk
+    show pl annoyed
 
     "Bạn tò mò việc Nghĩa gọi thẳng tên cậu ấy"
 
-    show pl fakecryTalk
+    show pl fakecry
 
     pl "Mình cũng ráng sửa nó lắm rồi mà có ăn thua đâu…"
 
-    show pl neutralTalk at char_left, pop_expression
+    show pl neutral at char_left, pop_expression
 
     pl "Tại nó gọi quen từ hồi 2 đứa mình học cấp 1 rồi"
 
-    show pl neutralNTalk
+    show pl neutral
             
     "Bạn hỏi vậy hai người học chung cấp 2 hả"
 
     # Single character scene - DN centered
-    show dn neutral talk at char_right
+    show dn neutral at char_right
     dn "Tụi tui học chung từ hồi lớp 1, học luyện thi vô cấp 2 Trần Đại Nghĩa xong đều đỗ"
     dn "Là tính ra giờ biết nhau cũng 11 năm rồi."
 
-    show dn neutralNTalk
-    show pl annoyedTalk
+    show dn neutral
+    show pl annoyed
 
     pl "Mình ngán mặt nó lắm rồi nên là lúc cấp 3 thi vô trường khác"
 
-    show pl neutralTalk
+    show pl neutral
 
     pl "Vậy mà giờ vô đây vẫn đụng phải nó"
 
-    show pl neutralNTalk
-    show dn annoyed2Talk
+    show pl neutral
+    show dn annoyed2
 
     dn "Ê này mày bắt chước tao nha"
     
     dn "Tao tính học cô Duyên từ lâu rồi mà"
 
-    show dn neutralNTalk
-    show pl neutralTalk
+    show dn neutral
+    show pl neutral
 
     pl "Nhưng mà mày phải nhờ người giúp mới vô được, mà còn vô học sau tao nữa"
     

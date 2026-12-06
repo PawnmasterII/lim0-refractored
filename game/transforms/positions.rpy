@@ -1,112 +1,98 @@
-# transforms/positions.rpy
-# Character position constants, helpers, and static transforms.
+# transforms/positions.rpy -- canonical stage slots (1920x1080).
+#
+# Every sprite is shown at one of four slots. The slot transform owns:
+#   * placement -- the same screen positions as before (x = 20% / 50% / 80% of the
+#     width, teacher centred and a little higher), expressed as xpos 0.5 plus an
+#     xoffset so that a re-show of the same tag can ease between slots.
+#   * the entrance -- on first render the sprite slides in from off-screen and fades
+#     up (on show); a later re-show eases it to its new slot (on replace).
+#   * a motion switch -- persistent.sprite_animations False turns every duration into
+#     0.0, so the same statements play as cuts.
+#
+# Each "on" handler is self-contained: when an event is pending ATL jumps straight
+# into the handler block, so statements written above it would be skipped.
+#
+# Scripts write:  show <tag> <emotion> at [reaction,] <slot>
+# sprite_stage.rpy fills in a slot when a script forgets one and runs the exits.
 
-## ============================================================
-## Configuration
-## ============================================================
+default persistent.sprite_animations = True
 
-define CHAR_YPOS = 0.06
-define CHAR_XPOS = {"left": 0.20, "center": 0.50, "right": 0.80}
-define CHAR_ENTER_XOFF = {"left": -700, "center": -700, "right": 700}
+init python:
 
-## ============================================================
-## Python helpers
-## ============================================================
+    # Durations (seconds) while persistent.sprite_animations is True.
+    SPRITE_ENTER_TIME = 0.30
+    SPRITE_MOVE_TIME = 0.30
 
-init -1 python:
+    def _sprite_motion(t):
+        """Return t while animations are on, 0.0 when they are off."""
+        if persistent.sprite_animations:
+            return t
+        return 0.0
 
-    def _xpos(pos):
-        # "left"/"center"/"right" -> mapped float
-        # float 0-1 -> relative, int > 1 -> absolute pixel
-        # None -> 0.50 fallback
-        # ATLTransform (Renpy built-in center/left/right) -> extract .xpos
-        if pos is None:
-            return 0.50
-        if isinstance(pos, str):
-            return CHAR_XPOS.get(pos.lower(), 0.50)
-        try:
-            return float(pos)
-        except (TypeError, ValueError):
-            xp = getattr(pos, 'xpos', None)
-            if xp is not None:
-                try:
-                    return float(xp)
-                except (TypeError, ValueError):
-                    pass
-            return 0.50
-
-    def _ypos(y=None):
-        # None -> CHAR_YPOS default
-        return CHAR_YPOS if y is None else float(y)
-
-    def _enter_xoff(pos):
-        # Direction for off-screen entrance slide
-        if pos is None:
-            return -700
-        if isinstance(pos, str):
-            return CHAR_ENTER_XOFF.get(pos.lower(), -700)
-        xp = float(pos) if not hasattr(pos, 'xpos') else float(getattr(pos, 'xpos', 0.5))
-        if xp <= 1.0:
-            return 700 if xp > 0.5 else -700
-        return 700 if xp >= 640 else -700
-
-    class _PosApply(object):
-        # Picklable callable used by ATL's 'function' statement.
-        # Stores pos/y and applies them to the Transform on the first call,
-        # then returns None so ATL advances to the next statement.
-        # Defined as a class (not a closure) so Ren'Py's pickle-based save
-        # system can serialise it correctly.
-        def __init__(self, pos, y):
-            self.pos = pos
-            self.y = y
-
-        def __call__(self, trans, st, at):
-            if self.pos is not None:
-                trans.xpos = _xpos(self.pos)
-                trans.xanchor = 0.5
-                trans.ypos = _ypos(self.y)
-                trans.yanchor = 0.0
-            return None
-
-    def _pos_fn(pos, y):
-        # Factory: returns a _PosApply instance for use in ATL 'function' stmt.
-        return _PosApply(pos, y)
-
-## ============================================================
-## Static position transforms
-## ============================================================
-
-transform at_pos(pos="center", y=None):
-    xpos _xpos(pos) xanchor 0.5 ypos _ypos(y) yanchor 0.0
-
-## Backward-compat aliases
+# xoffset of each slot: (slot_x - 0.5) * 1920 -> left -576, centre/teacher 0, right 576.
+# A sprite is 750 px wide, so an entrance starts 764 px outside its slot (fully off-screen).
 
 transform char_left:
-    xpos 0.20 xanchor 0.5 ypos CHAR_YPOS yanchor 0.0
+    on show:
+        subpixel True
+        xpos 0.5 xanchor 0.5 ypos 0.06 yanchor 0.0
+        xoffset -1340 alpha 0.0
+        ease (_sprite_motion(SPRITE_ENTER_TIME) + 0.001) xoffset -576 alpha 1.0
+
+    on replace:
+        subpixel True
+        xpos 0.5 xanchor 0.5 ypos 0.06 yanchor 0.0
+        ease (_sprite_motion(SPRITE_MOVE_TIME) + 0.001) xoffset -576 alpha 1.0
+
+    subpixel True
+    xpos 0.5 xanchor 0.5 ypos 0.06 yanchor 0.0
+    xoffset -576 alpha 1.0
 
 transform char_center:
-    xpos 0.50 xanchor 0.5 ypos CHAR_YPOS yanchor 0.0
+    on show:
+        subpixel True
+        xpos 0.5 xanchor 0.5 ypos 0.06 yanchor 0.0
+        xoffset -1340 alpha 0.0
+        ease (_sprite_motion(SPRITE_ENTER_TIME) + 0.001) xoffset 0 alpha 1.0
+
+    on replace:
+        subpixel True
+        xpos 0.5 xanchor 0.5 ypos 0.06 yanchor 0.0
+        ease (_sprite_motion(SPRITE_MOVE_TIME) + 0.001) xoffset 0 alpha 1.0
+
+    subpixel True
+    xpos 0.5 xanchor 0.5 ypos 0.06 yanchor 0.0
+    xoffset 0 alpha 1.0
 
 transform char_right:
-    xpos 0.80 xanchor 0.5 ypos CHAR_YPOS yanchor 0.0
+    on show:
+        subpixel True
+        xpos 0.5 xanchor 0.5 ypos 0.06 yanchor 0.0
+        xoffset 1340 alpha 0.0
+        ease (_sprite_motion(SPRITE_ENTER_TIME) + 0.001) xoffset 576 alpha 1.0
 
+    on replace:
+        subpixel True
+        xpos 0.5 xanchor 0.5 ypos 0.06 yanchor 0.0
+        ease (_sprite_motion(SPRITE_MOVE_TIME) + 0.001) xoffset 576 alpha 1.0
+
+    subpixel True
+    xpos 0.5 xanchor 0.5 ypos 0.06 yanchor 0.0
+    xoffset 576 alpha 1.0
+
+# Teacher (Co Duyen): centred, top edge at 1% of the screen height.
 transform char_teacher:
-    xpos 0.50 xanchor 0.5 ypos 0.01 yanchor 0.0
+    on show:
+        subpixel True
+        xpos 0.5 xanchor 0.5 ypos 0.01 yanchor 0.0
+        xoffset -1340 alpha 0.0
+        ease (_sprite_motion(SPRITE_ENTER_TIME) + 0.001) xoffset 0 alpha 1.0
 
-transform pl_default:
-    xpos 0.20 xanchor 0.5 ypos CHAR_YPOS yanchor 0.0
+    on replace:
+        subpixel True
+        xpos 0.5 xanchor 0.5 ypos 0.01 yanchor 0.0
+        ease (_sprite_motion(SPRITE_MOVE_TIME) + 0.001) xoffset 0 alpha 1.0
 
-transform gk_default:
-    xpos 0.50 xanchor 0.5 ypos CHAR_YPOS yanchor 0.0
-
-transform dn_default:
-    xpos 0.80 xanchor 0.5 ypos CHAR_YPOS yanchor 0.0
-
-transform cd_default:
-    xpos 0.50 xanchor 0.5 ypos 0.01 yanchor 0.0
-
-transform char_offscreen_left:
-    xpos -0.2 xanchor 0.5 ypos CHAR_YPOS yanchor 0.0
-
-transform char_offscreen_right:
-    xpos 1.2 xanchor 0.5 ypos CHAR_YPOS yanchor 0.0
+    subpixel True
+    xpos 0.5 xanchor 0.5 ypos 0.01 yanchor 0.0
+    xoffset 0 alpha 1.0

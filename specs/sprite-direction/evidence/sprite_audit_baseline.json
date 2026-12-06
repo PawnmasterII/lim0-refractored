@@ -1,0 +1,3882 @@
+{
+ "files": {
+  "game/scripts/scene_one/enter_classroom.rpy": {
+   "A1": [
+    [
+     58,
+     "show cd Ntalk"
+    ],
+    [
+     91,
+     "show pl eatingNTalk"
+    ]
+   ],
+   "A2": [
+    [
+     20,
+     "enter(\"left\")"
+    ],
+    [
+     71,
+     "enter(\"center\")"
+    ],
+    [
+     79,
+     "enter"
+    ],
+    [
+     85,
+     "enter(\"right\")"
+    ],
+    [
+     96,
+     "enter"
+    ]
+   ],
+   "A3": [
+    [
+     20,
+     "neutral ntalk"
+    ],
+    [
+     24,
+     "neuTalk"
+    ],
+    [
+     29,
+     "neutral ntalk"
+    ],
+    [
+     34,
+     "ntalk"
+    ],
+    [
+     39,
+     "neutral talk"
+    ],
+    [
+     43,
+     "neuNTalk"
+    ],
+    [
+     58,
+     "Ntalk"
+    ],
+    [
+     62,
+     "Ntalk"
+    ],
+    [
+     71,
+     "sleeping ntalk"
+    ],
+    [
+     79,
+     "eating ntalk"
+    ],
+    [
+     85,
+     "eating ntalk"
+    ],
+    [
+     90,
+     "eatNTalk"
+    ],
+    [
+     91,
+     "eatingNTalk"
+    ],
+    [
+     96,
+     "smileTalk -talk -eating"
+    ],
+    [
+     100,
+     "eatingTalk"
+    ]
+   ],
+   "A4": [],
+   "dialogue": 1,
+   "shows": 18,
+   "reactions": 6,
+   "density": 600.0
+  },
+  "game/scripts/scene_one/game_over/game_over_screen.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/game_over/health.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/game_over/truant.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/meet_gia_khieu.rpy": {
+   "A1": [],
+   "A2": [
+    [
+     11,
+     "enter(\"center\")"
+    ],
+    [
+     65,
+     "enter(\"center\")"
+    ]
+   ],
+   "A3": [
+    [
+     58,
+     "neutral ntalk"
+    ],
+    [
+     65,
+     "neutral ntalk"
+    ]
+   ],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 5,
+   "reactions": 4,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/prologue.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/routes/khieu/class_end_khieu.rpy": {
+   "A1": [
+    [
+     12,
+     "show pl eatingTalk"
+    ],
+    [
+     17,
+     "show dn eatTalk"
+    ]
+   ],
+   "A2": [
+    [
+     10,
+     "pl_default"
+    ],
+    [
+     10,
+     "slide_in_left"
+    ],
+    [
+     10,
+     "char_focus(\"pl\")"
+    ],
+    [
+     11,
+     "dn_default"
+    ],
+    [
+     11,
+     "slide_in_right"
+    ],
+    [
+     11,
+     "char_focus(\"dn\")"
+    ],
+    [
+     58,
+     "dn_default"
+    ],
+    [
+     58,
+     "slide_in_right"
+    ],
+    [
+     58,
+     "char_focus(\"dn\")"
+    ],
+    [
+     59,
+     "pl_default"
+    ],
+    [
+     59,
+     "slide_in_left"
+    ],
+    [
+     59,
+     "char_focus(\"pl\")"
+    ],
+    [
+     78,
+     "dn_default"
+    ],
+    [
+     78,
+     "slide_in_right"
+    ],
+    [
+     78,
+     "char_focus(\"dn\")"
+    ],
+    [
+     93,
+     "dn_default"
+    ],
+    [
+     93,
+     "slide_in_right"
+    ],
+    [
+     93,
+     "char_focus(\"dn\")"
+    ],
+    [
+     94,
+     "pl_default"
+    ],
+    [
+     94,
+     "slide_in_left"
+    ],
+    [
+     94,
+     "char_focus(\"pl\")"
+    ],
+    [
+     137,
+     "pl_default"
+    ],
+    [
+     137,
+     "slide_in_left"
+    ],
+    [
+     137,
+     "char_focus(\"pl\")"
+    ],
+    [
+     138,
+     "dn_default"
+    ],
+    [
+     138,
+     "slide_in_right"
+    ],
+    [
+     138,
+     "char_focus(\"dn\")"
+    ],
+    [
+     163,
+     "pl_default"
+    ],
+    [
+     163,
+     "slide_in_left"
+    ],
+    [
+     163,
+     "char_focus(\"pl\")"
+    ],
+    [
+     164,
+     "dn_default"
+    ],
+    [
+     164,
+     "slide_in_right"
+    ],
+    [
+     164,
+     "char_focus(\"dn\")"
+    ]
+   ],
+   "A3": [
+    [
+     10,
+     "eatingNTalk"
+    ],
+    [
+     11,
+     "eatNTalk"
+    ],
+    [
+     12,
+     "eatingTalk"
+    ],
+    [
+     16,
+     "eatingNTalk"
+    ],
+    [
+     17,
+     "eatTalk"
+    ],
+    [
+     20,
+     "eatNTalk"
+    ],
+    [
+     21,
+     "eatingTalk"
+    ],
+    [
+     24,
+     "eatingNTalk"
+    ],
+    [
+     27,
+     "eatingTalk"
+    ],
+    [
+     30,
+     "eatingNTalk"
+    ],
+    [
+     33,
+     "eatTalk"
+    ],
+    [
+     36,
+     "eatNTalk"
+    ],
+    [
+     37,
+     "eatingTalk"
+    ],
+    [
+     58,
+     "eatNTalk"
+    ],
+    [
+     59,
+     "eatingNTalk"
+    ],
+    [
+     60,
+     "eatTalk"
+    ],
+    [
+     65,
+     "eatNTalk"
+    ],
+    [
+     66,
+     "eatingTalk"
+    ],
+    [
+     78,
+     "eatNTalk"
+    ],
+    [
+     79,
+     "eatTalk"
+    ],
+    [
+     93,
+     "eatNTalk"
+    ],
+    [
+     94,
+     "eatingNTalk"
+    ],
+    [
+     95,
+     "eatTalk"
+    ],
+    [
+     100,
+     "eatNTalk"
+    ],
+    [
+     105,
+     "eatTalk"
+    ],
+    [
+     108,
+     "eatNTalk"
+    ],
+    [
+     109,
+     "eatingTalk"
+    ],
+    [
+     113,
+     "eatingNTalk"
+    ],
+    [
+     114,
+     "eatTalk"
+    ],
+    [
+     117,
+     "eatNTalk"
+    ],
+    [
+     118,
+     "eatingTalk"
+    ],
+    [
+     121,
+     "eatingNTalk"
+    ],
+    [
+     122,
+     "eatTalk"
+    ],
+    [
+     137,
+     "eatingNTalk"
+    ],
+    [
+     138,
+     "eatNTalk"
+    ],
+    [
+     139,
+     "eatingTalk"
+    ],
+    [
+     140,
+     "eatTalk"
+    ],
+    [
+     148,
+     "eatNTalk"
+    ],
+    [
+     149,
+     "eatingTalk"
+    ],
+    [
+     152,
+     "eatingNTalk"
+    ],
+    [
+     153,
+     "eatTalk"
+    ],
+    [
+     163,
+     "eatingNTalk"
+    ],
+    [
+     164,
+     "eatNTalk"
+    ],
+    [
+     165,
+     "eatingTalk"
+    ],
+    [
+     168,
+     "eatingNTalk"
+    ],
+    [
+     169,
+     "eatTalk"
+    ]
+   ],
+   "A4": [],
+   "dialogue": 28,
+   "shows": 46,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/routes/khieu/khieu_arrival.rpy": {
+   "A1": [],
+   "A2": [
+    [
+     14,
+     "gk_default"
+    ],
+    [
+     19,
+     "gk_default"
+    ],
+    [
+     22,
+     "gk_default"
+    ],
+    [
+     44,
+     "gk_default"
+    ],
+    [
+     47,
+     "gk_default"
+    ],
+    [
+     51,
+     "gk_default"
+    ],
+    [
+     52,
+     "gk_default"
+    ],
+    [
+     55,
+     "gk_default"
+    ],
+    [
+     58,
+     "gk_default"
+    ],
+    [
+     66,
+     "gk_default"
+    ],
+    [
+     76,
+     "gk_default"
+    ],
+    [
+     80,
+     "gk_default"
+    ],
+    [
+     84,
+     "gk_default"
+    ],
+    [
+     85,
+     "pl_default"
+    ],
+    [
+     85,
+     "slide_in_left"
+    ],
+    [
+     85,
+     "char_focus(\"pl\")"
+    ],
+    [
+     86,
+     "dn_default"
+    ],
+    [
+     86,
+     "slide_in_right"
+    ],
+    [
+     86,
+     "char_focus(\"dn\")"
+    ],
+    [
+     91,
+     "gk_default"
+    ],
+    [
+     95,
+     "gk_default"
+    ],
+    [
+     99,
+     "gk_default"
+    ],
+    [
+     103,
+     "gk_default"
+    ],
+    [
+     116,
+     "gk_default"
+    ],
+    [
+     123,
+     "gk_default"
+    ],
+    [
+     126,
+     "gk_default"
+    ],
+    [
+     132,
+     "gk_default"
+    ],
+    [
+     135,
+     "gk_default"
+    ],
+    [
+     140,
+     "gk_default"
+    ],
+    [
+     150,
+     "gk_default"
+    ],
+    [
+     161,
+     "gk_default"
+    ],
+    [
+     167,
+     "gk_default"
+    ],
+    [
+     171,
+     "gk_default"
+    ],
+    [
+     174,
+     "gk_default"
+    ],
+    [
+     178,
+     "gk_default"
+    ],
+    [
+     181,
+     "gk_default"
+    ],
+    [
+     184,
+     "gk_default"
+    ],
+    [
+     195,
+     "gk_default"
+    ],
+    [
+     198,
+     "gk_default"
+    ],
+    [
+     205,
+     "gk_default"
+    ],
+    [
+     208,
+     "gk_default"
+    ],
+    [
+     212,
+     "gk_default"
+    ]
+   ],
+   "A3": [
+    [
+     19,
+     "wakingupNTalk"
+    ],
+    [
+     22,
+     "wakingupTalk"
+    ],
+    [
+     44,
+     "neuTalk"
+    ],
+    [
+     47,
+     "sleepingNTalk"
+    ],
+    [
+     52,
+     "wakingupTalk"
+    ],
+    [
+     55,
+     "wakingupNTalk"
+    ],
+    [
+     58,
+     "neuTalk"
+    ],
+    [
+     66,
+     "neuNTalk"
+    ],
+    [
+     76,
+     "sleepingNTalk"
+    ],
+    [
+     80,
+     "neuTalk"
+    ],
+    [
+     84,
+     "neuNTalk"
+    ],
+    [
+     85,
+     "eatingTalk"
+    ],
+    [
+     86,
+     "eatTalk"
+    ],
+    [
+     91,
+     "neuTalk"
+    ],
+    [
+     95,
+     "neuNTalk"
+    ],
+    [
+     99,
+     "sleepingTalk"
+    ],
+    [
+     103,
+     "sleepingNTalk"
+    ],
+    [
+     116,
+     "wakingupTalk"
+    ],
+    [
+     123,
+     "sleepingTalk"
+    ],
+    [
+     126,
+     "sleepingNTalk"
+    ],
+    [
+     132,
+     "sleepingNTalk"
+    ],
+    [
+     135,
+     "sleepingTalk"
+    ],
+    [
+     140,
+     "sleepingNTalk"
+    ],
+    [
+     150,
+     "sleepingNTalk"
+    ],
+    [
+     161,
+     "smileTalk"
+    ],
+    [
+     167,
+     "wakingupTalk"
+    ],
+    [
+     171,
+     "neuNTalk"
+    ],
+    [
+     174,
+     "neuTalk"
+    ],
+    [
+     178,
+     "neuNTalk"
+    ],
+    [
+     181,
+     "neuTalk"
+    ],
+    [
+     184,
+     "neuNTalk"
+    ],
+    [
+     195,
+     "annoyedTalk"
+    ],
+    [
+     198,
+     "sleepingNTalk"
+    ],
+    [
+     205,
+     "wakingupTalk"
+    ],
+    [
+     208,
+     "neuNTalk"
+    ],
+    [
+     212,
+     "neuTalk"
+    ]
+   ],
+   "A4": [],
+   "dialogue": 21,
+   "shows": 38,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy": {
+   "A1": [
+    [
+     34,
+     "show pl eatingNTalk"
+    ],
+    [
+     35,
+     "show dn eatTalk"
+    ]
+   ],
+   "A2": [
+    [
+     13,
+     "pl_default"
+    ],
+    [
+     13,
+     "slide_in_left"
+    ],
+    [
+     13,
+     "char_focus(\"pl\")"
+    ],
+    [
+     14,
+     "dn_default"
+    ],
+    [
+     14,
+     "slide_in_right"
+    ],
+    [
+     14,
+     "char_focus(\"dn\")"
+    ],
+    [
+     26,
+     "pl_default"
+    ],
+    [
+     26,
+     "slide_in_left"
+    ],
+    [
+     26,
+     "char_focus(\"pl\")"
+    ],
+    [
+     27,
+     "dn_default"
+    ],
+    [
+     27,
+     "slide_in_right"
+    ],
+    [
+     27,
+     "char_focus(\"dn\")"
+    ],
+    [
+     39,
+     "gk_default"
+    ],
+    [
+     39,
+     "slide_in_left"
+    ],
+    [
+     39,
+     "char_focus(\"gk\")"
+    ],
+    [
+     46,
+     "dn_default"
+    ],
+    [
+     46,
+     "slide_in_right"
+    ],
+    [
+     46,
+     "char_focus(\"dn\")"
+    ],
+    [
+     54,
+     "pl_default"
+    ],
+    [
+     54,
+     "slide_in_left"
+    ],
+    [
+     54,
+     "char_focus(\"pl\")"
+    ],
+    [
+     55,
+     "dn_default"
+    ],
+    [
+     55,
+     "slide_in_right"
+    ],
+    [
+     55,
+     "char_focus(\"dn\")"
+    ],
+    [
+     137,
+     "dn_default"
+    ],
+    [
+     137,
+     "slide_in_right"
+    ],
+    [
+     137,
+     "char_focus(\"dn\")"
+    ],
+    [
+     138,
+     "pl_default"
+    ],
+    [
+     138,
+     "slide_in_left"
+    ],
+    [
+     138,
+     "char_focus(\"pl\")"
+    ],
+    [
+     162,
+     "pl_default"
+    ],
+    [
+     162,
+     "slide_in_left"
+    ],
+    [
+     162,
+     "char_focus(\"pl\")"
+    ],
+    [
+     163,
+     "dn_default"
+    ],
+    [
+     163,
+     "slide_in_right"
+    ],
+    [
+     163,
+     "char_focus(\"dn\")"
+    ],
+    [
+     176,
+     "pl_default"
+    ],
+    [
+     176,
+     "slide_in_left"
+    ],
+    [
+     176,
+     "char_focus(\"pl\")"
+    ],
+    [
+     177,
+     "dn_default"
+    ],
+    [
+     177,
+     "slide_in_right"
+    ],
+    [
+     177,
+     "char_focus(\"dn\")"
+    ],
+    [
+     192,
+     "pl_default"
+    ],
+    [
+     192,
+     "slide_in_left"
+    ],
+    [
+     192,
+     "char_focus(\"pl\")"
+    ],
+    [
+     193,
+     "dn_default"
+    ],
+    [
+     193,
+     "slide_in_right"
+    ],
+    [
+     193,
+     "char_focus(\"dn\")"
+    ],
+    [
+     212,
+     "pl_default"
+    ],
+    [
+     212,
+     "slide_in_left"
+    ],
+    [
+     212,
+     "char_focus(\"pl\")"
+    ],
+    [
+     213,
+     "dn_default"
+    ],
+    [
+     213,
+     "slide_in_right"
+    ],
+    [
+     213,
+     "char_focus(\"dn\")"
+    ],
+    [
+     243,
+     "pl_default"
+    ],
+    [
+     243,
+     "slide_in_left"
+    ],
+    [
+     243,
+     "char_focus(\"pl\")"
+    ],
+    [
+     244,
+     "dn_default"
+    ],
+    [
+     244,
+     "slide_in_right"
+    ],
+    [
+     244,
+     "char_focus(\"dn\")"
+    ],
+    [
+     276,
+     "pl_default"
+    ],
+    [
+     276,
+     "slide_in_left"
+    ],
+    [
+     276,
+     "char_focus(\"pl\")"
+    ],
+    [
+     277,
+     "dn_default"
+    ],
+    [
+     277,
+     "slide_in_right"
+    ],
+    [
+     277,
+     "char_focus(\"dn\")"
+    ],
+    [
+     309,
+     "dn_default"
+    ],
+    [
+     309,
+     "slide_in_right"
+    ],
+    [
+     309,
+     "char_focus(\"dn\")"
+    ],
+    [
+     310,
+     "pl_default"
+    ],
+    [
+     310,
+     "slide_in_left"
+    ],
+    [
+     310,
+     "char_focus(\"pl\")"
+    ],
+    [
+     322,
+     "pl_default"
+    ],
+    [
+     322,
+     "slide_in_left"
+    ],
+    [
+     322,
+     "char_focus(\"pl\")"
+    ],
+    [
+     334,
+     "pl_default"
+    ],
+    [
+     334,
+     "slide_in_left"
+    ],
+    [
+     334,
+     "char_focus(\"pl\")"
+    ],
+    [
+     335,
+     "dn_default"
+    ],
+    [
+     335,
+     "slide_in_right"
+    ],
+    [
+     335,
+     "char_focus(\"dn\")"
+    ]
+   ],
+   "A3": [
+    [
+     13,
+     "eatingTalk"
+    ],
+    [
+     14,
+     "eatTalk"
+    ],
+    [
+     26,
+     "eatingTalk"
+    ],
+    [
+     27,
+     "eatNTalk"
+    ],
+    [
+     34,
+     "eatingNTalk"
+    ],
+    [
+     35,
+     "eatTalk"
+    ],
+    [
+     39,
+     "wakingupTalk"
+    ],
+    [
+     46,
+     "eatTalk"
+    ],
+    [
+     54,
+     "eatingTalk"
+    ],
+    [
+     55,
+     "eatNTalk"
+    ],
+    [
+     60,
+     "eatingNTalk"
+    ],
+    [
+     61,
+     "eatTalk"
+    ],
+    [
+     64,
+     "eatNTalk"
+    ],
+    [
+     67,
+     "eatingTalk"
+    ],
+    [
+     71,
+     "eatingNTalk"
+    ],
+    [
+     74,
+     "eatingTalk"
+    ],
+    [
+     77,
+     "eatingNTalk"
+    ],
+    [
+     78,
+     "eatTalk"
+    ],
+    [
+     81,
+     "eatNTalk"
+    ],
+    [
+     84,
+     "eatingTalk"
+    ],
+    [
+     87,
+     "eatingNTalk"
+    ],
+    [
+     90,
+     "eatTalk"
+    ],
+    [
+     93,
+     "eatNTalk"
+    ],
+    [
+     94,
+     "eatingTalk"
+    ],
+    [
+     97,
+     "eatingNTalk"
+    ],
+    [
+     100,
+     "eatingTalk"
+    ],
+    [
+     103,
+     "eatingNTalk"
+    ],
+    [
+     106,
+     "eatTalk"
+    ],
+    [
+     109,
+     "eatNTalk"
+    ],
+    [
+     110,
+     "eatingTalk"
+    ],
+    [
+     115,
+     "eatingNTalk"
+    ],
+    [
+     116,
+     "eatTalk"
+    ],
+    [
+     137,
+     "eatTalk"
+    ],
+    [
+     138,
+     "eatingNTalk"
+    ],
+    [
+     142,
+     "eatNTalk"
+    ],
+    [
+     143,
+     "eatingTalk"
+    ],
+    [
+     146,
+     "eatingNTalk"
+    ],
+    [
+     147,
+     "eatTalk"
+    ],
+    [
+     162,
+     "eatingTalk"
+    ],
+    [
+     163,
+     "eatNTalk"
+    ],
+    [
+     167,
+     "eatingNTalk"
+    ],
+    [
+     168,
+     "eatTalk"
+    ],
+    [
+     176,
+     "eatingNTalk"
+    ],
+    [
+     177,
+     "eatTalk"
+    ],
+    [
+     192,
+     "eatingTalk"
+    ],
+    [
+     193,
+     "eatNTalk"
+    ],
+    [
+     197,
+     "eatingNTalk"
+    ],
+    [
+     198,
+     "eatTalk"
+    ],
+    [
+     212,
+     "eatingTalk"
+    ],
+    [
+     213,
+     "eatNTalk"
+    ],
+    [
+     219,
+     "eatingNTalk"
+    ],
+    [
+     222,
+     "eatingTalk"
+    ],
+    [
+     226,
+     "eatingNTalk"
+    ],
+    [
+     227,
+     "eatTalk"
+    ],
+    [
+     243,
+     "eatingNTalk"
+    ],
+    [
+     244,
+     "eatNTalk"
+    ],
+    [
+     245,
+     "eatingTalk"
+    ],
+    [
+     249,
+     "eatingNTalk"
+    ],
+    [
+     250,
+     "eatTalk"
+    ],
+    [
+     255,
+     "eatNTalk"
+    ],
+    [
+     256,
+     "eatingTalk"
+    ],
+    [
+     259,
+     "eatingNTalk"
+    ],
+    [
+     276,
+     "eatingNTalk"
+    ],
+    [
+     277,
+     "eatNTalk"
+    ],
+    [
+     278,
+     "eatingTalk"
+    ],
+    [
+     281,
+     "eatingNTalk"
+    ],
+    [
+     282,
+     "eatTalk"
+    ],
+    [
+     285,
+     "eatNTalk"
+    ],
+    [
+     290,
+     "eatingTalk"
+    ],
+    [
+     293,
+     "eatingNTalk"
+    ],
+    [
+     296,
+     "eatTalk"
+    ],
+    [
+     299,
+     "eatNTalk"
+    ],
+    [
+     300,
+     "eatingTalk"
+    ],
+    [
+     309,
+     "eatNTalk"
+    ],
+    [
+     310,
+     "eatingNTalk"
+    ],
+    [
+     311,
+     "eatTalk"
+    ],
+    [
+     317,
+     "eatNTalk"
+    ],
+    [
+     322,
+     "eatingTalk"
+    ],
+    [
+     334,
+     "eatingNTalk"
+    ],
+    [
+     335,
+     "eatNTalk"
+    ],
+    [
+     336,
+     "eatingTalk"
+    ],
+    [
+     341,
+     "eatingNTalk"
+    ],
+    [
+     342,
+     "eatTalk"
+    ],
+    [
+     345,
+     "eatNTalk"
+    ],
+    [
+     348,
+     "eatingTalk"
+    ]
+   ],
+   "A4": [],
+   "dialogue": 61,
+   "shows": 85,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/routes/khieu/route_init.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/routes/nghia/meet_nghia.rpy": {
+   "A1": [
+    [
+     9,
+     "show dn smileNTalk"
+    ]
+   ],
+   "A2": [
+    [
+     5,
+     "enter(\"right\")"
+    ]
+   ],
+   "A3": [
+    [
+     5,
+     "neutralNTalk"
+    ],
+    [
+     9,
+     "smileNTalk"
+    ],
+    [
+     13,
+     "smileTalk"
+    ],
+    [
+     25,
+     "smile talk"
+    ],
+    [
+     29,
+     "smile ntalk"
+    ],
+    [
+     33,
+     "smile talk"
+    ],
+    [
+     38,
+     "smile ntalk"
+    ],
+    [
+     42,
+     "smile talk"
+    ],
+    [
+     47,
+     "smile ntalk"
+    ],
+    [
+     54,
+     "eatTalk"
+    ],
+    [
+     58,
+     "eatNTalk"
+    ],
+    [
+     62,
+     "surprisedNTalk"
+    ],
+    [
+     66,
+     "neutralTalk"
+    ],
+    [
+     73,
+     "neutralNTalk"
+    ],
+    [
+     77,
+     "smileTalk"
+    ],
+    [
+     82,
+     "flusterTalk"
+    ],
+    [
+     86,
+     "sorryNTalk"
+    ],
+    [
+     90,
+     "awkward talk"
+    ],
+    [
+     94,
+     "sadTalk"
+    ],
+    [
+     98,
+     "sorryTalk"
+    ],
+    [
+     105,
+     "surprisedNTalk"
+    ],
+    [
+     109,
+     "smileNTalk"
+    ],
+    [
+     113,
+     "smileTalk"
+    ],
+    [
+     117,
+     "smileTalk"
+    ],
+    [
+     126,
+     "awkward talk"
+    ],
+    [
+     131,
+     "awkward ntalk"
+    ],
+    [
+     138,
+     "smile talk"
+    ],
+    [
+     148,
+     "neutral talk"
+    ],
+    [
+     155,
+     "neutralNTalk"
+    ],
+    [
+     159,
+     "smile talk"
+    ],
+    [
+     164,
+     "smile ntalk"
+    ],
+    [
+     168,
+     "neutralNTalk"
+    ]
+   ],
+   "A4": [],
+   "dialogue": 23,
+   "shows": 32,
+   "reactions": 14,
+   "density": 60.9
+  },
+  "game/scripts/scene_one/routes/nghia/meet_pl.rpy": {
+   "A1": [
+    [
+     73,
+     "show pl annoyedNTalk"
+    ],
+    [
+     94,
+     "show dn neutralNTalk"
+    ]
+   ],
+   "A2": [
+    [
+     7,
+     "enter(\"left\")"
+    ],
+    [
+     17,
+     "enter(\"left\")"
+    ]
+   ],
+   "A3": [
+    [
+     7,
+     "eating talk"
+    ],
+    [
+     11,
+     "eating ntalk"
+    ],
+    [
+     17,
+     "angry talk"
+    ],
+    [
+     22,
+     "angry ntalk"
+    ],
+    [
+     27,
+     "angry talk"
+    ],
+    [
+     35,
+     "fakecryTalk"
+    ],
+    [
+     39,
+     "angry talk"
+    ],
+    [
+     43,
+     "fakecryNTalk"
+    ],
+    [
+     51,
+     "smile talk"
+    ],
+    [
+     55,
+     "confusedTalk"
+    ],
+    [
+     59,
+     "confusedNTalk"
+    ],
+    [
+     64,
+     "neutralNTalk"
+    ],
+    [
+     65,
+     "neutral ntalk"
+    ],
+    [
+     70,
+     "annoyed talk"
+    ],
+    [
+     73,
+     "annoyedNTalk"
+    ],
+    [
+     77,
+     "fakecryTalk"
+    ],
+    [
+     81,
+     "neutralTalk"
+    ],
+    [
+     85,
+     "neutralNTalk"
+    ],
+    [
+     90,
+     "neutral talk"
+    ],
+    [
+     94,
+     "neutralNTalk"
+    ],
+    [
+     95,
+     "annoyedTalk"
+    ],
+    [
+     99,
+     "neutralTalk"
+    ],
+    [
+     103,
+     "neutralNTalk"
+    ],
+    [
+     104,
+     "annoyed2Talk"
+    ],
+    [
+     110,
+     "neutralNTalk"
+    ],
+    [
+     111,
+     "neutralTalk"
+    ]
+   ],
+   "A4": [
+    [
+     61,
+     "dn"
+    ]
+   ],
+   "dialogue": 21,
+   "shows": 26,
+   "reactions": 10,
+   "density": 47.6
+  },
+  "game/scripts/scene_one/routes/nghia/route_init.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy": {
+   "A1": [
+    [
+     12,
+     "show pl annoyedNTalk"
+    ],
+    [
+     16,
+     "show dn neutralTalk"
+    ],
+    [
+     38,
+     "show gk sleepingNTalk"
+    ]
+   ],
+   "A2": [],
+   "A3": [
+    [
+     12,
+     "annoyedNTalk"
+    ],
+    [
+     16,
+     "neutralTalk"
+    ],
+    [
+     21,
+     "neutralNTalk"
+    ],
+    [
+     25,
+     "neutralTalk"
+    ],
+    [
+     34,
+     "annoyedTalk"
+    ],
+    [
+     38,
+     "sleepingNTalk"
+    ],
+    [
+     42,
+     "neutralTalk"
+    ],
+    [
+     51,
+     "annoyedTalk"
+    ],
+    [
+     64,
+     "neutralTalk"
+    ],
+    [
+     70,
+     "sleepingNTalk"
+    ],
+    [
+     80,
+     "annoyedTalk"
+    ],
+    [
+     84,
+     "sleepingTalk"
+    ],
+    [
+     112,
+     "neutralTalk"
+    ],
+    [
+     124,
+     "neutralTalk"
+    ],
+    [
+     128,
+     "sleepingNTalk"
+    ],
+    [
+     138,
+     "neutralTalk"
+    ],
+    [
+     150,
+     "neutralTalk"
+    ],
+    [
+     154,
+     "sleepingNTalk"
+    ],
+    [
+     164,
+     "sleepingNTalk"
+    ],
+    [
+     174,
+     "neutralTalk"
+    ],
+    [
+     178,
+     "sleepingNTalk"
+    ],
+    [
+     184,
+     "ponderTalk"
+    ],
+    [
+     188,
+     "sleepingTalk"
+    ],
+    [
+     199,
+     "neutralTalk"
+    ],
+    [
+     204,
+     "neutralNTalk"
+    ],
+    [
+     208,
+     "sleepingTalk"
+    ]
+   ],
+   "A4": [],
+   "dialogue": 41,
+   "shows": 26,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/routes/phong/after_food_scene.rpy": {
+   "A1": [
+    [
+     12,
+     "show pl neutralNTalk"
+    ],
+    [
+     103,
+     "show dn neutralNTalk"
+    ]
+   ],
+   "A2": [
+    [
+     6,
+     "enter(\"left\")"
+    ],
+    [
+     22,
+     "enter(\"right\")"
+    ],
+    [
+     45,
+     "enter"
+    ],
+    [
+     76,
+     "enter"
+    ],
+    [
+     97,
+     "enter(\"right\")"
+    ],
+    [
+     102,
+     "enter"
+    ],
+    [
+     112,
+     "enter(\"right\")"
+    ],
+    [
+     194,
+     "enter"
+    ],
+    [
+     202,
+     "enter"
+    ],
+    [
+     234,
+     "enter"
+    ],
+    [
+     280,
+     "enter(\"right\")"
+    ],
+    [
+     287,
+     "enter"
+    ],
+    [
+     322,
+     "enter(\"left\")"
+    ],
+    [
+     323,
+     "enter(\"right\")"
+    ],
+    [
+     345,
+     "enter(\"left\")"
+    ],
+    [
+     351,
+     "enter(\"right\")"
+    ]
+   ],
+   "A3": [
+    [
+     6,
+     "neutralTalk"
+    ],
+    [
+     12,
+     "neutralNTalk"
+    ],
+    [
+     16,
+     "neutralTalk"
+    ],
+    [
+     22,
+     "neutral talk"
+    ],
+    [
+     23,
+     "smile ntalk"
+    ],
+    [
+     39,
+     "fakecryTalk"
+    ],
+    [
+     45,
+     "smile talk"
+    ],
+    [
+     46,
+     "beggingNTalk"
+    ],
+    [
+     53,
+     "fakecryTalk"
+    ],
+    [
+     71,
+     "annoyedTalk"
+    ],
+    [
+     76,
+     "smile talk"
+    ],
+    [
+     77,
+     "fakecryNTalk"
+    ],
+    [
+     81,
+     "neutralNTalk"
+    ],
+    [
+     87,
+     "fakecryTalk"
+    ],
+    [
+     91,
+     "smileNTalk"
+    ],
+    [
+     96,
+     "smileNTalk"
+    ],
+    [
+     97,
+     "smile talk"
+    ],
+    [
+     102,
+     "ragebaitedTalk"
+    ],
+    [
+     103,
+     "neutralNTalk"
+    ],
+    [
+     112,
+     "smile talk"
+    ],
+    [
+     113,
+     "fakecryNTalk"
+    ],
+    [
+     120,
+     "smileNTalk"
+    ],
+    [
+     124,
+     "neutralNTalk"
+    ],
+    [
+     125,
+     "fakecryTalk"
+    ],
+    [
+     129,
+     "smileNTalk"
+    ],
+    [
+     138,
+     "smile talk"
+    ],
+    [
+     145,
+     "smileTalk"
+    ],
+    [
+     146,
+     "smile ntalk"
+    ],
+    [
+     150,
+     "laughNTalk"
+    ],
+    [
+     154,
+     "scaredTalk"
+    ],
+    [
+     159,
+     "neutralTalk"
+    ],
+    [
+     163,
+     "neutralNTalk"
+    ],
+    [
+     170,
+     "smile talk"
+    ],
+    [
+     176,
+     "neutral talk"
+    ],
+    [
+     177,
+     "neutralNTalk"
+    ],
+    [
+     181,
+     "neutralTalk"
+    ],
+    [
+     182,
+     "neutralNTalk"
+    ],
+    [
+     186,
+     "neutralNTalk"
+    ],
+    [
+     187,
+     "neutralNTalk"
+    ],
+    [
+     188,
+     "neutralNTalk"
+    ],
+    [
+     194,
+     "smile talk"
+    ],
+    [
+     202,
+     "neutral talk"
+    ],
+    [
+     203,
+     "smile ntalk"
+    ],
+    [
+     207,
+     "smile talk"
+    ],
+    [
+     208,
+     "neutralNTalk"
+    ],
+    [
+     212,
+     "neutralNTalk"
+    ],
+    [
+     228,
+     "neutral talk"
+    ],
+    [
+     234,
+     "neutralTalk"
+    ],
+    [
+     235,
+     "neutralNTalk"
+    ],
+    [
+     239,
+     "neutralNTalk"
+    ],
+    [
+     247,
+     "annoyed2 talk"
+    ],
+    [
+     257,
+     "neutral talk"
+    ],
+    [
+     266,
+     "neutralNTalk"
+    ],
+    [
+     267,
+     "neutralNTalk"
+    ],
+    [
+     269,
+     "neutralNTalk"
+    ],
+    [
+     274,
+     "neutralNTalk"
+    ],
+    [
+     280,
+     "smile talk"
+    ],
+    [
+     286,
+     "neutralNTalk"
+    ],
+    [
+     287,
+     "smile talk"
+    ],
+    [
+     294,
+     "awkwardTalk"
+    ],
+    [
+     295,
+     "smile ntalk"
+    ],
+    [
+     299,
+     "awkwardNTalk"
+    ],
+    [
+     300,
+     "smile talk"
+    ],
+    [
+     305,
+     "awkward talk"
+    ],
+    [
+     306,
+     "smile ntalk"
+    ],
+    [
+     322,
+     "smile talk"
+    ],
+    [
+     323,
+     "smile talk"
+    ],
+    [
+     330,
+     "smile talk"
+    ],
+    [
+     334,
+     "neutralNTalk"
+    ],
+    [
+     335,
+     "smile talk"
+    ],
+    [
+     339,
+     "ragebaitedTalk"
+    ],
+    [
+     340,
+     "fireyTalk"
+    ],
+    [
+     345,
+     "smile talk"
+    ],
+    [
+     351,
+     "neutral talk"
+    ],
+    [
+     352,
+     "smile ntalk"
+    ]
+   ],
+   "A4": [],
+   "dialogue": 54,
+   "shows": 77,
+   "reactions": 12,
+   "density": 22.2
+  },
+  "game/scripts/scene_one/routes/phong/food_scene.rpy": {
+   "A1": [
+    [
+     13,
+     "show pl eatingTalk"
+    ],
+    [
+     138,
+     "show cd ntalk"
+    ],
+    [
+     209,
+     "show dn neutralNTalk"
+    ]
+   ],
+   "A2": [
+    [
+     9,
+     "enter"
+    ],
+    [
+     146,
+     "enter(\"left\")"
+    ],
+    [
+     170,
+     "enter(\"left\")"
+    ],
+    [
+     193,
+     "enter"
+    ],
+    [
+     206,
+     "enter(\"right\")"
+    ],
+    [
+     249,
+     "enter"
+    ],
+    [
+     275,
+     "enter"
+    ],
+    [
+     285,
+     "enter"
+    ],
+    [
+     301,
+     "enter(\"right\")"
+    ],
+    [
+     302,
+     "enter(\"left\")"
+    ],
+    [
+     329,
+     "enter"
+    ],
+    [
+     332,
+     "enter(\"right\")"
+    ],
+    [
+     340,
+     "enter(\"left\")"
+    ],
+    [
+     344,
+     "enter(\"right\")"
+    ],
+    [
+     351,
+     "enter(\"right\")"
+    ],
+    [
+     353,
+     "enter(\"left\")"
+    ]
+   ],
+   "A3": [
+    [
+     9,
+     "eatingNTalk"
+    ],
+    [
+     13,
+     "eatingTalk"
+    ],
+    [
+     17,
+     "eatingNTalk"
+    ],
+    [
+     21,
+     "eatingTalk"
+    ],
+    [
+     25,
+     "eatingNTalk"
+    ],
+    [
+     29,
+     "eatingTalk"
+    ],
+    [
+     33,
+     "eatingTalk"
+    ],
+    [
+     37,
+     "eatingNTalk"
+    ],
+    [
+     41,
+     "eating ntalk"
+    ],
+    [
+     55,
+     "eating talk"
+    ],
+    [
+     59,
+     "eating ntalk"
+    ],
+    [
+     63,
+     "eating talk"
+    ],
+    [
+     67,
+     "eating ntalk"
+    ],
+    [
+     71,
+     "eating talk"
+    ],
+    [
+     84,
+     "smileTalk"
+    ],
+    [
+     94,
+     "eating talk"
+    ],
+    [
+     97,
+     "eating ntalk"
+    ],
+    [
+     102,
+     "eatingTalk"
+    ],
+    [
+     107,
+     "eating ntalk"
+    ],
+    [
+     111,
+     "eating talk"
+    ],
+    [
+     115,
+     "eating ntalk"
+    ],
+    [
+     120,
+     "eatingNTalk"
+    ],
+    [
+     126,
+     "eating talk"
+    ],
+    [
+     129,
+     "eating ntalk"
+    ],
+    [
+     134,
+     "neutral talk"
+    ],
+    [
+     138,
+     "ntalk"
+    ],
+    [
+     146,
+     "neutral talk"
+    ],
+    [
+     149,
+     "neutral talk"
+    ],
+    [
+     150,
+     "neutralNTalk"
+    ],
+    [
+     155,
+     "neutral talk"
+    ],
+    [
+     156,
+     "Ntalk"
+    ],
+    [
+     160,
+     "Ntalk"
+    ],
+    [
+     161,
+     "neutralNTalk"
+    ],
+    [
+     170,
+     "eating talk"
+    ],
+    [
+     173,
+     "eatingNTalk"
+    ],
+    [
+     180,
+     "annoyedTalk"
+    ],
+    [
+     184,
+     "ragebaitedTalk"
+    ],
+    [
+     188,
+     "ragebaitedNTalk"
+    ],
+    [
+     197,
+     "neutralTalk"
+    ],
+    [
+     201,
+     "neutralNTalk"
+    ],
+    [
+     206,
+     "neutral talk"
+    ],
+    [
+     209,
+     "neutralNTalk"
+    ],
+    [
+     210,
+     "annoyed talk"
+    ],
+    [
+     213,
+     "annoyedNTalk"
+    ],
+    [
+     214,
+     "neutral talk"
+    ],
+    [
+     218,
+     "annoyed talk"
+    ],
+    [
+     219,
+     "neutralNTalk"
+    ],
+    [
+     224,
+     "neutral talk"
+    ],
+    [
+     225,
+     "annoyedNTalk"
+    ],
+    [
+     229,
+     "neutralNTalk"
+    ],
+    [
+     230,
+     "neutralNTalk"
+    ],
+    [
+     236,
+     "smile talk"
+    ],
+    [
+     249,
+     "annoyed talk"
+    ],
+    [
+     250,
+     "neutralNTalk"
+    ],
+    [
+     254,
+     "neutralNTalk"
+    ],
+    [
+     255,
+     "neutral talk"
+    ],
+    [
+     261,
+     "neutralNTalk"
+    ],
+    [
+     267,
+     "smileTalk"
+    ],
+    [
+     275,
+     "smileTalk"
+    ],
+    [
+     284,
+     "smileNTalk"
+    ],
+    [
+     285,
+     "neutral talk"
+    ],
+    [
+     290,
+     "neutral ntalk"
+    ],
+    [
+     301,
+     "neutralTalk"
+    ],
+    [
+     302,
+     "neutral ntalk"
+    ],
+    [
+     306,
+     "smile ntalk"
+    ],
+    [
+     307,
+     "annoyed talk"
+    ],
+    [
+     311,
+     "neutralNTalk"
+    ],
+    [
+     312,
+     "smile talk"
+    ],
+    [
+     317,
+     "smile ntalk"
+    ],
+    [
+     329,
+     "surprisedNTalk"
+    ],
+    [
+     332,
+     "awkward talk"
+    ],
+    [
+     340,
+     "smile talk"
+    ],
+    [
+     343,
+     "smileNTalk"
+    ],
+    [
+     344,
+     "smile talk"
+    ],
+    [
+     351,
+     "awkward ntalk"
+    ],
+    [
+     353,
+     "smile talk"
+    ],
+    [
+     355,
+     "smile talk"
+    ],
+    [
+     356,
+     "smileNTalk"
+    ]
+   ],
+   "A4": [],
+   "dialogue": 43,
+   "shows": 79,
+   "reactions": 11,
+   "density": 25.6
+  },
+  "game/scripts/scene_one/routes/phong/route_init.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/routes/standing/route_init.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/routes/standing/standing_scene.rpy": {
+   "A1": [
+    [
+     216,
+     "show dn neutral talk"
+    ],
+    [
+     311,
+     "show pl annoyed talk"
+    ]
+   ],
+   "A2": [
+    [
+     14,
+     "enter"
+    ],
+    [
+     50,
+     "enter(\"left\")"
+    ],
+    [
+     51,
+     "enter(\"right\")"
+    ],
+    [
+     115,
+     "enter(\"center\")"
+    ],
+    [
+     147,
+     "enter(\"right\")"
+    ],
+    [
+     170,
+     "enter(\"right\")"
+    ],
+    [
+     188,
+     "enter(\"right\")"
+    ],
+    [
+     241,
+     "enter(\"left\")"
+    ],
+    [
+     259,
+     "enter(\"left\")"
+    ],
+    [
+     260,
+     "enter(\"right\")"
+    ],
+    [
+     318,
+     "enter(\"center\")"
+    ],
+    [
+     336,
+     "enter(\"center\")"
+    ],
+    [
+     366,
+     "enter(\"left\")"
+    ],
+    [
+     380,
+     "enter(\"left\")"
+    ],
+    [
+     385,
+     "enter"
+    ],
+    [
+     430,
+     "enter(\"left\")"
+    ],
+    [
+     446,
+     "enter(\"left\")"
+    ],
+    [
+     458,
+     "enter(\"left\")"
+    ],
+    [
+     459,
+     "enter(\"right\")"
+    ],
+    [
+     490,
+     "enter(\"right\")"
+    ],
+    [
+     514,
+     "enter(\"right\")"
+    ]
+   ],
+   "A3": [
+    [
+     19,
+     "ntalk"
+    ],
+    [
+     29,
+     "ntalk"
+    ],
+    [
+     39,
+     "ntalk"
+    ],
+    [
+     50,
+     "confused talk"
+    ],
+    [
+     51,
+     "awkward ntalk"
+    ],
+    [
+     56,
+     "confused ntalk"
+    ],
+    [
+     57,
+     "angry talk"
+    ],
+    [
+     63,
+     "angry ntalk"
+    ],
+    [
+     64,
+     "smile talk"
+    ],
+    [
+     70,
+     "angry talk"
+    ],
+    [
+     71,
+     "smile ntalk"
+    ],
+    [
+     77,
+     "angry ntalk"
+    ],
+    [
+     78,
+     "surprised talk"
+    ],
+    [
+     84,
+     "awkward talk"
+    ],
+    [
+     85,
+     "surprised ntalk"
+    ],
+    [
+     91,
+     "annoyed talk"
+    ],
+    [
+     92,
+     "awkward ntalk"
+    ],
+    [
+     98,
+     "annoyed2 talk"
+    ],
+    [
+     99,
+     "ponder ntalk"
+    ],
+    [
+     105,
+     "ragebaited talk"
+    ],
+    [
+     106,
+     "annoyed2 ntalk"
+    ],
+    [
+     120,
+     "wakingup talk"
+    ],
+    [
+     147,
+     "neutral talk"
+    ],
+    [
+     160,
+     "smile ntalk"
+    ],
+    [
+     166,
+     "smile talk"
+    ],
+    [
+     170,
+     "neutral ntalk"
+    ],
+    [
+     188,
+     "neutral talk"
+    ],
+    [
+     197,
+     "neutral ntalk"
+    ],
+    [
+     203,
+     "smile talk"
+    ],
+    [
+     208,
+     "sorry talk"
+    ],
+    [
+     212,
+     "neutral ntalk"
+    ],
+    [
+     216,
+     "neutral talk"
+    ],
+    [
+     221,
+     "neutral ntalk"
+    ],
+    [
+     226,
+     "smile talk"
+    ],
+    [
+     231,
+     "awkward talk"
+    ],
+    [
+     235,
+     "awkward ntalk"
+    ],
+    [
+     241,
+     "enthusiast talk"
+    ],
+    [
+     246,
+     "enthusiast ntalk"
+    ],
+    [
+     250,
+     "confused talk"
+    ],
+    [
+     254,
+     "smile talk"
+    ],
+    [
+     259,
+     "smile ntalk"
+    ],
+    [
+     260,
+     "smile talk"
+    ],
+    [
+     266,
+     "ntalk"
+    ],
+    [
+     270,
+     "ntalk"
+    ],
+    [
+     272,
+     "smile ntalk"
+    ],
+    [
+     273,
+     "neutral ntalk"
+    ],
+    [
+     278,
+     "smile talk"
+    ],
+    [
+     283,
+     "enthusiast talk"
+    ],
+    [
+     288,
+     "smile ntalk"
+    ],
+    [
+     289,
+     "smile talk"
+    ],
+    [
+     307,
+     "ponderTalk"
+    ],
+    [
+     311,
+     "annoyed talk"
+    ],
+    [
+     316,
+     "neutral ntalk"
+    ],
+    [
+     318,
+     "wakingup ntalk"
+    ],
+    [
+     336,
+     "wakingup talk"
+    ],
+    [
+     340,
+     "wakingupNTalk"
+    ],
+    [
+     350,
+     "wakingup ntalk"
+    ],
+    [
+     355,
+     "wakingup ntalk"
+    ],
+    [
+     359,
+     "wakingup ntalk"
+    ],
+    [
+     366,
+     "confused talk"
+    ],
+    [
+     380,
+     "neutral talk"
+    ],
+    [
+     384,
+     "neutral ntalk"
+    ],
+    [
+     385,
+     "neutral talk"
+    ],
+    [
+     389,
+     "neutral ntalk"
+    ],
+    [
+     394,
+     "neutral talk"
+    ],
+    [
+     401,
+     "smile talk"
+    ],
+    [
+     402,
+     "neutral ntalk"
+    ],
+    [
+     419,
+     "neutral talk"
+    ],
+    [
+     423,
+     "neutralNTalk"
+    ],
+    [
+     430,
+     "laugh talk"
+    ],
+    [
+     434,
+     "laughNTalk"
+    ],
+    [
+     446,
+     "neutral talk"
+    ],
+    [
+     458,
+     "neutral talk"
+    ],
+    [
+     459,
+     "neutral talk"
+    ],
+    [
+     464,
+     "neutral ntalk"
+    ],
+    [
+     471,
+     "neutral talk"
+    ],
+    [
+     472,
+     "neutral ntalk"
+    ],
+    [
+     478,
+     "neutral talk"
+    ],
+    [
+     479,
+     "neutral ntalk"
+    ],
+    [
+     485,
+     "smile talk"
+    ],
+    [
+     486,
+     "neutral ntalk"
+    ],
+    [
+     490,
+     "neutral talk"
+    ],
+    [
+     494,
+     "neutralNTalk"
+    ],
+    [
+     495,
+     "neutralNTalk"
+    ],
+    [
+     514,
+     "sorry talk"
+    ]
+   ],
+   "A4": [
+    [
+     305,
+     "pl"
+    ]
+   ],
+   "dialogue": 38,
+   "shows": 91,
+   "reactions": 30,
+   "density": 78.9
+  },
+  "game/scripts/scene_one/scene_eatery.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/scene_one_init.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/seat_screen.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/setup_player.rpy": {
+   "A1": [],
+   "A2": [],
+   "A3": [],
+   "A4": [],
+   "dialogue": 0,
+   "shows": 0,
+   "reactions": 0,
+   "density": 0.0
+  },
+  "game/scripts/scene_one/shared/nghia_pl_common.rpy": {
+   "A1": [],
+   "A2": [
+    [
+     12,
+     "enter(\"right\")"
+    ],
+    [
+     27,
+     "enter(\"left\")"
+    ],
+    [
+     36,
+     "enter(\"right\")"
+    ],
+    [
+     64,
+     "enter(\"center\")"
+    ],
+    [
+     65,
+     "enter(\"left\")"
+    ],
+    [
+     76,
+     "enter(\"right\")"
+    ],
+    [
+     81,
+     "enter(\"left\")"
+    ],
+    [
+     89,
+     "enter(\"right\")"
+    ],
+    [
+     119,
+     "enter(\"right\")"
+    ],
+    [
+     120,
+     "enter(\"left\")"
+    ],
+    [
+     140,
+     "enter(\"left\")"
+    ],
+    [
+     141,
+     "enter(\"right\")"
+    ]
+   ],
+   "A3": [
+    [
+     12,
+     "neutral talk"
+    ],
+    [
+     16,
+     "neutral ntalk"
+    ],
+    [
+     21,
+     "neutral talk"
+    ],
+    [
+     27,
+     "neutral talk"
+    ],
+    [
+     28,
+     "neutral ntalk"
+    ],
+    [
+     31,
+     "neutral ntalk"
+    ],
+    [
+     36,
+     "neutral talk"
+    ],
+    [
+     40,
+     "neutral ntalk"
+    ],
+    [
+     47,
+     "neutral talk"
+    ],
+    [
+     53,
+     "neutral talk"
+    ],
+    [
+     54,
+     "neutralNTalk"
+    ],
+    [
+     61,
+     "neutralNTalk"
+    ],
+    [
+     65,
+     "neutral ntalk"
+    ],
+    [
+     66,
+     "neutral ntalk"
+    ],
+    [
+     76,
+     "smile talk"
+    ],
+    [
+     80,
+     "smile ntalk"
+    ],
+    [
+     81,
+     "neutral talk"
+    ],
+    [
+     87,
+     "neutral ntalk"
+    ],
+    [
+     89,
+     "awkward talk"
+    ],
+    [
+     94,
+     "awkward ntalk"
+    ],
+    [
+     96,
+     "smile talk"
+    ],
+    [
+     101,
+     "smile ntalk"
+    ],
+    [
+     103,
+     "awkward talk"
+    ],
+    [
+     108,
+     "awkward ntalk"
+    ],
+    [
+     119,
+     "neutral talk"
+    ],
+    [
+     120,
+     "neutral ntalk"
+    ],
+    [
+     124,
+     "neutral ntalk"
+    ],
+    [
+     125,
+     "annoyed talk"
+    ],
+    [
+     130,
+     "annoyed ntalk"
+    ],
+    [
+     132,
+     "annoyed2 talk"
+    ],
+    [
+     140,
+     "annoyed talk"
+    ],
+    [
+     141,
+     "neutral ntalk"
+    ],
+    [
+     146,
+     "annoyed ntalk"
+    ],
+    [
+     147,
+     "annoyed2 talk"
+    ]
+   ],
+   "A4": [],
+   "dialogue": 19,
+   "shows": 35,
+   "reactions": 12,
+   "density": 63.2
+  },
+  "game/scripts/scene_one/shared/scene_end.rpy": {
+   "A1": [],
+   "A2": [
+    [
+     23,
+     "enter(\"left\")"
+    ],
+    [
+     37,
+     "enter(\"left\")"
+    ],
+    [
+     43,
+     "enter"
+    ],
+    [
+     53,
+     "enter(\"center\")"
+    ]
+   ],
+   "A3": [
+    [
+     14,
+     "neutral talk"
+    ],
+    [
+     23,
+     "enthusiast talk"
+    ],
+    [
+     30,
+     "smileNTalk"
+    ],
+    [
+     37,
+     "smileTalk"
+    ],
+    [
+     41,
+     "neutralNTalk"
+    ],
+    [
+     43,
+     "neutral talk"
+    ],
+    [
+     53,
+     "neutral talk"
+    ],
+    [
+     57,
+     "neutral ntalk"
+    ]
+   ],
+   "A4": [],
+   "dialogue": 8,
+   "shows": 8,
+   "reactions": 4,
+   "density": 50.0
+  },
+  "game/scripts/scene_one/shared/sleeping_scene_2.rpy": {
+   "A1": [
+    [
+     22,
+     "show pl annoyedTalk"
+    ],
+    [
+     36,
+     "show dn neutralNTalk"
+    ],
+    [
+     50,
+     "show gk sleepingDrooling"
+    ]
+   ],
+   "A2": [
+    [
+     18,
+     "enter"
+    ],
+    [
+     31,
+     "enter"
+    ],
+    [
+     69,
+     "enter"
+    ],
+    [
+     90,
+     "enter"
+    ],
+    [
+     96,
+     "enter"
+    ],
+    [
+     120,
+     "enter"
+    ],
+    [
+     174,
+     "enter"
+    ],
+    [
+     191,
+     "enter"
+    ],
+    [
+     211,
+     "enter"
+    ],
+    [
+     215,
+     "enter"
+    ],
+    [
+     235,
+     "enter"
+    ],
+    [
+     259,
+     "enter"
+    ]
+   ],
+   "A3": [
+    [
+     18,
+     "fakecryTalk"
+    ],
+    [
+     22,
+     "annoyedTalk"
+    ],
+    [
+     26,
+     "fakecryTalk"
+    ],
+    [
+     31,
+     "neutralTalk"
+    ],
+    [
+     36,
+     "neutralNTalk"
+    ],
+    [
+     40,
+     "neutralTalk"
+    ],
+    [
+     45,
+     "awkwardNTalk"
+    ],
+    [
+     51,
+     "neutralTalk"
+    ],
+    [
+     64,
+     "ragebaitedTalk"
+    ],
+    [
+     68,
+     "neutralNTalk"
+    ],
+    [
+     69,
+     "sleepingTalk"
+    ],
+    [
+     73,
+     "sleepingNTalk"
+    ],
+    [
+     77,
+     "wakingupNTalk"
+    ],
+    [
+     90,
+     "neutralTalk"
+    ],
+    [
+     94,
+     "neutralNTalk"
+    ],
+    [
+     96,
+     "wakingupNTalk"
+    ],
+    [
+     100,
+     "surprisedNTalk"
+    ],
+    [
+     104,
+     "neuTalk"
+    ],
+    [
+     110,
+     "neuNTalk"
+    ],
+    [
+     114,
+     "annoyedTalk"
+    ],
+    [
+     119,
+     "neutralNTalk"
+    ],
+    [
+     120,
+     "sleepingTalk"
+    ],
+    [
+     124,
+     "neutralTalk"
+    ],
+    [
+     125,
+     "sleepingNTalk"
+    ],
+    [
+     129,
+     "neutralNTalk"
+    ],
+    [
+     130,
+     "sleepingTalk"
+    ],
+    [
+     134,
+     "sleepingNTalk"
+    ],
+    [
+     135,
+     "neutralTalk"
+    ],
+    [
+     139,
+     "sleepingTalk"
+    ],
+    [
+     140,
+     "neutralNTalk"
+    ],
+    [
+     144,
+     "neutralTalk"
+    ],
+    [
+     145,
+     "sleepingNTalk"
+    ],
+    [
+     149,
+     "sleepingTalk"
+    ],
+    [
+     150,
+     "neutralNTalk"
+    ],
+    [
+     154,
+     "sleepingNTalk"
+    ],
+    [
+     155,
+     "surprisedTalk"
+    ],
+    [
+     159,
+     "sleepingTalk"
+    ],
+    [
+     160,
+     "surprisedNTalk"
+    ],
+    [
+     164,
+     "sleepingNTalk"
+    ],
+    [
+     174,
+     "neutralTalk"
+    ],
+    [
+     180,
+     "neutralNTalk"
+    ],
+    [
+     186,
+     "neutralTalk"
+    ],
+    [
+     190,
+     "neutralNTalk"
+    ],
+    [
+     191,
+     "sleepingTalk"
+    ],
+    [
+     199,
+     "neutralTalk"
+    ],
+    [
+     205,
+     "neutralNTalk"
+    ],
+    [
+     211,
+     "neutralTalk"
+    ],
+    [
+     215,
+     "sleepingTalk"
+    ],
+    [
+     223,
+     "sleepingNTalk"
+    ],
+    [
+     227,
+     "sleepingTalk"
+    ],
+    [
+     233,
+     "sleepingNTalk"
+    ],
+    [
+     235,
+     "neutralTalk"
+    ],
+    [
+     239,
+     "sleepingNTalk"
+    ],
+    [
+     240,
+     "neutralNTalk"
+    ],
+    [
+     245,
+     "surprisedNTalk"
+    ],
+    [
+     249,
+     "sleepingTalk"
+    ],
+    [
+     250,
+     "surprisedNTalk"
+    ],
+    [
+     254,
+     "sleepingNTalk"
+    ],
+    [
+     259,
+     "neutralTalk"
+    ],
+    [
+     266,
+     "sleepingTalk"
+    ],
+    [
+     270,
+     "sleepingNTalk"
+    ],
+    [
+     271,
+     "neutralNTalk"
+    ],
+    [
+     275,
+     "neutralNTalk"
+    ],
+    [
+     276,
+     "sleepingNTalk"
+    ],
+    [
+     280,
+     "sleepingNTalk"
+    ],
+    [
+     281,
+     "neutralNTalk"
+    ]
+   ],
+   "A4": [],
+   "dialogue": 48,
+   "shows": 70,
+   "reactions": 7,
+   "density": 14.6
+  }
+ },
+ "totals": {
+  "A1": 22,
+  "A2": 247,
+  "A3": 614,
+  "A4": 2,
+  "dialogue": 406,
+  "shows": 636,
+  "reactions": 110
+ },
+ "unused": {
+  "pl": [
+   "glassannoyed",
+   "glassfocused",
+   "glasslaugh",
+   "glassneutral",
+   "glassragebaited",
+   "glasssmile",
+   "glasthinking",
+   "normal",
+   "wowed"
+  ],
+  "dn": [
+   "caughtredhanded",
+   "normal",
+   "postcry",
+   "sweaty",
+   "sweatysmile"
+  ],
+  "gk": [
+   "angry",
+   "cringe",
+   "cringeandconcerned",
+   "flustered"
+  ],
+  "cd": [
+   "ntalk",
+   "talk"
+  ]
+ }
+}
