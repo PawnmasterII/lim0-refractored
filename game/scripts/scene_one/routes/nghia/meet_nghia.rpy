@@ -21,6 +21,7 @@ label route_nghia_meet_nghia:
 
     menu:
         "Ừ, mình là [player_name]":
+            $trait_nc += 1
             show dn smile talk at char_center, fade_in
             $ trait_nc += 1
             dn "Ừm, tui là Đại Nghĩa, rất vui được làm quen nha."
@@ -28,6 +29,7 @@ label route_nghia_meet_nghia:
             show dn smile ntalk at char_center
 
         "Ừm đúng rồi, mình là [player_name], tên cậu là gì vậy á":
+            $trait_nc += 1
             show dn smile talk at char_center, fade_in
             $ trait_ss += 1
             dn "Chào [player_name] nhé, tui là Nghĩa. Có gì cần hỏi thì hỏi tui nha, không có gì phải ngại đâu."
@@ -36,6 +38,7 @@ label route_nghia_meet_nghia:
             show dn smile ntalk at char_center, pop_expression
 
         "Đúng rùi á, mình được bạn mình giới thiệu cô Duyên mà mãi mới lấy được slot học tại nhiều người đăng kí quá kkk. Mình là [player_name] á, còn ông tên gì?":
+            $trait_nc += 1
             show dn smile talk at char_center, fade_in
             $ trait_cm += 1
             dn "Tên tui là Nghĩa. Hồi đầu tui muốn đăng ký lớp cũng cực lắm, may mà có bạn học PTNK nhờ cô nên mới có suất đó."

@@ -34,7 +34,7 @@ label scene_one_seating_menu:
                 $ fp_pl += 1
                 call route_phong_start
             elif seating_choice == "seat2":
-                $ fp_gk += 1
+                # pp. 67-68: no bonus for sitting; the tissue beat in khieu_arrival gives [+1 fp GK]
                 call route_khieu_start
             elif seating_choice == "seat3":
                 $ fp_dn += 1
