@@ -5,10 +5,14 @@ game/cache/
 game/saves/
 game/backups/
 game/lint.txt
-game/errors.txt
-game/traceback.txt
-game/log.txt
+errors.txt
+traceback.txt
 log.txt
+
+# Ren'Py `test` runner artifacts
+tests/screenshots/
+game/tests/choices.log
+game/tests/trace.log
 
 # OS / editors
 .DS_Store
