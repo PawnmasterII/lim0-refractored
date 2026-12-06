@@ -26,6 +26,8 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 GAME = ROOT / "game"
 TAGS = ("pl", "dn", "gk", "cd")
 OWNED = {"sprite_palette.rpy", "sprite_alias_images.rpy"}
+# frame-name spelling variants that belong to the same emotion (Talk and NTalk spelled differently)
+MERGE = {("gk", "sadde"): "sadden"}
 IMAGE_RE = re.compile(r'^\s*image\s+([A-Za-z0-9_]+)((?:\s+[A-Za-z0-9_]+)*)\s*[:=]', re.M)
 
 
@@ -52,10 +54,12 @@ def palette(reg):
         emo, kind = None, None
         if key.endswith("ntalk") and len(key) > 5:
             emo, kind = key[:-5], "ntalk"
-        elif key.endswith("talk") and len(key) > 4:
+        elif key.endswith("talk") and len(key) > 5:
             emo, kind = key[:-4], "talk"
         elif key.endswith("static") and len(key) > 6:
             emo, kind = key[:-6], "static"
+        if emo is not None:
+            emo = MERGE.get((tag, emo), emo)
         if emo is None:
             out[tag]["irregular"][key] = name
             continue
