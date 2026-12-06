@@ -1,0 +1,33 @@
+# Tasks — sprite direction
+
+Provenance rule: a box is checked only with the command/file that proved it.
+
+## Phase 0 — groundwork
+- [ ] T0.1 Branch `feat/sprite-direction` from `cleanup/scene-one`; spec + plan committed.
+
+## Phase 1 — runtime system
+- [ ] T1.1 `tools/sprite_palette.py` generates `game/systems/sprite_palette.rpy` + alias images (`sprite_alias_images.rpy`).
+- [ ] T1.2 Rewrite `game/transforms/positions.rpy`: 4 slots with `on show` entrance / `on replace` glide, motionless toggle.
+- [ ] T1.3 Exit transitions + scene fade in `game/transforms/positions.rpy`; deprecate `enter`, `slide_in_*`, `slide_out_*`, `fade_out`, `*_default` (aliases kept until scripts are normalized, then removed if unreferenced).
+- [ ] T1.4 `game/systems/sprite_stage.rpy`: statement callback, say hook, mouth/dim/pop, auto-slot, exits, test trace.
+- [ ] T1.5 `game/tests/sprite_lab.rpy`: lab scene + testcases (enter, update, replace, no-at auto-slot, exit, dim, pop, toggle, statement names). Evidence in `evidence/lab_*.txt`.
+
+## Phase 2 — script normalization (mechanical)
+- [ ] T2.1 `tools/sprite_normalize.py`: idiom table rewrite + strip `…Talk`/`…NTalk` + canonical slot insertion + `char_focus` removal + hide/with cleanup. Idempotent (second run = 0 changes).
+- [ ] T2.2 Run on all `game/scripts/**`; `renpy lint` clean; full test suite green; commit.
+
+## Phase 3 — semantic content pass (per route)
+- [ ] T3.1 Nghĩa route (meet_nghia, sleeping_scene_1, meet_pl, nghia_pl_common)
+- [ ] T3.2 Khieu route (khieu_arrival, pl_dn_intro_khieu, class_end_khieu)
+- [ ] T3.3 Phong route (food_scene, after_food_scene)
+- [ ] T3.4 Standing route (standing_scene)
+- [ ] T3.5 Shared scenes (sleeping_scene_2, scene_end, enter_classroom, meet_gia_khieu, scene_eatery, prologue, setup_player, seat_screen)
+
+## Phase 4 — audit, gap list, verification, delivery
+- [ ] T4.1 `tools/sprite_audit.py` static audit; baseline + final JSON/markdown in `evidence/`.
+- [ ] T4.2 Runtime trace from the full test suite (`tools/check_trace.py`): speaker visible, speaker mouth Talk, listeners closed/undim rules.
+- [ ] T4.3 `evidence/ARTIST_GAP_LIST.md` (one-sided mouth sets, wished-for emotions with locations).
+- [ ] T4.4 Lint + all tests + reachability check green; spec Status → Implemented; PR opened.
+
+## Known gaps
+(filled at close-out)
