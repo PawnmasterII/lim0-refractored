@@ -2,7 +2,7 @@
 # MC follows Gia Khiếu through the alley to the gate; choice to thank him or not
 
 label meet_gia_khieu:
-    scene bg alley2 with scene_fade
+    scene bg alley with scene_fade
     
     "Bạn loại bỏ những suy nghĩ buồn cười kia và quay đầu hướng vào chiếc hẻm đang chờ đợi bạn."
     

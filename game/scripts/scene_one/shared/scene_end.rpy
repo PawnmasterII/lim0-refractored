@@ -63,7 +63,7 @@ label scene_end:
     else:
         "Các bạn trong lớp chào tạm biệt nhau."
 
-    scene bg alley2 with scene_fade
+    scene bg alley with scene_fade
     
     "Bạn bước ra khỏi lớp, đi qua con hẻm nhỏ."
 
