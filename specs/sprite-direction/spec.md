@@ -1,6 +1,6 @@
 # Sprite Direction — spec
 
-**Branch:** `feat/sprite-direction` (from `cleanup/scene-one`) · **Status:** In Progress
+**Branch:** `feat/sprite-direction` (from `cleanup/scene-one`) · **Status:** Implemented — SC-4 pending decision (tasks.md T4.4)
 **Scope:** every scripted scene in `game/scripts/**` — sprites enter, leave, emote and change expression on story beats.
 
 User decisions that bound this spec (already answered — do not re-ask):

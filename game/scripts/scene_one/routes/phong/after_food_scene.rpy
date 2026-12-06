@@ -46,16 +46,17 @@ label phong_tease_name:
     show dn smile at char_right
     show pl begging at pop_expression
 
+    show dn annoyed at char_right, look_away    # reaction-pass: "thôi trêu"
     dn "Thôi trêu nhiều nó khóc đấy"
     dn "Nhưng mà tui không bắt [player_gender] dừng đâu."
     dn "Nhìn giải trí phết"
 
-    hide dn smile talk
+    hide dn
     show pl fakecry at char_center, pop_expression
 
     pl "Nè cậu thấy không mình nổi hết cả da gà da vịt rồi"
 
-    hide pl annoyed talk
+    hide pl
 
     "(Phong Lê giả vờ vén tay áo lên xong chỉ lên cánh tay, bạn thấy da cậu ta trắng đến mức chói mắt. Sao con trai trắng được như vậy nhỉ)"
 
@@ -77,10 +78,12 @@ label phong_continue_tease:
     show dn smile at char_right, char_right behind pl
     show pl fakecry at char_center
 
+    show dn smile at char_right, sigh_drop    # reaction-pass: "thôi thôi"
     dn "Thôi thôi tha nó đi [player_name]"
 
     show dn neutral at fade_out
 
+    show pl sad at char_center, sad_droop    # reaction-pass: "xì hơi"
     "(Phong như một quả bóng xì hơi, bạn để ý còn thấy ở khóe mắt cậu ấy hơi ươn ướt. Không lẽ cậu ấy bị trêu đến khúc thật)"
 
     "Bạn cảm thấy hơi quá đáng và xin lỗi Phong Lê"
@@ -89,7 +92,7 @@ label phong_continue_tease:
 
     pl "..Không sao, chỉ cần [player_name] hứa không gọi mình là Phong nữa là được"
 
-    show pl smile
+    show pl smile at char_center, bounce    # reaction-pass: "trở lại trạng thái vui vẻ"
 
     "Bạn liền hứa, ngay lập tức sau đó Phong Lê lại quay trở lại trạng thái vui vẻ lúc nãy"
 
@@ -124,7 +127,7 @@ label phong_stop_tease:
     "Bạn gật gù đồng ý với Nghĩa. Phong Lê nhìn như có vẻ sắp đánh cậu chàng mắt kính tới nơi"
 
     show dn neutral at fade_out
-    show pl fakecry at char_center
+    show pl annoyed at char_center, look_away    # reaction-pass: "đừng trêu"
 
     pl "[player_name] sau đừng trêu tớ như thế nữa nha"
 
@@ -137,7 +140,7 @@ label phong_stop_tease:
 label phong_agree_phong_le:
     $ fp_pl += 1
 
-    show pl smile at char_left
+    show pl laugh at char_left, laugh    # reaction-pass: "hihi"
 
     pl "Cảm ơn [player_name] nhiều nha hihi"
     pl "Kiểu mình thật sự không thích bị gọi là Phong ấy"
@@ -162,8 +165,9 @@ label phong_agree_phong_le:
 
     pl "Tại tao trốn đi đá bóng không làm việc nhà"
 
-    show pl neutral
+    show pl flustered at char_left, flustered    # reaction-pass: "phong nhìn hơi xấu hổ"
 
+    show dn laugh at char_right, laugh    # reaction-pass: "cả nghĩa cũng thế"
     "Bạn bật cười và cả Nghĩa cũng thế, trong đó Phong nhìn hơi xấu hổ khi nhắc lại chuyện này"
 
     jump phong_after_tease
@@ -187,8 +191,9 @@ label phong_after_tease:
 
     show pl neutral
     show pl neutral
-    show dn neutral
+    show dn neutral at char_right, angry_shake    # reaction-pass: "đấu đá"
 
+    show pl neutral at char_left, angry_shake    # reaction-pass: "đấu đá"
     "Bạn cười trước màn đấu đá của hai người"
 
     hide dn
@@ -283,6 +288,7 @@ label phong_friendship_comment:
     hide gk
     hide pl
 
+    show dn laugh at char_right, laugh    # reaction-pass: "(cười)"
     dn "(cười) Ừa, cảm giác đỡ bỡ ngỡ hơn"
 
     show dn neutral
@@ -291,11 +297,12 @@ label phong_friendship_comment:
     pl "Mà thôi thà tự canh chay còn hơn mắc nợ người khác"
     pl "Hình như Nghĩa phải mua chuộc thằng bạn bọn mình bằng bánh mì đó"
 
-    hide pl smile talk
+    hide pl
     # 2-character scene
     show dn awkward at char_center
     show pl smile at char_left
 
+    show dn awkward at char_center, look_away    # reaction-pass: "(né tránh ánh nhìn)"
     dn "(né tránh ánh nhìn) Haha có đâu ba"
 
     show dn awkward
@@ -309,7 +316,7 @@ label phong_friendship_comment:
 
     dn "Không hề luôn"
 
-    hide dn awkward talk
+    hide dn
     hide pl
 
     menu:
@@ -348,14 +355,14 @@ label phong_they_hate:
 
     pl "Đúng rồi đấy, ngày nào nó còn ở đây ngày đấy mình không yên thân nổi"
 
-    hide pl smile talk
+    hide pl
     # 2-character scene
     show dn neutral at char_right
     show pl smile at char_left, pop_expression
 
     dn "Câu đấy tao nói mới đúng"
 
-    hide dn neutral talk
+    hide dn
 
     jump phong_after_friendship_menu
 

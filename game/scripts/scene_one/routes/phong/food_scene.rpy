@@ -40,7 +40,7 @@ label route_phong_food_scene:
 
     show pl eating at char_left, pop_expression
 
-    hide pl eating ntalk
+    hide pl
     menu:
         "Nhận xiên":
             $ accepted_food = True
@@ -55,7 +55,6 @@ label route_phong_food_scene:
                     show pl eating at char_center
                     pl "Hì hì không có gì nha, rất vui được gặp cậu, [player_name]"
 
-                    hide pl eating talk
                     show pl eating at char_center
 
                 "Cảm ơn cậu nha, mình là [player_name]":
@@ -63,7 +62,6 @@ label route_phong_food_scene:
                     show pl eating at char_center
                     pl "Không có gì nhen ^^, [player_name] thấy ngon thì có thể lấy tiếp ăn nhé"
 
-                    hide pl eating talk
                     show pl eating at char_center
 
                 "Ui còn nóng hổi luôn, cảm ơn cậu nhiều nha, mình là [player_name]":
@@ -103,7 +101,6 @@ label route_phong_food_scene:
 
                     pl "Chào [player_name] nhé. Rấtttt vui được làm quen với cậu."
 
-                    hide pl eating talk
                     show pl eating at char_center
 
                 "Mình tên là [player_name] á, hôm nay là bữa đầu còn bỡ ngỡ nên có gì cậu giúp đỡ mình nhé":
@@ -111,12 +108,10 @@ label route_phong_food_scene:
                     show pl eating at char_left, pop_expression
                     pl "Rất vui được làm quen với [player_name] nha"
 
-                    hide pl eating talk
                     show pl eating at char_left, pop_expression
 
                     pl "Mình học cô cũng lâu rồi nên nếu khó gì hỏi mình là được."
 
-                    hide pl eating ntalk
     show pl eating
 
     "(Phong Lê nói xong liền ăn liên tiếp 2-3 viên chiên nữa)"
@@ -130,7 +125,7 @@ label route_phong_food_scene:
 
     "Bạn chưa kịp hỏi nhiều thế che kiểu gì thì bỗng nhiên cô Duyên quay xuống lớp và hỏi"
 
-    hide pl eating ntalk
+    hide pl
     show cd neutral at char_teacher
 
     duyen "Phong giải đến câu mấy rồi hả con"
@@ -180,7 +175,6 @@ label route_phong_food_scene:
     show pl annoyed at char_center
     pl  "Mình có muốn chấm chứ"
 
-    hide pl eating talk
     show pl ragebaited at char_center, shake_effect
 
     pl  "Nhưng mà có đứa nào đấy chôm hết tương rồi"
@@ -190,10 +184,9 @@ label route_phong_food_scene:
     "(Nói rồi cậu liếc nhìn sang người ngồi cạnh, người bị liếc thì chỉ mảy may một tay ăn một tay bấm máy tính giải bài)"
 
     hide pl
-    show pl mad at char_left
+    show pl mad at char_left, sigh_drop    # reaction-pass: "haiz"
     pl  "Haiz, cả hai hộp có mỗi 2 bịch tương bõ."
 
-    hide pl eating talk
     show pl neutral at char_left
 
     pl  "Giờ mới thấm câu kẻ 2 hộp sữa người không hộp nào…"
@@ -270,7 +263,7 @@ label route_phong_food_scene:
 
     hide pl
     hide dn
-    hide dn smile ntalk
+    hide dn
 
     show pl smile at char_left
     pl "Nó nói thế thôi chứ 'bọn tui' ở đây là mình á [player_name]"
@@ -286,13 +279,12 @@ label route_phong_food_scene:
 
     dn "Tao cũng làm được cơ bản chứ bộ"
 
-    hide dn neutral talk
     show dn neutral at char_right, pop_expression
 
     # Nghĩa và Phong nhìn nhau
 
-    hide dn neutral ntalk
-    hide pl eating ntalk
+    hide dn
+    hide pl
 
     menu:
         "Cảm ơn lòng tốt của Nghĩa và nói sẽ hỏi khi có bài khó":
@@ -302,7 +294,6 @@ label route_phong_food_scene:
             show pl neutral at char_left
             dn "Thấy chưa, đâu cần cao siêu quá đâu chỉ cần có tấm lòng là được"
 
-            hide dn smile talk
             show dn smile at char_right
             show pl annoyed at char_left
 
@@ -313,13 +304,12 @@ label route_phong_food_scene:
 
             dn "Mình nói vậy thôi nhưng có câu nào khó thì cậu cứ hỏi Phong là được, mình chỉ giải được mấy câu cơ bản thôi"
 
-            hide dn smile talk
             show dn smile at char_right, pop_expression
 
-            hide pl annoyed ntalk
+            hide pl
             # Nghĩa cười
 
-            hide dn smile ntalk
+            hide dn
 
 
             menu:
@@ -328,11 +318,11 @@ label route_phong_food_scene:
                     $ fp_pl -= 1
                     show pl surprised at char_left
                     pl "..."
-                    hide pl annoyed talk
+                    hide pl
                     show dn awkward at char_right
                     dn "À vậy hả... thế cũng được"
                     dn "Nhưng có gì khó quá thì tui cũng không chắc được đâu."
-                    hide dn awkward ntalk
+                    hide dn
 
                 "Nói rằng bạn sẽ cùng làm với Nghĩa và nếu có câu khó sẽ nhờ đến Phong":
                     $ fp_dn += 1
@@ -343,7 +333,7 @@ label route_phong_food_scene:
                     show pl smile
                     show dn smile at char_right
                     dn "Mình cũng thế"
-                    hide dn smile talk
+                    hide dn
 
         "Ngưỡng mộ và nói Phong sau này kèm bạn học":
             $ fp_dn += 1
@@ -356,6 +346,6 @@ label route_phong_food_scene:
             show pl smile
 
             dn "Mình cũng thế"
-            hide dn smile talk
+            hide dn
 
     return

@@ -12,17 +12,15 @@ label route_shared_nghia_pl_end:
             show dn neutral at char_right
             dn "À không cũng không khó lắm đâu"
 
-            hide dn neutral talk
             show dn neutral at char_center
 
             dn "Tui nhờ bạn xem có ai bỏ lớp không thì đăng ký thôi à"
 
-            hide dn neutral ntalk
             show dn neutral at char_center
 
             dn "Chứ cũng không có cách nào chắc chắn vô được lớp đâu"
 
-            hide dn neutral talk
+            hide dn
 
             show pl neutral at char_left
             show dn neutral at char_center
@@ -36,12 +34,11 @@ label route_shared_nghia_pl_end:
             show dn neutral at char_right
             dn "Không phải cửa sau đâu"
 
-            hide dn neutral talk
             show dn neutral at char_right, pop_expression
 
             dn "Tụi tui giỡn vậy chứ tui vẫn đường đường chính chính đăng ký lớp á"
 
-            hide dn neutral ntalk
+            hide dn
 
     # Common continuation — both choices lead here.
     show dn neutral at char_center
@@ -67,49 +64,41 @@ label route_shared_nghia_pl_end:
 
         "(Nghĩa nói rồi chỉ Phong Lê với Gia Khiếu.)"
 
-        hide gk sleeping drooling
-        hide pl neutral ntalk
-        hide dn neutral ntalk
+        hide gk
+        hide pl
+        hide dn
 
     "Bạn nói rằng có bạn học chung cũng vui hơn thiệt"
 
     show dn smile at char_right
     dn "Ừa, cảm giác đỡ bỡ ngỡ hơn"
 
-    hide dn smile talk
     show dn smile at char_right
     show pl neutral at char_left
 
     pl "Mà thà tự canh chay còn hơn mắc nợ người khác [player_name] nhỉ"
     pl "Thằng Nghĩa phải mua chuộc đứa bạn của bọn mình bằng bánh mì để được refer đó"
 
-    hide pl neutral talk
     show pl neutral at char_left
-    hide dn smile ntalk
-    show dn awkward at char_right
+    show dn laugh at char_right, laugh    # reaction-pass: "haha"
 
     dn "Haha có đâu ba"
 
-    hide dn awkward talk
     show dn awkward at char_right, pop_expression
-    hide pl neutral ntalk
     show pl smile at char_left, pop_expression
 
     pl "Lại còn chối, nhìn mặt mày là biết rồi"
 
-    hide pl smile talk
     show pl smile at char_left, pop_expression
-    hide dn awkward ntalk
     show dn awkward at char_right, pop_expression
 
     dn "Không hề luôn"
 
-    hide dn awkward talk
     show dn awkward at char_right, pop_expression
 
     # Nghĩa và Phong nhìn nhau
-    hide dn awkward ntalk
-    hide pl smile ntalk
+    hide dn
+    hide pl
 
     menu:
         "Nói rằng hai người có vẻ thân thiết":
@@ -120,21 +109,18 @@ label route_shared_nghia_pl_end:
             show pl neutral at char_left
             pl_dn "Thân bại danh liệt thì có"
 
-            hide dn neutral talk
             show dn neutral at char_right
             show pl annoyed at char_left
 
             pl "Mình không thể đợi đến lúc hết giờ để được thoát khỏi nó"
 
-            hide pl annoyed talk
             show pl annoyed at char_left
-            hide dn neutral ntalk
             show dn annoyed2 at char_right
 
             dn "Làm như tao thèm ngồi với mày chắc"
 
-            hide dn annoyed2 talk
-            hide pl annoyed ntalk
+            hide dn
+            hide pl
 
         "Nói rằng hai người có vẻ ghét nhau":
             show pl annoyed at char_left
@@ -142,14 +128,13 @@ label route_shared_nghia_pl_end:
 
             pl "Đúng rồi đấy, ngày nào nó còn ở đây ngày đấy mình không yên thân nổi"
 
-            hide pl annoyed talk
             show pl annoyed at char_left, pop_expression
             show dn annoyed2 at char_right, pop_expression
 
             dn "Câu đấy tao nói mới đúng"
 
-            hide dn annoyed2 talk
-            hide pl annoyed ntalk
+            hide dn
+            hide pl
 
     "(Hai người lại tiếp tục chí chóe cãi nhau, bạn thấy hai người như hai anh em đang đánh nhau vậy. Sau đó khi cô Duyên quay xuống thì hai đứa lại chuyển sang im bặt làm bài, thay đổi nhanh đến mức bạn chớp mắt là không kịp để ý luôn.)"
 

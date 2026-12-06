@@ -17,7 +17,7 @@ label route_nghia_meet_nghia:
 
     dn "Hôm nay là ngày đầu [player_gender] đi học đúng không, tại tui chưa thấy [player_gender] bao giờ"
 
-    hide dn smile ntalk
+    hide dn
 
     menu:
         "Ừ, mình là [player_name]":
@@ -34,7 +34,6 @@ label route_nghia_meet_nghia:
             $ trait_ss += 1
             dn "Chào [player_name] nhé, tui là Nghĩa. Có gì cần hỏi thì hỏi tui nha, không có gì phải ngại đâu."
 
-            hide dn smile talk
             show dn smile at char_center, pop_expression
 
         "Đúng rùi á, mình được bạn mình giới thiệu cô Duyên mà mãi mới lấy được slot học tại nhiều người đăng kí quá kkk. Mình là [player_name] á, còn ông tên gì?":
@@ -43,7 +42,6 @@ label route_nghia_meet_nghia:
             $ trait_cm += 1
             dn "Tên tui là Nghĩa. Hồi đầu tui muốn đăng ký lớp cũng cực lắm, may mà có bạn học PTNK nhờ cô nên mới có suất đó."
 
-            hide dn smile talk
             show dn smile at char_center, pop_expression
 
             dn "Cậu ta vừa nói vừa chỉ vào Gia Khiếu"
@@ -78,7 +76,6 @@ label route_nghia_meet_nghia:
 
     dn "Đúng rồi, mình có chơi bóng rổ"
 
-    hide dn smile talk
     show dn fluster at char_center
 
     dn "Cũng kiểu thú vui thôi, không nghiêm túc lắm đâu"
@@ -95,7 +92,7 @@ label route_nghia_meet_nghia:
 
     dn "Mà có tắm qua rồi, không biết có bị còn mùi không"
 
-    show dn sorry
+    show dn fluster at char_center, flustered    # reaction-pass: "xấu hổ"
 
     dn "Còn thì xấu hổ lắm"
 
@@ -118,7 +115,7 @@ label route_nghia_meet_nghia:
 
     dn "Có gì thì [player_gender] hỏi thằng Phong này nè, nó giỏi toán lắm."
 
-    hide dn smile ntalk
+    hide dn
 
     menu:
         "Nói rằng chỉ muốn hỏi Nghĩa thôi":
@@ -127,7 +124,6 @@ label route_nghia_meet_nghia:
 
             dn "À vậy hả… thế cũng được"
 
-            hide dn awkward talk
             show dn awkward at char_right
 
             dn "Nhưng có gì khó quá thì tui cũng không chắc được đâu."
@@ -160,7 +156,6 @@ label route_nghia_meet_nghia:
 
     dn "Oke luôn, có gì cần hỏi về tiếng Anh thì hỏi tui là chuẩn đó"
 
-    hide dn smile talk
     show dn smile at char_center
 
     dn "Còn Toán thì phải nhường Phong rồi"

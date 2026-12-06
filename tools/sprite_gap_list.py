@@ -38,15 +38,28 @@ CUES = {
     "sadden": ["buồn", "khóc", "ủ rũ"],
     "scared": ["sợ", "hoảng", "kinh hoàng", "rùng mình", "há hốc"],
     "surprised": ["ngạc nhiên", "hả", "ơ kìa", "trời ơi", "wow", "woww"],
-    "wowed": ["wow", "tuyệt vời", "đỉnh", "xịn"],
-    "thinking": ["nghĩ", "ừm", "hmm", "để xem", "à ừ"],
-    "ponder": ["nghĩ", "để xem", "hmm"],
     "confused": ["bối rối", "khó hiểu", "gì vậy", " sao nữa"],
     "flustered": ["ngượng", "đỏ mặt", "bí", "không biết nói"],
     "begging": ["năn nỉ", "xin đó", "làm ơn", "xin xỏ"],
     "enthusiast": ["thích quá", "vui", "hay quá", "tuyệt", "zui"],
     "fakecry": ["khóc", "hức"],
     "eating": ["ăn", "đói", "ngon"],
+    # --- frames that were drawn but never used (spec SC-5): the beats that call for them
+    "sweaty": ["đổ mồ hôi", "toát mồ hôi", "mồ hôi", "lúng túng", "ấp úng", "khó xử", "bí bách"],
+    "sweatylaugh": ["cười gượng", "cười khô", "cười trừ cái", "ha ha gượng"],
+    "sweatysmile": ["cười trừ", "gượng cười", "mỉm cười gượng"],
+    "sweatytired": ["mệt quá", "mệt mỏi", "kiệt sức", "uể oải", "đuối rồi", "chết mất", "kiết sức"],
+    "caughtredhanded": ["bắt gặp", "bắt quả tang", "tóm được", "té nước", "lộ mặt", "chết cứng"],
+    "postcry": ["khóc xong", "mắt đỏ", "mắt sưng", "sổ mũi", "khóc một trận", "khóc cả", "nước mắt còn"],
+    "cringe": ["bớt bệnh", "ghê vậy", "kinh quá", "gây cứng", "khó nhìn", "gai mắt"],
+    "cringeandconcerned": ["lo lắng", "lo cho", "phàn nàn", "than phiền", "lo hết đường"],
+    "avoidant": ["tránh né", "lảng tránh", "không muốn nói", "né tránh", "quay đi", "thôi khỏi", "im lặng"],
+    "wakingupyawn": ["ngáp", "buồn ngủ", "gật gù", "ngủ gật", "mất ngủ"],
+    "shit": ["chết thật", "đệt cuống", "vãi chưởng", "vãi cả", "đệt vậy", "cái quái", "cái quỉ"],
+    "wowed": ["wow", "tuyệt vời", "đỉnh", "xịn", "đỉnh của chóp", "xịn xò", "tuyệt vờ"],
+    "thinking": ["nghĩ", "ừm", "hmm", "để xem", "à ừ", "để coi", "thử nghĩ", "nghĩ lại"],
+    "ponder": ["nghĩ", "để xem", "hmm", "để coi", "nghĩ mãi"],
+    "normal": ["bình thường lại", "trở lại bình thường", "hoàn hồn", "thở phào", "thật ra thì"],
 }
 CUE_ORDER = list(CUES)
 # phrases that contain a cue but mean the opposite / a different thing
@@ -70,16 +83,25 @@ GROUPS = [
     ["scared", "sorry"],
     ["begging", "glassneutral"],
     ["eating", "eat"],
+    ["sweatytired", "tired", "sweaty"],
+    ["sweatysmile", "awkward", "sweaty", "smile"],
+    ["wakingupyawn", "wakingup", "sleeping", "tired"],
+    ["sleeping", "wakingup", "wakingupyawn"],
 ]
 
 
-def closest(tag, emo, pal):
+def closest(tag, emo, pal, fallback=True):
+    """First near-synonym the character has drawn.  Without `fallback` the answer is None
+    when nothing is close (the content pass then leaves the stage alone rather than
+    dropping an eating/sleeping character to neutral over one word)."""
     have = set(pal[tag]["emotions"]) | set(pal[tag]["irregular"])
     for g in GROUPS:
         if emo in g:
             for m in g:
                 if m != emo and m in have:
                     return m
+    if not fallback:
+        return None
     return "neutral" if "neutral" in have else (sorted(have)[0] if have else None)
 
 
@@ -119,9 +141,12 @@ def scan(pal):
                 cur[who] = attr.lower()
             have = set(pal[who]["emotions"]) | set(pal[who]["irregular"])
             now = cur.get(who)
-            if any(x in said for x in EXCLUDE):
+            sleepy = "buồn ngủ" in said          # a sleep beat, not a sad one
+            if any(x in said for x in EXCLUDE if x != "buồn ngủ"):
                 continue
             for emo, cues in CUES.items():
+                if sleepy and emo != "wakingupyawn":
+                    continue
                 hit = [c for c in cues if c in said]
                 if hit:
                     row = (who, emo, rel, ln, label, said.strip()[:70], now, max(hit, key=len))

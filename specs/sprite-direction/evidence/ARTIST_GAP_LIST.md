@@ -53,58 +53,61 @@ Keyword heuristic over dialogue (candidates for the content pass — verify by r
 
 | Character | Wanted emotion | Lines | Closest drawn (use now) | First location | Showing |
 |---|---|---|---|---|---|
-| dn | **thinking** (no frames) | 13 | neutral | `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:36` (khieu_pl_dn_intro) | eattalk |
-| dn | **ponder** (no frames) | 10 | neutral | `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:36` (khieu_pl_dn_intro) | eattalk |
-| dn | **enthusiast** (no frames) | 7 | surprised | `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:98` (khieu_friendship_comment) | eattalk |
-| dn | **fakecry** (no frames) | 2 | sad | `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:252` (khieu_tease_phong) | eattalk |
-| dn | **ragebaited** (no frames) | 2 | smug | `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:315` (khieu_stop_tease) | smugntalk |
-| dn | **sadden** (no frames) | 2 | sad | `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:252` (khieu_tease_phong) | eattalk |
-| gk | **thinking** (no frames) | 2 | avoidant | `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:93` (khieu_sleep_question_menu) | neutalk |
-| gk | **eating** (no frames) | 1 | neutral | `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:176` (khieu_genius_yes) | neutalk |
+| dn | **thinking** (no frames) | 13 | neutral | `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:37` (khieu_pl_dn_intro) | eat |
+| dn | **ponder** (no frames) | 10 | neutral | `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:37` (khieu_pl_dn_intro) | eat |
+| dn | **enthusiast** (no frames) | 7 | surprised | `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:99` (khieu_friendship_comment) | eat |
+| dn | **avoidant** (no frames) | 2 | neutral | `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:116` (khieu_friendship_comment) | eat |
+| dn | **fakecry** (no frames) | 2 | sad | `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:255` (khieu_tease_phong) | annoyed |
+| dn | **ragebaited** (no frames) | 2 | smug | `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:319` (khieu_stop_tease) | smug |
+| dn | **sadden** (no frames) | 2 | sad | `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:255` (khieu_tease_phong) | annoyed |
+| gk | **thinking** (no frames) | 2 | avoidant | `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:94` (khieu_sleep_question_menu) | avoidant |
+| gk | **eating** (no frames) | 1 | neutral | `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:178` (khieu_genius_yes) | neu |
 
-**Draw next: 8 emotion sets** above (one Talk + one NTalk each). Until then the content pass uses the *Closest drawn* column.
+**Draw next: 9 emotion sets** above (one Talk + one NTalk each). Until then the content pass uses the *Closest drawn* column.
 
 <details><summary>Every wished-for line</summary>
 
-- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:98` dn wants **enthusiast** (showing eattalk): "với lại cũng có bạn học chung nữa nên vui hơn"
-- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:93` gk wants **thinking** (showing neutalk): "ừm"
-- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:168` gk wants **thinking** (showing wakinguptalk): "ừm, như âm thanh trắng nghe khi đi ngủ, vừa nghe vừa ngủ là học được"
-- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:176` gk wants **eating** (showing neutalk): "giải bài tốt, điểm tốt, được ăn nhiều bánh mì và sữa đậu nành"
-- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:36` dn wants **thinking** (showing eattalk): "còn tui là đại nghĩa. bọn tui là bạn của cái thằng chảy ke kia"
-- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:36` dn wants **ponder** (showing eattalk): "còn tui là đại nghĩa. bọn tui là bạn của cái thằng chảy ke kia"
-- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:252` dn wants **sadden** (showing eattalk): "thôi trêu nhiều nó khóc đấy"
-- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:252` dn wants **fakecry** (showing eattalk): "thôi trêu nhiều nó khóc đấy"
-- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:313` dn wants **enthusiast** (showing eattalk): "công nhận chọc thằng này vui nhỉ [player_name]"
-- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:315` dn wants **ragebaited** (showing smugntalk): "tui thấy nó dễ bị ragebait ghê luôn"
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:99` dn wants **enthusiast** (showing eat): "với lại cũng có bạn học chung nữa nên vui hơn"
+- `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:116` dn wants **avoidant** (showing eat): "(né tránh ánh nhìn) haha có đâu ba"
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:94` gk wants **thinking** (showing avoidant): "ừm"
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:170` gk wants **thinking** (showing avoidant): "ừm, như âm thanh trắng nghe khi đi ngủ, vừa nghe vừa ngủ là học được"
+- `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:178` gk wants **eating** (showing neu): "giải bài tốt, điểm tốt, được ăn nhiều bánh mì và sữa đậu nành"
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:37` dn wants **thinking** (showing eat): "còn tui là đại nghĩa. bọn tui là bạn của cái thằng chảy ke kia"
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:37` dn wants **ponder** (showing eat): "còn tui là đại nghĩa. bọn tui là bạn của cái thằng chảy ke kia"
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:255` dn wants **sadden** (showing annoyed): "thôi trêu nhiều nó khóc đấy"
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:255` dn wants **fakecry** (showing annoyed): "thôi trêu nhiều nó khóc đấy"
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:317` dn wants **enthusiast** (showing eat): "công nhận chọc thằng này vui nhỉ [player_name]"
+- `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:319` dn wants **ragebaited** (showing smug): "tui thấy nó dễ bị ragebait ghê luôn"
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:27` dn wants **enthusiast** (showing smile): "ừm, tui là đại nghĩa, rất vui được làm quen nha."
 - `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:27` dn wants **thinking** (showing smile): "ừm, tui là đại nghĩa, rất vui được làm quen nha."
 - `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:27` dn wants **ponder** (showing smile): "ừm, tui là đại nghĩa, rất vui được làm quen nha."
-- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:27` dn wants **enthusiast** (showing smile): "ừm, tui là đại nghĩa, rất vui được làm quen nha."
 - `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:35` dn wants **thinking** (showing smile): "chào [player_name] nhé, tui là nghĩa. có gì cần hỏi thì hỏi tui nha, k"
 - `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:35` dn wants **ponder** (showing smile): "chào [player_name] nhé, tui là nghĩa. có gì cần hỏi thì hỏi tui nha, k"
-- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:44` dn wants **thinking** (showing smile): "tên tui là nghĩa. hồi đầu tui muốn đăng ký lớp cũng cực lắm, may mà có"
-- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:44` dn wants **ponder** (showing smile): "tên tui là nghĩa. hồi đầu tui muốn đăng ký lớp cũng cực lắm, may mà có"
-- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:84` dn wants **enthusiast** (showing flustertalk): "cũng kiểu thú vui thôi, không nghiêm túc lắm đâu"
-- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:150` dn wants **thinking** (showing neutral): "hmmm…"
-- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:150` dn wants **ponder** (showing neutral): "hmmm…"
-- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:91` dn wants **thinking** (showing neutral): "tụi tui học chung từ hồi lớp 1, học luyện thi vô cấp 2 trần đại nghĩa "
-- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:91` dn wants **ponder** (showing neutral): "tụi tui học chung từ hồi lớp 1, học luyện thi vô cấp 2 trần đại nghĩa "
-- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:115` dn wants **thinking** (showing neutraltalk): "ừm thực ra nhiều khi không phải nó ngủ đâu"
-- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:116` dn wants **thinking** (showing neutraltalk): "kiểu nó đọc đề rồi nằm nghĩ á"
-- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:116` dn wants **ponder** (showing neutraltalk): "kiểu nó đọc đề rồi nằm nghĩ á"
-- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:49` dn wants **sadden** (showing smile): "thôi trêu nhiều nó khóc đấy"
-- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:49` dn wants **fakecry** (showing smile): "thôi trêu nhiều nó khóc đấy"
-- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:116` dn wants **enthusiast** (showing smile): "công nhận chọc thằng này vui nhỉ [player_name]"
-- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:118` dn wants **ragebaited** (showing smugntalk): "tui thấy nó dễ bị ragebait ghê luôn"
-- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:266` dn wants **enthusiast** (showing neutral): "với lại cũng có bạn học chung nữa nên vui hơn"
-- `game/scripts/scene_one/routes/phong/food_scene.rpy:241` dn wants **thinking** (showing smile): "tui là đại nghĩa."
-- `game/scripts/scene_one/routes/phong/food_scene.rpy:241` dn wants **ponder** (showing smile): "tui là đại nghĩa."
-- `game/scripts/scene_one/routes/standing/standing_scene.rpy:262` dn wants **thinking** (showing smile): "tui nghĩ là không chỉ có bọn tui mất tập trung đâu.."
-- `game/scripts/scene_one/routes/standing/standing_scene.rpy:262` dn wants **ponder** (showing smile): "tui nghĩ là không chỉ có bọn tui mất tập trung đâu.."
-- `game/scripts/scene_one/routes/standing/standing_scene.rpy:387` dn wants **thinking** (showing neutral): "ừm, gia khiếu lành tính lắm"
-- `game/scripts/scene_one/shared/nghia_pl_common.rpy:56` dn wants **enthusiast** (showing neutralntalk): "với lại cũng có bạn học chung nữa nên vui hơn"
-- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:177` dn wants **thinking** (showing neutraltalk): "ừm thực ra nhiều khi không phải nó ngủ đâu"
-- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:178` dn wants **thinking** (showing neutraltalk): "kiểu nó đọc đề rồi nằm nghĩ á"
-- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:178` dn wants **ponder** (showing neutraltalk): "kiểu nó đọc đề rồi nằm nghĩ á"
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:43` dn wants **thinking** (showing smile): "tên tui là nghĩa. hồi đầu tui muốn đăng ký lớp cũng cực lắm, may mà có"
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:43` dn wants **ponder** (showing smile): "tên tui là nghĩa. hồi đầu tui muốn đăng ký lớp cũng cực lắm, may mà có"
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:81` dn wants **enthusiast** (showing fluster): "cũng kiểu thú vui thôi, không nghiêm túc lắm đâu"
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:146` dn wants **thinking** (showing neutral): "hmmm…"
+- `game/scripts/scene_one/routes/nghia/meet_nghia.rpy:146` dn wants **ponder** (showing neutral): "hmmm…"
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:88` dn wants **thinking** (showing neutral): "tụi tui học chung từ hồi lớp 1, học luyện thi vô cấp 2 trần đại nghĩa "
+- `game/scripts/scene_one/routes/nghia/meet_pl.rpy:88` dn wants **ponder** (showing neutral): "tụi tui học chung từ hồi lớp 1, học luyện thi vô cấp 2 trần đại nghĩa "
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:114` dn wants **thinking** (showing neutral): "ừm thực ra nhiều khi không phải nó ngủ đâu"
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:115` dn wants **thinking** (showing neutral): "kiểu nó đọc đề rồi nằm nghĩ á"
+- `game/scripts/scene_one/routes/nghia/sleeping_scene_1.rpy:115` dn wants **ponder** (showing neutral): "kiểu nó đọc đề rồi nằm nghĩ á"
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:50` dn wants **sadden** (showing annoyed): "thôi trêu nhiều nó khóc đấy"
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:50` dn wants **fakecry** (showing annoyed): "thôi trêu nhiều nó khóc đấy"
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:119` dn wants **enthusiast** (showing smile): "công nhận chọc thằng này vui nhỉ [player_name]"
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:121` dn wants **ragebaited** (showing smug): "tui thấy nó dễ bị ragebait ghê luôn"
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:271` dn wants **enthusiast** (showing neutral): "với lại cũng có bạn học chung nữa nên vui hơn"
+- `game/scripts/scene_one/routes/phong/after_food_scene.rpy:306` dn wants **avoidant** (showing awkward): "(né tránh ánh nhìn) haha có đâu ba"
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:234` dn wants **thinking** (showing smile): "tui là đại nghĩa."
+- `game/scripts/scene_one/routes/phong/food_scene.rpy:234` dn wants **ponder** (showing smile): "tui là đại nghĩa."
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:244` dn wants **thinking** (showing smile): "tui nghĩ là không chỉ có bọn tui mất tập trung đâu.."
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:244` dn wants **ponder** (showing smile): "tui nghĩ là không chỉ có bọn tui mất tập trung đâu.."
+- `game/scripts/scene_one/routes/standing/standing_scene.rpy:365` dn wants **thinking** (showing neutral): "ừm, gia khiếu lành tính lắm"
+- `game/scripts/scene_one/shared/nghia_pl_common.rpy:53` dn wants **enthusiast** (showing neutral): "với lại cũng có bạn học chung nữa nên vui hơn"
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:178` dn wants **thinking** (showing neutral): "ừm thực ra nhiều khi không phải nó ngủ đâu"
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:179` dn wants **thinking** (showing neutral): "kiểu nó đọc đề rồi nằm nghĩ á"
+- `game/scripts/scene_one/shared/sleeping_scene_2.rpy:179` dn wants **ponder** (showing neutral): "kiểu nó đọc đề rồi nằm nghĩ á"
 
 </details>
 
@@ -114,24 +117,26 @@ Not an artist gap: the character has the emotion; the script shows something els
 
 | Character | Emotion | Lines | Example |
 |---|---|---|---|
-| pl | surprised | 23 | `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:111` (showing eatingtalk) |
-| dn | surprised | 22 | `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:80` (showing eattalk) |
-| dn | eating | 13 | `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:62` (showing eattalk) |
-| pl | eating | 13 | `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:38` (showing eatingtalk) |
-| pl | thinking | 10 | `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:111` (showing eatingtalk) |
-| pl | ponder | 9 | `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:111` (showing eatingtalk) |
-| pl | laugh | 6 | `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:31` (showing eatingtalk) |
-| dn | laugh | 5 | `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:106` (showing eattalk) |
+| pl | surprised | 23 | `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:112` (showing eating) |
+| dn | surprised | 22 | `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:81` (showing eat) |
+| dn | eating | 13 | `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:63` (showing eat) |
+| pl | eating | 13 | `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:39` (showing eating) |
+| pl | thinking | 10 | `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:112` (showing eating) |
+| pl | ponder | 9 | `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:112` (showing eating) |
+| pl | laugh | 6 | `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:32` (showing laugh) |
+| dn | laugh | 5 | `game/scripts/scene_one/routes/khieu/class_end_khieu.rpy:107` (showing laugh) |
 | pl | enthusiast | 4 | `game/scripts/scene_one/routes/phong/food_scene.rpy:56` (showing eating) |
-| gk | surprised | 3 | `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:175` (showing neutalk) |
-| dn | sad | 2 | `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:252` (showing eattalk) |
-| pl | confused | 2 | `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:224` (showing confusedntalk) |
+| gk | surprised | 3 | `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:177` (showing neu) |
+| dn | sad | 2 | `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:255` (showing annoyed) |
+| pl | confused | 2 | `game/scripts/scene_one/routes/khieu/pl_dn_intro_khieu.rpy:227` (showing confused) |
+| dn | sweatytired | 1 | `game/scripts/scene_one/shared/sleeping_scene_2.rpy:44` (showing sweatytired) |
+| gk | wakingupyawn | 1 | `game/scripts/scene_one/routes/khieu/khieu_arrival.rpy:103` (showing wakingupyawn) |
 
 ## Unused frames
 
 Drawn emotions with zero `show` in the scripts (candidates for reuse by the content pass before commissioning new art).
 
-- **pl**: 16 unused of 28 — begging, fakecry, flustered, glassannoyed, glassfocused, glasslaugh, glassneutral, glassragebaited, glasssmile, glasthinking, normal, sad, scared, shit, thinking, wowed
-- **dn**: 15 unused of 22 — annoyed, caughtredhanded, eat, firey, fluster, laugh, normal, postcry, sad, smug, surprised, sweaty, sweatylaugh, sweatysmile, sweatytired
-- **gk**: 12 unused of 17 — angry, annoyed, avoidant, cringe, cringeandconcerned, flustered, laugh, neu, sadden, smile, surprised, wakingupyawn
-- **cd**: 0 unused of 3 — —
+- **pl**: 9 unused of 28 — glassannoyed, glassfocused, glasslaugh, glassneutral, glassragebaited, glasssmile, glasthinking, normal, wowed
+- **dn**: 5 unused of 22 — caughtredhanded, normal, postcry, sweaty, sweatysmile
+- **gk**: 4 unused of 17 — angry, cringe, cringeandconcerned, flustered
+- **cd**: 2 unused of 3 — ntalk, talk

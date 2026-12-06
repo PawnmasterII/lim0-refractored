@@ -14,7 +14,7 @@ label scene_end:
     show cd neutral at char_teacher, fade_in
     cd "...Các con làm hết bài này nhé, tuần sau mình sẽ sửa."
 
-    hide cd neutral talk
+    hide cd
 
     "Cả lớp bắt đầu giải tán."
 
@@ -39,13 +39,12 @@ label scene_end:
         dn "Hẹn gặp lại [player_name] nha!"
 
         show dn neutral at fade_out
-        hide pl neutral ntalk
         show pl neutral at char_center
 
         pl "Có gì tuần sau hỏi bọn mình nhé!"
 
-        hide pl neutral talk
-        hide dn smile ntalk
+        hide pl
+        hide dn
 
         # NOTE: seating_choice is normalized to: "seat1" | "seat2" | "seat3" | "standing"
         # In this project: seat1 = PL route, seat2 = GK route, seat3 = DN route.
@@ -53,10 +52,9 @@ label scene_end:
             show gk neutral at char_center
             gk "...hẹn gặp lại"
 
-            hide gk neutral talk
             show gk neutral at char_center, pop_expression
 
-            hide gk neutral ntalk
+            hide gk
 
         hide dn
         hide pl

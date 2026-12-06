@@ -20,22 +20,18 @@ label enter_classroom:
     show gk neutral at char_left
     "Cậu bạn trước mặt bạn cúi đầu một cái"
 
-    hide gk neutral ntalk
     show gk neu at char_left, nod_slow
 
     "Bạn còn nghe được thoang thoáng cậu ta chào cô."
 
-    hide gk neutral talk
     show gk neutral at char_left
 
     duyen "Gia Khiếu lại đi trễ rồi à, thôi ngồi đi, hôm nay học bài này nhé."
 
-    hide cd talk
     show cd neutral at char_teacher
 
     "Cô nói và đưa cho cậu ta một xấp giấy. Dù cậu ta có vẻ là người hay đi trễ nhưng cô cũng trông không khó chịu lắm, bạn cảm thấy cô rất hiền"
 
-    hide gk neutral ntalk
     show gk neutral at char_left
 
     gk "...Dạ"
@@ -46,7 +42,6 @@ label enter_classroom:
 
     "Bạn chào cô và nói hôm đầu đi học không quen đường nên đến trễ, rồi xin lỗi"
 
-    hide cd ntalk
     show cd neutral at char_teacher
 
     duyen "Không sao đâu con. Con là [player_name], học sinh mới đúng không?"
@@ -84,11 +79,12 @@ label enter_classroom:
     # Đại Nghĩa — right seat, slides in from the right
     show dn eating at char_right
 
+    show pl shit at char_left, flinch    # reaction-pass: "tự nhiên có một bàn tay"
     "Tự nhiên có một bàn tay khác cũng đang với vào hộp đồ ăn, là cậu bạn còn lại ngồi bên phải. Bạn để ý thấy cậu ta còn cầm một túi nhỏ tương ớt xịt lên miếng xúc xích, từ chỗ bạn đứng còn ngửi được mùi Chunsi nịnh mũi ấy."
     "Cậu này ăn cũng không kém, một lúc ăn tận 4 miếng xúc xích liền tù tì. Nhưng nhìn lịch sự hơn cậu bạn đẹp trai một chút."
 
     show dn eat at fade_out
-    show pl eating
+    show pl thinking at char_left    # reaction-pass: "suy nghĩ trong bạn"
 
     "Mùi xiên bẩn trong không khí làm dậy lên một suy nghĩ trong bạn. Bạn nghi ngờ việc cô Duyên biết về hành động ăn vụng này. Bạn nghĩ cô biết, nhưng bạn không thể chứng minh được khi cô có vẻ không phản ứng nhiều lắm về chuyện này."
 

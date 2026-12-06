@@ -21,7 +21,8 @@ label khieu_after_tease:
     show pl eating
     pl "Thôi mày như lỗ tai trâu ấy nói kiểu gì cũng không thông"
 
-    show pl eating
+    show pl eating at char_left, angry_shake    # reaction-pass: "đấu đá"
+    show dn eat at char_right, angry_shake    # reaction-pass: "đấu đá"
     "Bạn cười trước màn đấu đá của hai người"
 
     show pl eating
@@ -37,8 +38,8 @@ label khieu_after_tease:
     show pl eating
     pl "Thực ra do nó chơi đểu có người giúp mới vào được đó [player_name], chứ lúc mình đăng kí là lớp kín rồi"
 
-    hide pl eatingTalk
-    hide dn eatNTalk
+    hide pl
+    hide dn
 
     "Bạn tò mò làm sao để được giúp vào lớp"
 
@@ -66,8 +67,8 @@ label khieu_nghia_lucky:
     show pl eating
     pl "Tóm lại là canh slot nhưng mà nâng cao hơn thôi"
 
-    hide pl eatingTalk
-    hide dn eatNTalk
+    hide pl
+    hide dn
 
     jump khieu_friendship_comment
 
@@ -80,7 +81,7 @@ label khieu_back_door:
     dn "Không phải cửa sau đâu"
     dn "Tụi tui giỡn vậy chứ tui vẫn đường đường chính chính đăng kí lớp á"
 
-    hide dn eatTalk
+    hide dn
 
     jump khieu_friendship_comment
 
@@ -102,7 +103,7 @@ label khieu_friendship_comment:
 
     "Bạn nói rằng có bạn học chung cũng vui hơn thiệt"
 
-    show dn eat
+    show dn laugh at char_right, laugh    # reaction-pass: "(cười)"
     dn "(cười) Ừa, cảm giác đỡ bỡ ngỡ hơn"
 
     show dn eat
@@ -111,7 +112,7 @@ label khieu_friendship_comment:
     pl "Hình như Nghĩa phải mua chuộc thằng bạn bọn mình bằng bánh mì đó"
 
     show pl eating
-    show dn eat
+    show dn eat at char_right, look_away    # reaction-pass: "(né tránh ánh nhìn)"
     dn "(né tránh ánh nhìn) Haha có đâu ba"
 
     show dn eat
@@ -122,8 +123,8 @@ label khieu_friendship_comment:
     show dn eat
     dn "Không hề luôn"
 
-    hide dn eatTalk
-    hide pl eatingNTalk
+    hide dn
+    hide pl
 
     menu:
         "Nói rằng hai người có vẻ thân thiết":
@@ -144,7 +145,7 @@ label khieu_they_close:
     $ fp_pl += 1
     $ fp_dn += 1
 
-    hide pl eatingTalk
+    hide pl
     show dn eat
     show pl eating
     pl "Mình không thể đợi đến lúc hết giờ để không phải ngồi cạnh nó nữa"
@@ -153,8 +154,8 @@ label khieu_they_close:
     show dn eat
     dn "Làm như tao thèm ngồi với mày chắc"
 
-    hide dn eatTalk
-    hide pl eatingNTalk
+    hide dn
+    hide pl
 
     jump khieu_scene_end
 
@@ -169,8 +170,8 @@ label khieu_they_hate:
     show dn eat
     dn "Câu đấy tao nói mới đúng"
 
-    hide dn eatTalk
-    hide pl eatingNTalk
+    hide dn
+    hide pl
 
     jump khieu_scene_end
 

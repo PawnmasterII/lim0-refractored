@@ -11,14 +11,13 @@ label gia_khieu_sleeping_scene_1:
 
     show pl annoyed
 
-    show pl surprised    # context-pass: "trời ơi"
+    show pl surprised at char_left, surprised    # reaction-pass: "trời ơi"
     pl "Trời ơi, nó ngủ chảy ke lên tập tao nữa kìa."
 
     show dn neutral
 
     dn "Đó là Gia Khiếu, học Phổ Thông Năng Khiếu ngay gần lớp này á."
 
-    hide dn neutralTalk
     show dn neutral
 
     "Bạn bất ngờ khi thấy cậu ta ngủ gật trong lớp"
@@ -30,7 +29,7 @@ label gia_khieu_sleeping_scene_1:
     dn "À thua pin nữa, thằng này giải toán 5p là phải sạc pin 3 tiếng lận."
     "Bạn nghe thấy ai đó ngân nga hát Pin dự phòng của Dương Dominic"
 
-    hide dn neutralTalk
+    hide dn
 
     show pl annoyed
 
@@ -44,8 +43,8 @@ label gia_khieu_sleeping_scene_1:
 
     dn "Đó, ông/bà thấy chưa? Thằng này suốt ngày chỉ biết ngủ thôi."
 
-    hide dn neutralTalk
-    hide pl annoyedTalk
+    hide dn
+    hide pl
 
     "Bạn thấy Phong Lê đang lay người Gia Khiếu"
 
@@ -53,8 +52,8 @@ label gia_khieu_sleeping_scene_1:
 
     pl "Mày dậy coi! Ướt hết tập tao rồi!"
 
-    hide gk sleepingNTalk
-    hide pl annoyedTalk
+    hide gk
+    hide pl
 
     menu menu_sleeping_scene_1:
         "Đưa khăn giấy cho Phong Lê và Gia Khiếu":
@@ -66,7 +65,7 @@ label gia_khieu_sleeping_scene_1:
 
             pl "Cảm ơn [player_name] nha, may mà chưa ướt phần quan trọng"
 
-            hide pl neutralTalk
+            hide pl
 
             show gk sleeping
 
@@ -74,7 +73,7 @@ label gia_khieu_sleeping_scene_1:
 
             gk "Cảm ơn nhé… có việc gì cần hỏi thì gọi, ngủ tiếp đây"
 
-            hide gk sleepingNTalk
+            hide gk
 
             "(Gia Khiếu lại tiếp tục gục xuống bàn ngủ, lần này là chảy nước dãi lên tập của chính mình)"
 
@@ -104,8 +103,8 @@ label gia_khieu_sleeping_scene_1:
 
             pl "0_0"
 
-            hide pl annoyedTalk
-            hide gk sleepingTalk
+            hide pl
+            hide gk
 
             menu menu_reaction_1:
                 "Cảm thán Gia Khiếu ngủ nhưng vẫn làm đủ bài":
@@ -116,7 +115,7 @@ label gia_khieu_sleeping_scene_1:
                     dn "Kiểu nó đọc đề rồi nằm nghĩ á"
                     dn "Nhìn vào có vẻ hơi ảo ma chứ nó có làm bài như bọn mình hết"
 
-                    hide dn neutralTalk
+                    hide dn
 
                     "Bạn ồ một cái và gật đầu"
 
@@ -130,8 +129,8 @@ label gia_khieu_sleeping_scene_1:
 
                     gk "đanggg..ngủ..mà.."
 
-                    hide dn neutralTalk
-                    hide gk sleepingNTalk
+                    hide dn
+                    hide gk
 
                 "Nói rằng Gia Khiếu nói chuyện có vẻ hơi cộc cằn":
                     $ fp_gk -= 2
@@ -142,7 +141,7 @@ label gia_khieu_sleeping_scene_1:
                     pl "Mình chơi với nó phải vài năm mới bắt đầu nghe hết được mấy từ nó nói trong câu"
                     pl "Quen rồi là biết nó nói có chủ ngữ vị ngữ đàng hoàng đó"
 
-                    hide pl neutralTalk
+                    hide pl
 
                     "Bạn ồ một cái và gật đầu"
 
@@ -156,13 +155,13 @@ label gia_khieu_sleeping_scene_1:
 
                     gk "đanggg..ngủ..mà.."
 
-                    hide dn neutralTalk
-                    hide gk sleepingNTalk
+                    hide dn
+                    hide gk
 
         "Hỏi Gia Khiếu tại sau cậu ta đóng tiền đi học để ngủ":
             $ fp_gk -= 2
 
-            show gk sleeping
+            show gk annoyed at char_center, look_away    # reaction-pass: "khó chịu"
 
             "(Gia Khiếu không gỡ bịt mắt ra, nhưng bạn cảm thấy giọng cậu ta hơi khó chịu)"
 
@@ -170,7 +169,7 @@ label gia_khieu_sleeping_scene_1:
             gk "Nghe xong làm bài tiếp"
             gk "...Mà ai đây?"
 
-            hide gk sleepingNTalk
+            hide gk
 
             show pl neutral
 
@@ -180,7 +179,7 @@ label gia_khieu_sleeping_scene_1:
 
             gk "Ai dỏi mày"
 
-            hide gk sleepingNTalk
+            hide gk
 
             show pl ponder
 
@@ -192,8 +191,8 @@ label gia_khieu_sleeping_scene_1:
 
             "Tốn một vài giây để bạn nhận ra Gia Khiếu đang nói với mình"
 
-            hide gk sleepingNTalk
-            hide pl surprisedNTalk
+            hide gk
+            hide pl
 
             "Bạn nhắc đến việc từ lúc vào học đến giờ mới được 15 phút thôi"
 
@@ -201,7 +200,6 @@ label gia_khieu_sleeping_scene_1:
 
             dn "Thì do nó là casio mà, làm nhanh lắm"
 
-            hide dn neutralTalk
             show dn neutral
 
             "Ê tiện thể mày tra đáp án với tao cái"
@@ -210,8 +208,8 @@ label gia_khieu_sleeping_scene_1:
 
             gk "Ờ…"
 
-            hide dn neutralNTalk
-            hide gk sleepingTalk
+            hide dn
+            hide gk
 
             "Bạn thấy những người học giỏi thật kì lạ…"
 

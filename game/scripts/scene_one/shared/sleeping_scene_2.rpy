@@ -17,7 +17,7 @@ label gia_khieu_sleeping_scene_2:
 
     show pl fakecry at char_left
 
-    show pl surprised    # context-pass: "trời ơi"
+    show pl surprised at char_left, surprised    # reaction-pass: "trời ơi"
     pl "Trời ơi, nó ngủ chảy ke lên tập tao bạn mới kìa."
 
     show pl annoyed
@@ -40,6 +40,7 @@ label gia_khieu_sleeping_scene_2:
 
     show dn neutral
 
+    show dn sweatytired    # context-pass: "mệt quá"
     dn "Chắc dạo này mệt quá, thấy ngủ nhiều hơn bình thường"
     dn "Có gì cậu bỏ qua nhé, nó không cố ý đâu"
 
@@ -58,7 +59,7 @@ label gia_khieu_sleeping_scene_2:
 
     dn "À thua pin nữa, thằng này giải toán 5p là phải sạc pin 3 tiếng lận."
 
-    hide dn neutralTalk
+    hide dn
 
     "Phong vẫn đang cố đánh thức Gia Khiếu dậy"
 
@@ -79,8 +80,8 @@ label gia_khieu_sleeping_scene_2:
 
     pl "Dậy mà xin lỗi đi!"
 
-    hide gk sleepingNTalk
-    hide pl annoyedTalk
+    hide gk
+    hide pl
 
     menu menu_sleeping_scene_2:
         "Nói không sao và lấy khăn giấy ra đưa cho Gia Khiếu":
@@ -108,7 +109,7 @@ label gia_khieu_sleeping_scene_2:
             gk "...Bình thường không ai ngồi đây"
             gk "...Để …quay qua bên kia ngủ"
 
-            show gk neu at exit_to_right
+            show gk sleeping at char_center, dozing    # reaction-pass: "gục xuống"
 
             "Gia Khiếu lại tiếp tục gục xuống bàn ngủ, lần này là chảy nước dãi lên tập của chính mình"
 
@@ -118,7 +119,7 @@ label gia_khieu_sleeping_scene_2:
 
             hide gk
             show pl neutral
-            show gk sleeping at char_center
+            show gk wakingup at char_center, wake_up    # reaction-pass: "(vẫn nằm trên bàn"
 
             gk "(vẫn nằm trên bàn) ...rồi"
 
@@ -166,8 +167,8 @@ label gia_khieu_sleeping_scene_2:
 
             pl "0_0"
 
-            hide pl annoyedTalk
-            hide gk sleepingTalk
+            hide pl
+            hide gk
 
             menu menu_reaction_2:
                 "Cảm thán Gia Khiếu ngủ nhưng vẫn làm đủ bài":
@@ -189,7 +190,7 @@ label gia_khieu_sleeping_scene_2:
                     dn "Này dậy đi, tra đáp án với tao nữa"
 
                     show dn neutral
-                    show gk sleeping at char_center
+                    show gk wakingup at char_center, wake_up    # reaction-pass: "(vẫn nằm trên bàn"
 
                     gk "(vẫn nằm trên bàn) đanggg..ngủ..mà.."
 
@@ -213,7 +214,7 @@ label gia_khieu_sleeping_scene_2:
 
                     dn "Này dậy đi, tra đáp án với tao nữa"
 
-                    show gk sleeping at char_center
+                    show gk wakingup at char_center, wake_up    # reaction-pass: "(vẫn nằm trên bàn"
 
                     gk "(vẫn nằm trên bàn) đanggg..ngủ..mà.."
 
@@ -221,7 +222,7 @@ label gia_khieu_sleeping_scene_2:
         "Hỏi Gia Khiếu tại sau cậu ta đóng tiền đi học để ngủ":
             $ fp_gk -= 2
 
-            show gk sleeping at char_center, fade_in
+            show gk annoyed at char_center, look_away    # reaction-pass: "khó chịu"
 
             "(Gia Khiếu không gỡ bịt mắt ra, nhưng bạn cảm thấy giọng cậu ta hơi khó chịu)"
 
@@ -250,10 +251,11 @@ label gia_khieu_sleeping_scene_2:
             show gk sleeping
             show pl surprised
 
+            show gk wakingup at char_center, wake_up    # reaction-pass: "(vẫn nằm trên bàn"
             gk "(vẫn nằm trên bàn, giọng ngái ngủ) Cả làm xong bài rồi"
 
             show gk sleeping
-            hide pl surprisedNTalk
+            hide pl
 
             "Bạn nhắc đến việc từ lúc vào học đến giờ mới được 15 phút thôi"
 

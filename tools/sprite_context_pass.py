@@ -28,15 +28,18 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def plan(pal):
     usage, wished, notes = gl.scan(pal)
-    edits = []   # (rel, ln, indent, tag, target, cue, said, now, source)
+    best = {}   # one expression per dialogue line: the longest cue wins, a drawn emotion breaks ties
     for who, emo, rel, ln, label, said, now, cue in wished + notes:
         if now is None or len(cue) < gl.STRONG_MIN:
             continue
         have = set(pal[who]["emotions"]) | set(pal[who]["irregular"])
-        target = emo if emo in have else gl.closest(who, emo, pal)
+        target = emo if emo in have else gl.closest(who, emo, pal, fallback=False)
         if target is None or target == now:
             continue
-        edits.append((rel, ln, who, target, cue, said, now, "drawn" if emo in have else "closest"))
+        rank = (len(cue), emo in have)
+        if (rel, ln) not in best or rank > best[(rel, ln)][0]:
+            best[(rel, ln)] = (rank, (rel, ln, who, target, cue, said, now, "drawn" if emo in have else "closest"))
+    edits = [v[1] for v in best.values()]
     return edits
 
 
@@ -58,19 +61,20 @@ def apply(edits, pal, do_apply):
     for rel, rows in sorted(by_file.items()):
         path = ROOT / rel
         lines = path.read_bytes().decode("utf-8-sig").split("\n")
+        eol = "\r" if lines and lines[0].endswith("\r") else ""
         for ln, tag, target, cue in sorted(rows, reverse=True):
             i = ln - 1
             if not (0 <= i < len(lines)):
                 continue
             # idempotent: same show already right above (ignoring blank lines / our comments)
             j = i - 1
-            while j >= 0 and (lines[j].strip() == "" or lines[j].strip().startswith("# context-pass")):
+            while j >= 0 and (lines[j].strip() == "" or lines[j].strip().startswith("# context-pass") or lines[j].strip().startswith("# reaction-pass")):
                 j -= 1
             want = f"show {tag} {target}"
             if j >= 0 and lines[j].strip().startswith(want):
                 continue
             indent = lines[i][: len(lines[i]) - len(lines[i].lstrip())]
-            lines[i:i] = [f"{indent}{want}    # context-pass: \"{cue}\""]
+            lines[i:i] = [f"{indent}{want}    # context-pass: \"{cue}\"{eol}"]
             changed += 1
         if do_apply:
             path.write_bytes("\n".join(lines).encode("utf-8"))

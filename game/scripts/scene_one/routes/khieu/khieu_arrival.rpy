@@ -19,7 +19,7 @@ label route_khieu_arrival:
     show gk wakingup at char_center with dissolve
     "(Người bạn cứng đờ lại, và khi bạn nhìn sang thì thấy Gia Khiếu đang hơi cử động, sau đó cậu ta vén bịt mắt lên.)"
 
-    show gk wakingup at char_center
+    show gk wakingup at char_center, wake_up    # reaction-pass: "(mắt lờ đờ)"
     gk "(mắt lờ đờ) ..."
 
     "(Đối diện trước ánh mắt buồn ngủ của Gia Khiếu, bạn sẽ nói...)"
@@ -49,13 +49,13 @@ label khieu_after_apology:
     "(Bạn thấy trên khóe miệng cậu ta hình như có gì đó. Sau đó chần chừ nói cho cậu ta biết rằng cậu ta đang dính ke trên cằm.)"
 
     show gk sleepingDrooling at char_center
-    show gk wakingup at char_center
+    show gk sadden at char_center, sad_droop    # reaction-pass: "lau vội bằng tay áo"
     gk "(nhìn xuống, lau vội bằng tay áo) À…ừ. Gia Khiếu. Thích ngủ"
 
     show gk wakingup at char_center
     "(Thấy cậu ta lau chưa sạch, bạn lấy gói khăn giấy nhỏ trong cặp ra và đưa cho cậu ta. Khi cậu ta nhìn bạn một cách khó hiểu thì bạn nói rằng cậu lau chưa hết.)"
 
-    show gk neu at char_center
+    show gk annoyed at char_center, look_away    # reaction-pass: "(hơi nhướn mày)"
     gk "(hơi nhướn mày) ...Thế à"
     gk "Cảm ơn"
 
@@ -85,11 +85,12 @@ label khieu_sleep_question_menu:
     show pl eating at char_left
     show dn eat at char_right
     "(Bạn nhìn theo hướng ngón tay Gia Khiếu chỉ và thấy… hai cậu bạn đang hủy diệt một hộp đồ viên chiên. Không những ăn rất nhanh mà còn multitask khi không ngừng ngoáy bút làm bài.)"
-    hide pl eatingTalk
-    hide dn eatTalk
+    hide pl
+    hide dn
 
     show gk neu at char_center
     "(Bạn hỏi Gia Khiếu rằng đó là bạn của Gia Khiếu à.)"
+    show gk avoidant at char_center  # reaction-pass: "ừm"
     gk "Ừm"
 
     show gk neu at char_center
@@ -98,6 +99,7 @@ label khieu_sleep_question_menu:
 
     show gk sleeping at char_center
     gk "Không đói"
+    show gk wakingupYawn at char_center, wake_up    # reaction-pass: "buồn ngủ"
     gk "Buồn ngủ, ở đây rộng dễ ngủ"
 
     show gk sleeping at char_center
@@ -158,13 +160,13 @@ label khieu_genius_menu:
 
 
 label khieu_genius_yes:
-    show gk smile at char_center
+    show gk laugh at char_center, laugh    # reaction-pass: "nhoẻn miệng cười"
     "(Bạn thấy Gia Khiếu hơi nhoẻn miệng cười, hình như câu bạn vừa nói đã chọc cười cậu ta.)"
 
     # [+1 fp GK]
     $ fp_gk += 1
 
-    show gk wakingup at char_center
+    show gk avoidant at char_center  # reaction-pass: "ừm,"
     gk "Ừm, như âm thanh trắng nghe khi đi ngủ, vừa nghe vừa ngủ là học được"
     gk "Cả đọc bài trước khi đi học"
 
@@ -178,7 +180,7 @@ label khieu_genius_yes:
     show gk neu at char_center
     "(Bạn hết nói nổi, không ngờ trong học tập cũng có chỗ cho lạm phát vật chất.)"
 
-    show gk neu at char_center
+    show gk neu at char_center, nod    # reaction-pass: "(gật đầu)"
     gk "(gật đầu) Có mục tiêu, mới muốn làm"
 
     show gk neu at char_center
@@ -209,8 +211,8 @@ label khieu_after_genius:
     "(Sau đó Gia Khiếu giơ lên một tờ đề cương chi chít dấu tích đỏ, trên cùng là 2 số 10 to đùng. Làm sao cậu ta lại có được 2 con 10 trên một bài kiểm tra vậy, hình như hơi ảo quá thì phải.)"
     "(Bạn lắc đầu bỏ qua suy nghĩ đó, liền nhờ Gia Khiếu sau này có gì giúp đỡ bạn nhiều vì bạn hơi yếu môn toán.)"
 
-    show gk neu at char_center
+    show gk smile at char_center, bounce    # reaction-pass: "(giơ tay ok lên)"
     gk "(giơ tay ok lên)"
 
-    hide gk neuTalk
+    hide gk
     jump khieu_pl_dn_intro
